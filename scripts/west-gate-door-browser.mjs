@@ -2,6 +2,7 @@ import {chromium,webkit,expect} from '@playwright/test';
 import {mkdir,writeFile,readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
+import {deepStrictEqual,throws} from 'node:assert';
 
 const root=process.env.TEST_URL??'http://127.0.0.1:4317';
 const out=process.env.WEST_GATE_EVIDENCE??'evidence/west-gate-left-door/ci';
@@ -109,7 +110,7 @@ for(const engine of process.env.WEST_GATE_ENGINE?[process.env.WEST_GATE_ENGINE]:
     row.checks.push('verified D0 asset, same-size digest mismatch refusal, eight actual parts, unchanged C geometry and camera');
     await toggle.click();await expect(trialStatus).toContainText('D0試験表示中');
     await page.locator('#west-gate-side-right').click();
-    await expect(toggle).toBeHidden();
+    await expect(toggle).toBeHidden();await expect(toggle).toBeDisabled();
     expect((await snap(page)).westGateD0.visible).toBe(false);
     row.checks.push('right selection cancels the left D0 overlay');
     const right=await snap(page);
@@ -157,16 +158,119 @@ for(const engine of process.env.WEST_GATE_ENGINE?[process.env.WEST_GATE_ENGINE]:
     row.checks.push('comparison values, left/right switching, highlight cleanup and original pose');
     await toggle.click();await expect(trialStatus).toContainText('D0試験表示中');
     await page.locator('[data-landscape-mode="c"]').click();await ready(page);
-    await expect(toggle).toBeHidden();expect((await snap(page)).westGateD0.visible).toBe(false);
+    await expect(toggle).toBeHidden();await expect(toggle).toBeDisabled();expect((await snap(page)).westGateD0.visible).toBe(false);
     await page.locator('[data-landscape-mode="cd"]').click();await ready(page);
     await expect(toggle).toHaveAttribute('aria-pressed','false');
     await page.locator('#west-gate-side-right').click();
     await page.locator('[data-landscape-mode="a"]').click();await ready(page);
     await expect(panel).toBeHidden();await expect(back).toBeDisabled();
+    await expect(toggle).toBeHidden();await expect(toggle).toBeDisabled();
     expect((await snap(page)).westGateDoor.highlightNodes).toEqual([]);
     row.checks.push('C-only cancels active D0; A/current mode invalidates saved C camera and hides controls');
     await page.locator('[data-landscape-mode="cd"]').click();await ready(page);
     await expect(back).toBeDisabled();
+    if(motion==='no-preference'&&[390,1280].includes(width)){
+     // Full travel matrix at fixed mobile and desktop widths in both engines.
+     // All four widths and both motion modes retain the established 14 checks.
+     // Frozen UI denominator: all nine [data-station] destinations, plus the
+     // seven separate inner exploration stops other than our West Gate origin.
+     const fixed=['bailey','bank','moat','passage','wb-bailey','wb-gate','wb-moat','wb-earth','wb-wood'];
+     const westGate='ic-station-westgate';
+     const inner=['ic-station-nishinomaru','ic-lookout','ic-bridge','ic-koguchi','ic-koguchi-inside','ic-station-western','ic-station-westmoat'];
+     expect(await page.locator('[data-station]').evaluateAll(buttons=>buttons.map(b=>b.dataset.station).sort())).toEqual([...fixed].sort());
+     expect(await page.locator('[data-exploration-station]').evaluateAll(buttons=>buttons.map(b=>b.dataset.explorationStation).sort())).toEqual([...inner,westGate].sort());
+     const readTrial=()=>toggle.evaluate(button=>{
+      const {westGateD0}=window.__terrainDiagnostics();
+      return {hidden:button.closest('#west-gate-d0-trial').hidden,disabled:button.disabled,
+       pressed:button.getAttribute('aria-pressed'),visible:westGateD0.visible,
+       phase:westGateD0.phase,parts:westGateD0.partIds,placement:westGateD0.placement};
+     });
+     const expectOff=(actual,hidden,label)=>deepStrictEqual(actual,{
+      hidden,disabled:hidden,pressed:'false',visible:false,phase:'idle',parts:[],placement:null
+     },label);
+     const go=async(id,kind)=>{
+      await page.locator('[data-'+kind+'="'+id+'"]').click();
+      await page.waitForFunction(id=>{
+       const {state}=window.__terrainDiagnostics();
+       return state.station===id&&state.ready;
+      },id);
+     };
+     const verifiedAtGate=async()=>{
+      await expect(toggle).toBeVisible();await expect(toggle).toBeEnabled();
+      expectOff(await readTrial(),false,'west gate return resets and enables D0');
+     };
+     const openD0=async()=>{
+      await toggle.click();await expect(trialStatus).toContainText('D0試験表示中');
+      const shown=await readTrial();
+      expect(shown.visible).toBe(true);expect(shown.parts).toHaveLength(8);expect(shown.pressed).toBe('true');
+     };
+     row.stationChecks=[];
+     await go(westGate,'exploration-station');await verifiedAtGate();
+     for(const [kind,locations] of [['station',fixed],['exploration-station',inner]]){
+      for(const id of locations){
+       await openD0();
+       await go(id,kind);
+       expectOff(await readTrial(),true,'D0 disabled and hidden at '+id+' after leaving with D0 active');
+       await go(westGate,'exploration-station');await verifiedAtGate();
+       row.stationChecks.push({kind,id,departure:'D0_ON',offsite:'hidden+disabled+no overlay',return:'enabled+D0_OFF'});
+      }
+     }
+     await openD0();await toggle.click();await verifiedAtGate();
+     for(const id of fixed){
+      await go(id,'station');
+      expectOff(await readTrial(),true,'D0 remains off during successive fixed switches: '+id);
+      row.stationChecks.push({kind:'station',id,departure:'D0_OFF',offsite:'hidden+disabled+no overlay'});
+     }
+     // Falsify precisely the old symptom without inventing a geometry failure:
+     // the actual offsite overlay stays gone but its control becomes operable.
+     const originalControls=await toggle.evaluate(button=>{
+      const trial=button.closest('#west-gate-d0-trial'),panel=button.closest('#west-gate-door-inspection');
+      const saved={trialHidden:trial.hidden,panelHidden:panel.hidden,disabled:button.disabled};
+      trial.hidden=false;panel.hidden=false;button.disabled=false;
+      return saved;
+     });
+     try{
+      await expect(toggle).toBeVisible();await expect(toggle).toBeEnabled();
+      const stale=await readTrial();
+      expect(stale.visible).toBe(false);expect(stale.hidden).toBe(false);expect(stale.disabled).toBe(false);
+      throws(()=>expectOff(stale,true,'synthetic stale offsite control'),{code:'ERR_ASSERTION'});
+     }finally{
+      await toggle.evaluate((button,saved)=>{
+       button.closest('#west-gate-d0-trial').hidden=saved.trialHidden;
+       button.closest('#west-gate-door-inspection').hidden=saved.panelHidden;
+       button.disabled=saved.disabled;
+      },originalControls);
+     }
+     expectOff(await readTrial(),true,'negative control restored');
+     await go(westGate,'exploration-station');await verifiedAtGate();await openD0();await toggle.click();await verifiedAtGate();
+     row.checks.push('D0 ON: all 9 fixed and 7 other inner stations hide and disable toggle; each return resets it and real re-open works');
+     row.checks.push('D0 OFF: all nine successive fixed stations keep toggle hidden/disabled; synthetic stale control rejected');
+     row.stateChecks=[];
+     await page.locator('#west-gate-side-right').click();
+     expect((await snap(page)).westGateDoor.side).toBe('right');
+     expectOff(await readTrial(),true,'right selection excludes the left D0 trial');
+     await go('bank','station');
+     expectOff(await readTrial(),true,'right inspection → bank has no stale D0 action');
+     await go(westGate,'exploration-station');await verifiedAtGate();
+     expect((await snap(page)).westGateDoor.side).toBe('left');
+     row.stateChecks.push({action:'right observation then fixed travel',destination:'bank',return:'left observation, D0 re-enabled and OFF'});
+     for(const [mode,comparison,drama,id] of [['c','restored',false,'moat'],['a','current',true,'passage']]){
+      // Each starts from a newly enabled overlay at the real West Gate.
+      await openD0();
+      await page.locator('[data-landscape-mode="'+mode+'"]').click();await ready(page);
+      expectOff(await readTrial(),true,'D0 unavailable in landscape mode '+mode);
+      await go(id,'station');
+      expectOff(await readTrial(),true,'no stale D0 control at '+id+' in landscape '+mode);
+      await go(westGate,'exploration-station');
+      const arrival=await snap(page);
+      expect(arrival.reconstruction.comparison).toBe(comparison);expect(arrival.state.drama).toBe(drama);
+      expectOff(await readTrial(),true,'West Gate return preserves landscape eligibility in '+mode);
+      await page.locator('[data-landscape-mode="cd"]').click();await ready(page);await verifiedAtGate();
+      row.stateChecks.push({action:'landscape mode '+mode,destination:id,return:'ineligible until C+D restored'});
+     }
+     row.checks.push('right/left observation and A/C/C+D landscape modes preserve D0 eligibility across travel and returns');
+    }
+
     await page.locator('[data-exploration-station="ic-station-westmoat"]').click();
     await page.waitForFunction(()=>window.__terrainDiagnostics().state.station==='ic-station-westmoat');
     await expect(panel).toBeHidden();
@@ -199,6 +303,8 @@ for(const engine of process.env.WEST_GATE_ENGINE?[process.env.WEST_GATE_ENGINE]:
  await browser.close();
 }
 report.finishedAt=new Date().toISOString();
-report.complete=report.rows.length===16&&report.rows.every(r=>r.status==='PASS'&&r.checks.length===14);
+const expanded=r=>r.motion==='no-preference'&&[390,1280].includes(r.width);
+report.complete=report.rows.length===16&&report.rows.filter(expanded).length===4&&report.rows.every(r=>
+ r.status==='PASS'&&(expanded(r)?r.checks.length===17&&r.stationChecks.length===25&&r.stateChecks.length===3:r.checks.length===14));
 await save();
 if(!report.complete)process.exitCode=1;

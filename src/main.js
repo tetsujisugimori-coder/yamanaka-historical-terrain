@@ -454,6 +454,8 @@ async function initialize(features){
   if(westernMeta.stations.includes(p)&&westernGroup.children.length&&!westernUnavailable)heights.push(sampleSurfaceHeight(westernGroup.children.flatMap(g=>g.children).filter(o=>o.userData.surface),e,n,state.exaggeration));
   const y=Math.max(...heights)*state.exaggeration+1.7;state.station=p.id;controls.enabled=false;camera.fov=p.fov??38;camera.updateProjectionMatrix();syncNavigationControls();if(p.elementId)select(p.elementId);
   camera.position.set(e,y,-n);controls.target.set(p.look[0],y-p.lookDown,-p.look[1]);camera.lookAt(controls.target);
+  // Committing any fixed station changes D0 eligibility, even without an element selection.
+  gateTrial.sync();
   $('#station-status').textContent=p.name+'：固定観察、足場はA/Cの高い方＋1.7m。左右ドラッグ・矢印で周囲を見る。自由歩行なし。史実の経路ではありません。';render();
  }));
  let lookPointer;
