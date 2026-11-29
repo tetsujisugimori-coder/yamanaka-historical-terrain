@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>西木戸口 | C / D2 比較検証</title><link rel="stylesheet" href="./view.css"></head><body><main>
+<header><p class="kicker">山中城 / 西木戸口 / ISSUE 67</p><h1>西木戸口の門を比べる</h1><p>同じ門中心から、推定Cと供給D2の柱間隔・接地・見え方を比較します。</p><span class="badge">オフライン検証専用 · 正式採用・本番配置は未承認</span></header>
+<section class="workspace" aria-label="模型比較">
+<aside id="controls">
+<label>模型<select id="model"><option value="both">C ＋ D2（重ね合わせ）</option><option value="c">推定Cのみ</option><option value="d2">供給D2のみ</option></select></label>
+<label>視点<select id="view"><option value="front">正面</option><option value="back">背面</option><option value="side">側面（北）</option><option value="top">俯瞰</option><option value="footL">柱脚拡大（北）</option><option value="footR">柱脚拡大（南）</option><option value="station">既存観察地点（西木戸口）</option></select></label>
+<label>D2 門扉<select id="pose"><option value="closed">閉鎖</option><option value="left">左開</option><option value="right">右開</option><option value="both">両開</option></select></label>
+<label class="check"><input id="terrain" type="checkbox" checked> 照合用の地表メッシュを表示</label>
+<p class="small">推定Cは既存GLBの固定姿勢（わずかに開いた表現、±0.20 rad）です。拡大時に地表を隠すと埋没部分も観察できます。</p>
+</aside>
+<div class="diagram"><canvas id="diagram" role="img" aria-label="推定CとD2の比較描画"></canvas><p id="status" role="status" aria-live="polite">固定資料を確認中…</p></div>
+</section>
+<div class="cards">
+<article><h2><span class="c dot"></span>A · 推定C</h2><p class="number">4,200 <small>mm</small></p><p>山中城の既存模型。現行GLBの座標と部品をそのまま使用。推定であり、確定した史実ではありません。</p></article>
+<article><h2><span class="d dot"></span>B · D2正本</h2><p class="number">4,600 <small>mm</small></p><p>城郭3D部品ライブラリから供給された試作。各柱はCより200 mm外側。31配置・14接続。</p></article>
+<article><h2>C · 別設計の要否</h2><p class="number">400 <small>mm差</small></p><p>供給側の検証では左右を各200 mm寄せるだけで閉鎖時に横桟が360 mm重複。4,200 mm対応は別設計の検討対象です。</p></article>
+</div>
+<p class="small">開放姿勢で扉下面が復元地表面を下回ったため、D2の現位置への試験配置はHOLD。現在地形のDEMと復元面は別物です。</p>
+<p class="small">比較描画は固定GLBの三角形を投影した観察用資料です。色、重ね順や見かけの接触は、現地施工の適合・実CAD干渉・連続動作の保証になりません。</p>
+<details><summary>固定版と座標</summary><p id="versions"></p><p>CAD Z上・mm → 組立 Z上・m。GLB Y上・m → 組立への逆変換後、公式の各姿勢を適用。組立座標 (X,Y,Z) → 山中城の局所 (東,北,標高) = (−191 + Y − 0.2, −35 − X, 548.6599731445312 + Z) m。</p><p>EPSG:6676：東・北に固定データ原点 (44862.121277226666, −93478.07235405142) m を加算。標高は模型が採用する基準のままです。現地計測ではありません。</p></details>
+</main><script type="module" src="./viewer.mjs"></script></body></html>
