@@ -18,5 +18,9 @@
 - [三島市の山中城跡環境整備事業](https://www.city.mishima.shizuoka.jp/page/1301.html)に北ノ丸の門と解釈される掘立柱跡と平石の階段。[八王子市保存管理計画 p.7](https://www.city.hachioji.tokyo.jp/shisei/001/001/005/004/p007754_d/fil/hozonkanri09.pdf#page=7)に御主殿入口の石敷き階段・踊り場・側溝・石垣。いずれも西木戸口寸法の直接根拠ではない。横浜市の茅ヶ崎城は道路状遺構等まで。鴨居城の同定はUNKNOWN。低地側の取付き・側溝の出口を一緒に記録できる遺構図の再調査が次工程。
 
 ## 技術と証拠の判定（Windows実機未使用）
-- Work Cloud Debian 13、QGIS 3.40.6の9レイヤーを再読込、Blender 4.3.2で編集原本再読込、全GLBを別読み込み。既存アプリ642/642・ビルドPASS、静的構文検査PASS。FreeCADは初回GUI起動が失敗したが、CLIで第8便CAD/STEP 4対の体積・外寸が一致し、B1の9ソリッドのFCStd/STEP再読込と体積交差なし（閾値0.001 mm³）を確認。Chromium起動はソケット制限でNOT_TESTED、WPE WebKit 26.0は同梱ライブラリーを復旧した別試行で1365px／390pxともPASS（地形8切替・幅2型・4姿勢）。実機Safari未検証。最終判定は別審査。GitHub Actions NOT_RUN（未承認）、運用上の推奨はHOLD。現位置の実採用・公開置換・既存HOLD解除なし。
+- Work Cloud Debian 13、QGIS 3.40.6の9レイヤーを再読込、Blender 4.3.2で編集原本再読込、全GLBを別読み込み。既存アプリ642/642・ビルドPASS、静的構文検査PASS。FreeCADは初回GUI起動が失敗したが、CLIで第8便CAD/STEP 4対の体積・外寸が一致し、B1の9ソリッドのFCStd/STEP再読込と体積交差なし（閾値0.001 mm³）を確認。フルChromiumの初回起動はソケット制限で未達。隔離したChromium headless shell r1194の追試と、同梱ライブラリーを復旧したWPE WebKit 26.0はそれぞれ1365px／390pxともPASS（地形8切替・幅2型・4姿勢）。実機Safari未検証。最終判定は別審査。GitHub Actions NOT_RUN（未承認）、運用上の推奨はHOLD。現位置の実採用・公開置換・既存HOLD解除なし。
 - 旧PR #76の `RESULTS.md` は初回の Chromium ソケット制限、WebKit依存不足の記録。当該コードを消さず、後続の別セッションでの Chromium・WPE WebKit 各18/18は [固定版独立審査](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/pull/76#pullrequestreview-6168889673) を参照。後続結果はPR #76に限り、PR #76の成功を今回の差分の結果として転記しない。
+
+### 表示追補：踏面と地形が同じ高さの箇所
+
+初回のChromium画像では、同じ高さにある地形ポリゴンと踏面で緑色の斑点が出た。踏面材質だけに視覚上の深度バイアスを指定し、4案の踏面（9／10／9／10面）が識別されたことをブラウザー試験で確認した。座標・GLB・CAD・地形量・接触判定に変更はない。先行画像は証拠として残した。Chromium headless shellとWPE WebKitの1365px／390pxで操作を追試し、Chromiumの両幅の画像で斑点解消を確認。表示ラベルも「C1派生の階段比較」に直し、既存推定Cとは区別した。
