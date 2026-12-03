@@ -1,0 +1,383 @@
+{
+  "baseline": {
+    "HEAD": "e4fd0f498c32d2f83df9b9834110fbc43f5f9846",
+    "tree": "681e0fe24dbaa50ad07586e20905d78a5f07124d",
+    "C1_sha256": "acc376f240361eb45f27f5929c0e3afabb2e4ee07a0e6ddee19afdf3238e920c",
+    "B1_sha256": "081ce9e4f5e978448987c60efa8d95cf6c168b8174e5266dfe10bf205d5040c8",
+    "DEM1A_sha256": "4da1dea8ef87e7bb0dbeb3a0edbf9959f2e93b5753343bb9224eee44bd10c850"
+  },
+  "crs": "EPSG:6676",
+  "origin_E_N_H_m": [
+    44671.121277226666,
+    -93513.07235405142,
+    548.66
+  ],
+  "grid_pitch_m": 0.125,
+  "source_B1_direction_recheck": {
+    "DEM1A": {
+      "west_e_minus8_m": 541.0701599121094,
+      "east_e_minus7_m": 541.5355072021484,
+      "outward_west_delta_m": -0.4653472900390625,
+      "eastward_grade_pct": 46.53472900390625
+    },
+    "existing_C": {
+      "west_e_minus8_m": 545.6740112304688,
+      "east_e_minus7_m": 546.7694702148438,
+      "outward_west_delta_m": -1.095458984375,
+      "eastward_grade_pct": 109.5458984375
+    },
+    "C1": {
+      "west_e_minus8_m": 545.674011144638,
+      "east_e_minus7_m": 546.7694702482223,
+      "outward_west_delta_m": -1.0954591035842896,
+      "eastward_grade_pct": 109.54591035842896
+    },
+    "B1_terrain": {
+      "west_e_minus8_m": 545.674011144638,
+      "east_e_minus7_m": 546.7694702482223,
+      "outward_west_delta_m": -1.0954591035842896,
+      "eastward_grade_pct": 109.54591035842896
+    }
+  },
+  "extent_local_E_N_m": [
+    -18.0,
+    -12.0,
+    8.0,
+    10.0
+  ],
+  "start_candidates": {
+    "P1": {
+      "E_N_m": [
+        -10.5,
+        0
+      ],
+      "C_m": 542.2882385253906,
+      "DEM1A_m": 540.3223571777344,
+      "local_abs_longitudinal_grade_pct": 140.313720703125
+    },
+    "P2": {
+      "E_N_m": [
+        -10.5,
+        6
+      ],
+      "C_m": 541.9379272460938,
+      "DEM1A_m": 539.599609375,
+      "local_abs_longitudinal_grade_pct": 154.01611328125
+    },
+    "P3": {
+      "E_N_m": [
+        -9.25,
+        -6
+      ],
+      "C_m": 544.3185577392578,
+      "DEM1A_m": 541.2607727050781,
+      "local_abs_longitudinal_grade_pct": 125.55694580078125
+    },
+    "P4": {
+      "E_N_m": [
+        -12.0,
+        -7.0
+      ],
+      "C_m": 540.9909057617188,
+      "DEM1A_m": 540.2411193847656,
+      "local_abs_longitudinal_grade_pct": 106.9122314453125
+    }
+  },
+  "selected": "R5",
+  "options": {
+    "R1": {
+      "start": "P1",
+      "title": "直線延長",
+      "model": {
+        "sha256": "34de593481a72849a4e67868bab96baf4ec749746f6de2591d7dde395d813c3d",
+        "sizeBytes": 2655064
+      },
+      "length_m": 14.500000000000004,
+      "total_rise_m": 6.339261475801436,
+      "outer_treads": 25,
+      "all_b1_treads": 9,
+      "outer_tread_mm": [
+        101.99999999999854,
+        102.00000000000031
+      ],
+      "max_discrete_riser_mm": 179.24926891326808,
+      "max_ramp_grade_pct": 13.500003814697248,
+      "width_m": 1.5,
+      "upper_landing_m": [
+        0.75,
+        1.5
+      ],
+      "lower_landing_axis_m": 0.9500000000000002,
+      "soil": {
+        "cut_m3": 1.9391549746230041,
+        "fill_m3": 5.162041758266816,
+        "area_m2": 31.09375,
+        "max_cut_m": 0.5278955030441286,
+        "max_fill_m": 1.0263183607101434
+      },
+      "plan_EN": [
+        [
+          -10.5,
+          0.0
+        ],
+        [
+          -7.95,
+          0.0
+        ],
+        [
+          -7.0,
+          0.0
+        ]
+      ],
+      "outlet": null,
+      "foundation_volume_overlap_not_assessed": true,
+      "new_deck_moving_separation_m": {
+        "D4200": 0.9671932240543766,
+        "D2": 0.7674763318508944
+      },
+      "outside_seat_max_sampled_gap_mm": 0.0,
+      "outside_tread_max_sampled_terrain_protrusion_mm": 0.0
+    },
+    "R2": {
+      "start": "P2",
+      "title": "折返し",
+      "model": {
+        "sha256": "49ae047df1019f75842cd087d9386997e758892ae0128b233a4361d8d4000ba8",
+        "sizeBytes": 2656820
+      },
+      "length_m": 21.92785353675017,
+      "total_rise_m": 6.689572755098311,
+      "outer_treads": 29,
+      "all_b1_treads": 9,
+      "outer_tread_mm": [
+        314.13461374951214,
+        357.9455265819091
+      ],
+      "max_discrete_riser_mm": 173.9477515220642,
+      "max_ramp_grade_pct": 13.500003814697248,
+      "width_m": 1.5,
+      "upper_landing_m": [
+        0.75,
+        1.5
+      ],
+      "lower_landing_axis_m": 0.9500000000000002,
+      "soil": {
+        "cut_m3": 12.728100723732654,
+        "fill_m3": 9.367091856483698,
+        "area_m2": 48.6484375,
+        "max_cut_m": 1.6391679602074802,
+        "max_fill_m": 1.8370873642181662
+      },
+      "plan_EN": [
+        [
+          -10.5,
+          6.0
+        ],
+        [
+          -9.0,
+          2.75
+        ],
+        [
+          -8.3,
+          4.5
+        ],
+        [
+          -7.95,
+          0.0
+        ],
+        [
+          -7.0,
+          0.0
+        ]
+      ],
+      "outlet": null,
+      "foundation_volume_overlap_not_assessed": true,
+      "new_deck_moving_separation_m": {
+        "D4200": 0.9671932240543766,
+        "D2": 0.7674763318508944
+      },
+      "outside_seat_max_sampled_gap_mm": 1715.9062791454253,
+      "outside_tread_max_sampled_terrain_protrusion_mm": 1535.8930896124364
+    },
+    "R3": {
+      "start": "P4",
+      "title": "斜面横断",
+      "model": {
+        "sha256": "d056003eab7b6934c85bfa7d3d0e75941ea2dae720bcf7a479db03d26413a13b",
+        "sizeBytes": 2658116
+      },
+      "length_m": 20.056722344636277,
+      "total_rise_m": 7.636594239473311,
+      "outer_treads": 32,
+      "all_b1_treads": 9,
+      "outer_tread_mm": [
+        251.62735648297823,
+        254.66329743747656
+      ],
+      "max_discrete_riser_mm": 181.52691359434047,
+      "max_ramp_grade_pct": 13.500003814697248,
+      "width_m": 1.5,
+      "upper_landing_m": [
+        0.75,
+        1.5
+      ],
+      "lower_landing_axis_m": 0.9500000000000002,
+      "soil": {
+        "cut_m3": 6.43423214240598,
+        "fill_m3": 13.605593200790398,
+        "area_m2": 49.578125,
+        "max_cut_m": 0.8938940244900415,
+        "max_fill_m": 1.8461824464099434
+      },
+      "plan_EN": [
+        [
+          -12.0,
+          -7.0
+        ],
+        [
+          -10.0,
+          -4.1
+        ],
+        [
+          -7.95,
+          0.0
+        ],
+        [
+          -7.0,
+          0.0
+        ]
+      ],
+      "outlet": null,
+      "foundation_volume_overlap_not_assessed": true,
+      "new_deck_moving_separation_m": {
+        "D4200": 0.9671932240543766,
+        "D2": 0.7674763318508944
+      },
+      "outside_seat_max_sampled_gap_mm": 0.0,
+      "outside_tread_max_sampled_terrain_protrusion_mm": 0.0
+    },
+    "R4": {
+      "start": "P1",
+      "title": "切通し寄り",
+      "model": {
+        "sha256": "cfe456a4038dc591525e02c1e01a8f93713081e7ca3720157492db68e3907a1d",
+        "sizeBytes": 2655496
+      },
+      "length_m": 14.500000000000004,
+      "total_rise_m": 6.339261475801436,
+      "outer_treads": 26,
+      "all_b1_treads": 9,
+      "outer_tread_mm": [
+        91.66666666666589,
+        100.00000000000142
+      ],
+      "max_discrete_riser_mm": 175.73457736594912,
+      "max_ramp_grade_pct": 13.500003814697248,
+      "width_m": 1.5,
+      "upper_landing_m": [
+        0.75,
+        1.5
+      ],
+      "lower_landing_axis_m": 0.9500000000000002,
+      "soil": {
+        "cut_m3": 1.9573844778775102,
+        "fill_m3": 0.0,
+        "area_m2": 14.859375,
+        "max_cut_m": 0.5278955030441286,
+        "max_fill_m": 0.0
+      },
+      "plan_EN": [
+        [
+          -10.5,
+          0.0
+        ],
+        [
+          -8.5,
+          0.0
+        ],
+        [
+          -7.95,
+          0.0
+        ],
+        [
+          -7.0,
+          0.0
+        ]
+      ],
+      "outlet": null,
+      "foundation_volume_overlap_not_assessed": true,
+      "new_deck_moving_separation_m": {
+        "D4200": 0.9671932240543766,
+        "D2": 0.7674763318508944
+      },
+      "outside_seat_max_sampled_gap_mm": 772.7015923499985,
+      "outside_tread_max_sampled_terrain_protrusion_mm": 0.0
+    },
+    "R5": {
+      "start": "P3",
+      "title": "斜面横断＋二つの踊り場",
+      "model": {
+        "sha256": "fe04d0ba3c2518457863caea7f55538cec7f0631a5e4b9177f83c2ab3eb2b7ee",
+        "sizeBytes": 2653572
+      },
+      "length_m": 18.089218191268333,
+      "total_rise_m": 4.308942261934249,
+      "outer_treads": 14,
+      "all_b1_treads": 9,
+      "outer_tread_mm": [
+        381.37272794773725,
+        381.3727279477385
+      ],
+      "max_discrete_riser_mm": 190.00000000000617,
+      "max_ramp_grade_pct": 13.500003814697248,
+      "width_m": 1.5,
+      "upper_landing_m": [
+        0.75,
+        1.5
+      ],
+      "lower_landing_axis_m": 0.9500000000000002,
+      "soil": {
+        "cut_m3": 5.213961138544692,
+        "fill_m3": 12.700242447795118,
+        "area_m2": 42.765625,
+        "max_cut_m": 1.0239351019739251,
+        "max_fill_m": 2.016220431327788
+      },
+      "plan_EN": [
+        [
+          -9.25,
+          -6.0
+        ],
+        [
+          -7.95,
+          0.0
+        ],
+        [
+          -7.0,
+          0.0
+        ]
+      ],
+      "outlet": {
+        "center_ENZ_m": [
+          -10.922787768032157,
+          -5.745895983593035,
+          542.175244803149
+        ],
+        "recipient": "same R5 pre-ditch hypothesis (west slope)",
+        "mouth_matches_pre_ditch_surface_m": 0.0,
+        "physical_discharge": "UNKNOWN"
+      },
+      "foundation_volume_overlap_not_assessed": true,
+      "new_deck_moving_separation_m": {
+        "D4200": 0.9671932240543766,
+        "D2": 0.7674763318508944
+      },
+      "outside_seat_max_sampled_gap_mm": 0.0,
+      "outside_tread_max_sampled_terrain_protrusion_mm": 0.0
+    }
+  },
+  "approach_surface_asset": {
+    "sha256": "1326490dba871ce036073d42bcb2109b6665184266cf41b38140b9e1cf6672ab",
+    "sizeBytes": 1171296
+  }
+}
