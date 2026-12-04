@@ -1,0 +1,411 @@
+{
+  "schema": 1,
+  "fixed_79_HEAD": "c1714057abe08b65be3368d29f73c797bc890e18",
+  "fixed_79_tree": "f30f864ccf3d04d5c772667112cf1606d278bfd2",
+  "origin_E_N_H_m": [
+    44671.121277226666,
+    -93513.07235405142,
+    548.66
+  ],
+  "crs": "EPSG:6676",
+  "glb_axes": "E, UP, -N; metres",
+  "selected_fence": "C3",
+  "selected_simple_gate": "D0 (not installed)",
+  "earthwork_new": {
+    "cut_m3": 0,
+    "fill_m3": 0,
+    "changed_m2": 0
+  },
+  "scope": "D series comparison-only; no acceptance implied. Original D3 and prior assets immutable.",
+  "variants": {
+    "C1": {
+      "title": "門の両脇に各1区画（位置固定の素案）",
+      "rows": [
+        {
+          "type": "fence",
+          "E": -0.2,
+          "N": 5.2,
+          "H": -0.4149999964237213,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.0050000000000000044,
+            0.4983425903320312
+          ],
+          "min_plan_route_reserve_m": 1.940000006785734,
+          "min_gate_envelope_plan_separation_m": -0.03000000000000011,
+          "min_drain_plan_reserve_m": 9.091330897038036,
+          "min_fence_lower_rail_ground_clearance_m": 0.18605968457031224,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "C1_North"
+        },
+        {
+          "type": "fence",
+          "E": -0.2,
+          "N": -5.2,
+          "H": -0.4149999964237213,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.0050000000000000044,
+            0.35824859246611596
+          ],
+          "min_plan_route_reserve_m": 1.940000006785734,
+          "min_gate_envelope_plan_separation_m": -0.03000000000000011,
+          "min_drain_plan_reserve_m": 9.182986588871517,
+          "min_fence_lower_rail_ground_clearance_m": 0.3262972371237275,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "C1_South"
+        }
+      ],
+      "status": "COMPARISON_ONLY",
+      "placements": 2,
+      "parts": 14,
+      "source_parts_reused_pct": 100.0,
+      "new_earthwork_cut_fill_m3_and_m2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "C2": {
+      "title": "斜面接続まで延長する比較（3区画）",
+      "rows": [
+        {
+          "type": "fence",
+          "E": -0.2,
+          "N": 5.2,
+          "H": -0.4149999964237213,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.0050000000000000044,
+            0.4983425903320312
+          ],
+          "min_plan_route_reserve_m": 1.940000006785734,
+          "min_gate_envelope_plan_separation_m": -0.03000000000000011,
+          "min_drain_plan_reserve_m": 9.091330897038036,
+          "min_fence_lower_rail_ground_clearance_m": 0.18605968457031224,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "C2_North"
+        },
+        {
+          "type": "fence",
+          "E": -0.2,
+          "N": -5.2,
+          "H": -0.4149999964237213,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.0050000000000000044,
+            0.35824859246611596
+          ],
+          "min_plan_route_reserve_m": 1.940000006785734,
+          "min_gate_envelope_plan_separation_m": -0.03000000000000011,
+          "min_drain_plan_reserve_m": 9.182986588871517,
+          "min_fence_lower_rail_ground_clearance_m": 0.3262972371237275,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "C2_South"
+        },
+        {
+          "type": "fence",
+          "E": -2.7,
+          "N": -6.2,
+          "H": -0.6477148699760423,
+          "yaw_deg": 0.0,
+          "post_embed_m": [
+            0.0050000000000000044,
+            0.5584729301929464
+          ],
+          "min_plan_route_reserve_m": 3.224061717733644,
+          "min_gate_envelope_plan_separation_m": 3.3699999999999997,
+          "min_drain_plan_reserve_m": 5.114067082727649,
+          "min_fence_lower_rail_ground_clearance_m": 0.13286006980705356,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "C2_Extra"
+        }
+      ],
+      "status": "COMPARISON_ONLY",
+      "placements": 3,
+      "parts": 21,
+      "source_parts_reused_pct": 100.0,
+      "new_earthwork_cut_fill_m3_and_m2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "C3": {
+      "title": "地形に合わせた最小限の試験表示",
+      "rows": [
+        {
+          "type": "fence",
+          "E": -0.25,
+          "N": 6.4,
+          "H": 0.04813336873975927,
+          "yaw_deg": 100.0,
+          "post_embed_m": [
+            0.0049999999999999975,
+            0.01732540897495232
+          ],
+          "min_plan_route_reserve_m": 3.1645772007964696,
+          "min_gate_envelope_plan_separation_m": 1.1945771979697655,
+          "min_drain_plan_reserve_m": 9.846103778662942,
+          "min_fence_lower_rail_ground_clearance_m": 0.6669810090098338,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "C3_North"
+        },
+        {
+          "type": "fence",
+          "E": -0.25,
+          "N": -5.9,
+          "H": -0.12721105496995144,
+          "yaw_deg": 95.0,
+          "post_embed_m": [
+            0.0049999999999999906,
+            0.0516826314330423
+          ],
+          "min_plan_route_reserve_m": 2.634255259772585,
+          "min_gate_envelope_plan_separation_m": 0.6642530229848372,
+          "min_drain_plan_reserve_m": 9.075186435228375,
+          "min_fence_lower_rail_ground_clearance_m": 0.6290978416147199,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "C3_South"
+        }
+      ],
+      "status": "SELECTED_REFERENCE",
+      "placements": 2,
+      "parts": 14,
+      "source_parts_reused_pct": 100.0,
+      "new_earthwork_cut_fill_m3_and_m2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "D1": {
+      "title": "城外進入路上に簡易木戸",
+      "rows": [
+        {
+          "type": "gate",
+          "E": -12.004236809402155,
+          "N": -31.85548466126997,
+          "H": -6.542162905652183,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.004999999999999893,
+            0.1530552943644814
+          ],
+          "min_plan_route_reserve_m": -0.7837214527956831,
+          "min_gate_envelope_plan_separation_m": 30.22367448620719,
+          "min_drain_plan_reserve_m": 24.96458978480237,
+          "min_fence_lower_rail_ground_clearance_m": null,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "D1_SimpleGate"
+        }
+      ],
+      "status": "COMPARISON_ONLY",
+      "placements": 1,
+      "parts": 7,
+      "source_parts_reused_pct": 100.0,
+      "new_earthwork_cut_fill_m3_and_m2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "D2": {
+      "title": "門前平場に簡易木戸",
+      "rows": [
+        {
+          "type": "gate",
+          "E": -3.12,
+          "N": 0.0,
+          "H": -0.509999988079071,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.0050000000000000044,
+            0.0050000000000000044
+          ],
+          "min_plan_route_reserve_m": -0.7847150997150968,
+          "min_gate_envelope_plan_separation_m": 2.341,
+          "min_drain_plan_reserve_m": 4.773812337564655,
+          "min_fence_lower_rail_ground_clearance_m": null,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "D2_SimpleGate"
+        }
+      ],
+      "status": "COMPARISON_ONLY",
+      "placements": 1,
+      "parts": 7,
+      "source_parts_reused_pct": 100.0,
+      "new_earthwork_cut_fill_m3_and_m2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "D3": {
+      "title": "城内道に簡易木戸",
+      "rows": [
+        {
+          "type": "gate",
+          "E": 3.35,
+          "N": 0.0,
+          "H": -0.08137500017881369,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.0050000000000000044,
+            0.014000000357627482
+          ],
+          "min_plan_route_reserve_m": -0.7836923076923074,
+          "min_gate_envelope_plan_separation_m": -0.035,
+          "min_drain_plan_reserve_m": 11.24379831802109,
+          "min_fence_lower_rail_ground_clearance_m": null,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "D3_SimpleGate"
+        }
+      ],
+      "status": "COMPARISON_ONLY",
+      "placements": 1,
+      "parts": 7,
+      "source_parts_reused_pct": 100.0,
+      "new_earthwork_cut_fill_m3_and_m2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "D4": {
+      "title": "木柵に簡易木戸を接続",
+      "rows": [
+        {
+          "type": "gate",
+          "E": -1.35,
+          "N": 3.8,
+          "H": -0.1692205476760866,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.0050000000000000044,
+            0.1345821808278563
+          ],
+          "min_plan_route_reserve_m": 1.965,
+          "min_gate_envelope_plan_separation_m": 0.571742119849941,
+          "min_drain_plan_reserve_m": 6.9974607711209265,
+          "min_fence_lower_rail_ground_clearance_m": null,
+          "sample_scope": "Regular samples on D3 triangle interpolation; .035 m planar sampling reserve; physical fit not inferred",
+          "name": "D4_SimpleGate"
+        },
+        {
+          "type": "fence",
+          "E": -1.35,
+          "N": 0.2749999999999999,
+          "H": -0.1692205476760866,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            -0.09239692807197544,
+            -0.021121550798415878
+          ],
+          "min_plan_route_reserve_m": -0.7629913949050636,
+          "min_gate_envelope_plan_separation_m": 0.571,
+          "min_drain_plan_reserve_m": 7.6028161295133465,
+          "min_fence_lower_rail_ground_clearance_m": 0.7071060907201766,
+          "sample_scope": "Shared connector datum; terrain diagnostics require recomputation after datum adjustment",
+          "name": "D4_Fence_1"
+        },
+        {
+          "type": "fence",
+          "E": -1.35,
+          "N": 7.324999999999999,
+          "H": -0.1692205476760866,
+          "yaw_deg": 90.0,
+          "post_embed_m": [
+            0.12768825992941887,
+            0.19758572101596225
+          ],
+          "min_plan_route_reserve_m": 4.0650000390410534,
+          "min_gate_envelope_plan_separation_m": 2.1795283922316275,
+          "min_drain_plan_reserve_m": 8.870388804378317,
+          "min_fence_lower_rail_ground_clearance_m": 0.4868165538863817,
+          "sample_scope": "Shared connector datum; terrain diagnostics require recomputation after datum adjustment",
+          "name": "D4_Fence_2"
+        }
+      ],
+      "status": "COMPARISON_ONLY",
+      "placements": 3,
+      "parts": 21,
+      "source_parts_reused_pct": 100.0,
+      "new_earthwork_cut_fill_m3_and_m2": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "hashes": {
+    "fence.fcstd": {
+      "sha256": "8d915710de1ada4713f2734320ead6b467ef4c600c9483988ed791ab7bc6c38a",
+      "size_bytes": 61089
+    },
+    "fence.glb": {
+      "sha256": "0a64c2ab5629e43d61b7f3ae719d532bc69322f57b0050af56fe393bb1f5a0cc",
+      "size_bytes": 17552
+    },
+    "fence.step": {
+      "sha256": "4f4861fc0a552525423f7609fb4303bc9ad3bf63df2d255b5f4f4fbd253e1523",
+      "size_bytes": 84032
+    },
+    "g0.fcstd": {
+      "sha256": "63fa0048a82479b4fe056543e38b5893c68c521e6d8bedb696be7361d2018aab",
+      "size_bytes": 37527
+    },
+    "g0.glb": {
+      "sha256": "c82d0f634570d3f0e87ced3f432d693e4703a5663d9ff1312e289cc65d02fe69",
+      "size_bytes": 291728
+    },
+    "g0.step": {
+      "sha256": "8c5a86222d342c66ef1934ac16b793389049e44d01bdc46ee36c265976c63493",
+      "size_bytes": 37530
+    },
+    "g1.glb": {
+      "sha256": "b1246b575cdf637f1e76ffa286d5bde7cda969815696713847d49dda02691e1d",
+      "size_bytes": 291948
+    },
+    "g1.step": {
+      "sha256": "f1e959946b0a38588afa55c8c821e4da16bf41e81929cb37eec37671b63605b7",
+      "size_bytes": 38459
+    },
+    "g2.glb": {
+      "sha256": "7eef6ef4e577bbdfdeca8250817220eb699aacc50ef8dc00efd494e8a2910cd2",
+      "size_bytes": 291948
+    },
+    "g2.step": {
+      "sha256": "f01e6b42f0608d606bff8cd904ea38420c8f6561c0a45920417321e5d2753838",
+      "size_bytes": 37826
+    },
+    "C1.glb": {
+      "sha256": "eb65cb388f3e8d409163ac3d597d5d52225f66717adb287e8987807a122ade02",
+      "size_bytes": 29940
+    },
+    "C2.glb": {
+      "sha256": "1143b8a927f4d28881c473e743e66916f776972697173dd4006fac1d8aabafb9",
+      "size_bytes": 44808
+    },
+    "C3.glb": {
+      "sha256": "514e7b25d32b18211d72f5eb1736faf069fa0a9e9563ead1658571920a1c3cb0",
+      "size_bytes": 29944
+    },
+    "D1.glb": {
+      "sha256": "d7b0267b33939cadc2d28a9eb11e606b937d5d1b3825b0acffd6023ee6ba6f7f",
+      "size_bytes": 290896
+    },
+    "D2.glb": {
+      "sha256": "b2d8bf3b8df11acf8bad105ee240a48a38ef34796a83596cbf7ed8b5450d69b2",
+      "size_bytes": 290868
+    },
+    "D3.glb": {
+      "sha256": "bf67a3c3728915da11ededd4d1d5b5d3e4a1967efb09bcbed321485747ddb33e",
+      "size_bytes": 290868
+    },
+    "D4.glb": {
+      "sha256": "04dce73e6358d6b633b5bc4d3b15fc068c00107fbadb80d6dcf3587341617f5b",
+      "size_bytes": 320776
+    }
+  }
+}
