@@ -1,0 +1,6 @@
+{
+  "comparison": "raw GLB accessor bytes vs CAD-derived XYZ after x,z,-y transform",
+  "matched": 66,
+  "largest_bound_error_m": 7.32421875682121e-06,
+  "control_inverted_axis_would_fail": true
+}
