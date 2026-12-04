@@ -1,0 +1,113 @@
+{
+  "placement": {
+    "C1": {
+      "parts": 14,
+      "tested_pairs": 91,
+      "positive_intersection_mm3": []
+    },
+    "C2": {
+      "parts": 21,
+      "tested_pairs": 210,
+      "positive_intersection_mm3": [
+        [
+          "C2_South_U01_Post_002",
+          "C2_Extra_U01_Rail_001",
+          205800.00000000076
+        ],
+        [
+          "C2_South_U01_Post_002",
+          "C2_Extra_U01_Rail_002",
+          205800.0000000007
+        ]
+      ]
+    },
+    "C3": {
+      "parts": 14,
+      "tested_pairs": 91,
+      "positive_intersection_mm3": []
+    },
+    "D1": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D1_45deg": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D1_90deg": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D2": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D2_45deg": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D2_90deg": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D3": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D3_45deg": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D3_90deg": {
+      "parts": 7,
+      "tested_pairs": 21,
+      "positive_intersection_mm3": []
+    },
+    "D4": {
+      "parts": 21,
+      "tested_pairs": 210,
+      "positive_intersection_mm3": []
+    },
+    "D4_45deg": {
+      "parts": 21,
+      "tested_pairs": 210,
+      "positive_intersection_mm3": []
+    },
+    "D4_90deg": {
+      "parts": 21,
+      "tested_pairs": 210,
+      "positive_intersection_mm3": []
+    }
+  },
+  "negative_duplicate": [
+    [
+      "U01_Post_001",
+      "FAULT_1mm_duplicate",
+      49170000.0
+    ]
+  ],
+  "fc_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "source_model_members": {
+    "fence_native_U01": 7,
+    "gate_native_B0": 7,
+    "fixed_gate_45_90_step_members": [
+      7,
+      7
+    ]
+  }
+}
