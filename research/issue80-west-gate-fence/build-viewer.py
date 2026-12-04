@@ -26,12 +26,14 @@ edit('index.html','<div class="scope">','''<section class="heritage-control" ari
 edit('index.html','<option value="detail">接地拡大</option>','<option value="detail">接地拡大</option><option value="fence-near">門と木柵の接続側</option><option value="fence-slope">木柵と斜面の接続側</option>')
 edit('index.html','<section id="route-comparison">','''<section id="defense-section"><h2>代表断面・門前の通路横断</h2>
 <p>固定D3の横断標本（杭・木柵の実形状は3Dで確認）。標本は門の近くに切り替えます。地盤の支持力・古い埋設深さを示しません。</p>
-<div id="defense-cross"></div></section>
+<div id="defense-cross"></div><figure class="fence-section"><img src="./defense/fence-section-1.svg" alt="採用C3の木柵に沿う代表断面"><figcaption>採用C3の供給部材の正投影境界と固定D3地表。柵支持の実物安全性は未確定。</figcaption></figure></section>
 <section id="route-comparison">''')
 edit('style.css','#c-fnd-comparison,#alternatives {','#c-fnd-comparison,#alternatives,#defense-section {')
 p=out/'style.css'
 with p.open('a') as f:f.write("""
 .heritage-control{margin:0 0 13px;padding:12px;background:#20332a;border:1px solid #61795f;border-radius:9px}.heritage-fields{display:grid;grid-template-columns:minmax(210px,2fr) 1fr 1fr;gap:9px;align-items:center}.heritage-fields .check{padding-top:0}.heritage-control p{font-size:13px;color:#ede1be}.heritage-control h2{color:#e9cf96}#defense-cross{max-width:820px}#defense-cross svg{display:block;width:100%}@media(max-width:615px){.heritage-fields{grid-template-columns:1fr 1fr}.heritage-fields label:first-child{grid-column:span 2}}
+
+.fence-section{margin:1rem 0;max-width:820px}.fence-section img{width:100%;height:auto}.fence-section figcaption{font-size:13px}
 """)
 edit('viewer.mjs',"import {createGlbAssembler} from './castle/assembly/stage4a/glb-scene.mjs';","import {createGlbAssembler} from './castle/assembly/stage4a/glb-scene.mjs';\nimport {createExhibit} from './defense/exhibit.mjs';")
 edit('viewer.mjs','let cfnd,stairs,approach;','let cfnd,stairs,approach,exhibit;')
@@ -41,6 +43,7 @@ edit('viewer.mjs',"function cameraView(mode,k){","""function cameraView(mode,k){
   diagnostics.routeCamera={mode,eye:camera.position.toArray(),target:orbit.target.toArray()};return;
  }
  if(mode==='fence-near'||mode==='fence-slope')mode='detail';""")
+edit('viewer.mjs'," const support=terrain.value==='A'&&!isPeripheral(k)?-3.4:0;"," if(!p[mode]||!t[mode]){mode='front';view.value=mode;diagnostics.view=mode;}\n const support=terrain.value==='A'&&!isPeripheral(k)?-3.4:0;")
 edit('viewer.mjs','  if(trial)shapes.add(trial.group);','''  if(trial)shapes.add(trial.group);
   exhibit?.apply(shapes,k,s,fencePose);''')
 edit('viewer.mjs','  routeChart(s);routeCross(s);','''  routeChart(s);routeCross(s);

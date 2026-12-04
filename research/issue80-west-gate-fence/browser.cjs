@@ -3,14 +3,14 @@ const {strict:a}=require('node:assert');
 const fs=require('node:fs');
 const [engine='chromium',width='1280',mode='final']=process.argv.slice(2);
 const old= '/workspace/scratch/e622c1e9421e/.gate-right.zUcVPq/';
-const conf={chromium:{executablePath:old+'browsers/chromium_headless_shell-1194/chrome-linux/headless_shell',args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader','--disable-dev-shm-usage']},webkit:{executablePath:old+'browsers/webkit-2215/pw_run.sh',env:{...process.env,WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS:'1',LIBGL_ALWAYS_SOFTWARE:'1',LD_LIBRARY_PATH:old+'wk-libs'}}};
+const conf={chromium:{executablePath:old+'browsers/chromium_headless_shell-1194/chrome-linux/headless_shell',args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader','--disable-dev-shm-usage']},webkit:{executablePath:process.env.WPE_EXEC||'/tmp/yama-defense/web/run-wpe.sh',env:{...process.env,WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS:'1',LIBGL_ALWAYS_SOFTWARE:'1',LD_LIBRARY_PATH:old+'wk-libs'}}};
 const errors=[], off=[], good=[];
 const root='http://127.0.0.1:8774/';
 const check=(name,b)=>{a.ok(b,name);good.push(name)};
 const wait=async(p,expr)=>p.waitForFunction(expr,undefined,{timeout:20000});
 const select=async(p,id,val,expr)=>{await p.selectOption('#'+id,val);if(expr)await wait(p,expr)};
 const frame=async(p,name,only)=> {
- const out='evidence/'+engine+'-'+width+'-'+name+'.png';
+ const out=(process.env.FRAMES||'evidence')+'/'+engine+'-'+width+'-'+name+'.png';
  const loc=only?p.locator(only):p.locator('#viewport');await loc.screenshot({path:out,timeout:20000});
 };
 (async()=>{
@@ -62,8 +62,9 @@ try{
  await select(p,'pose','both',()=>window.y73.status==='ready'&&window.y73.pose==='both');
  await select(p,'terrain','R5',()=>window.y73.status==='ready'&&window.y73.terrain==='R5');
  check('R5 and other legacy comparison options retained',!(await read()).defense.active);
+ await select(p,'view','landing',()=>window.y73.view==='landing');
  await select(p,'model','fence',()=>window.y73.status==='ready'&&window.y73.model==='fence');
- check('supplied fence and simple gate source display remains selectable',!(await read()).defense.active);
+ check('supplied fence and simple gate source display remains selectable',!(await read()).defense.active&&(await read()).view==='front');
  check('no page errors / external network',!errors.length&&!off.length);
  console.log(JSON.stringify({status:'PASS',engine,width,version:browser.version(),mode,good,errors,off}));
 } finally {await browser.close()}
