@@ -44,10 +44,18 @@ try{
      const w=await read();check('comparison '+key,w.defense.meshes>0);
      if(engine==='chromium'&&width==='1280'&&key.startsWith('C'))await frame(p,'option-'+key);
    }
+   await select(p,'defense-option','D4',()=>window.y73.status==='ready'&&window.y73.defense.option==='D4');
+   check('D4 true split: 7 gate / 14 fence',(await read()).defense.meshes===21&&(await read()).defense.doors===7);
    await p.uncheck('#defense-door-visible');
    await wait(p,()=>window.y73.status==='ready'&&window.y73.defense.doors===0);
-   check('simple-gate visibility toggle',(await read()).defense.doors===0);
+   check('D4 hide door only leaves 14 fence',(await read()).defense.meshes===14);
    await p.check('#defense-door-visible');
+   await wait(p,()=>window.y73.status==='ready'&&window.y73.defense.doors===7);
+   await p.uncheck('#defense-fence-visible');
+   await wait(p,()=>window.y73.status==='ready'&&window.y73.defense.meshes===7);
+   check('D4 hide fence only leaves 7 gate',(await read()).defense.doors===7);
+   await p.check('#defense-fence-visible');
+   await wait(p,()=>window.y73.status==='ready'&&window.y73.defense.meshes===21);
    await select(p,'defense-option',variant,`()=>window.y73.status==='ready'&&window.y73.defense.option==='${variant}'`);
    if(engine==='chromium'&&width==='1280'){
      for(const id of ['route','front','walk','east','fence-near','fence-slope']){

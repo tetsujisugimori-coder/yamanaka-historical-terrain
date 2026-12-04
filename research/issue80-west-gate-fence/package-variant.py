@@ -14,5 +14,5 @@ for k in names:
     p=m/(k+'.glb')
     if not p.is_file(): continue
     shutil.copy2(p,out/p.name)
-    a['models'][k]={'sha256':checksum(p),'sizeBytes':p.stat().st_size,'doorOnly':k.startswith('D') and opts.get('doorOnly',True)}
+    a['models'][k]={'sha256':checksum(p),'sizeBytes':p.stat().st_size,'doorOnly':k in ('D1','D2','D3') and opts.get('doorOnly',True)}
 (out/'assets.json').write_text(json.dumps(a,indent=2,ensure_ascii=False)+'\n')

@@ -28,7 +28,7 @@ for i in old['poses']['both']['instances']:
   bpy.context.collection.objects.link(ob)
   local=Matrix.Translation(Vector(i['translation_m'])) @ Matrix.Rotation(i['yaw_quarters']*math.pi/2,4,'Z')
   ob.matrix_world=Matrix.Translation(Vector((-.2,0,shift))) @ Matrix.Rotation(-math.pi/2,4,'Z') @ local @ source_matrix
-outdir=out/'evidence'
+outdir=Path(os.environ.get('FIGDIR',str(out/'evidence')));outdir.mkdir(parents=True,exist_ok=True)
 s=bpy.context.scene
 s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=24;s.cycles.use_denoising=False
 s.render.threads_mode='FIXED';s.render.threads=6;s.render.resolution_x=1060;s.render.resolution_y=660;s.render.resolution_percentage=100
@@ -51,7 +51,7 @@ def var(k):
  placed=import_glb(variant_dir/(k+'.glb'))
  for ob in placed:ob.name='placed-'+ob.name
  return placed
-near=((-7,-4.0,2.75),(-.2,0,.9),40)
+near=((-16,-6,5.2),(-.2,0,1.1),36)
 requested=argv[1:] or ['views']
 if 'views' in requested:
  for p in ['BASE','C1','C2','C3','D1','D2','D3','D4']:
