@@ -1,0 +1,134 @@
+{
+  "scope": "fixed #86 D3 model only; shallow geometric routing guides, not runoff simulation, actual discharge, or design approval",
+  "fixed_parent": "6548f40391d341e559aaaba674b19cef36e5cc6d",
+  "origin_E_N_H_m": [
+    44671.121277226666,
+    -93513.07235405142,
+    548.66
+  ],
+  "terrain_lock": {
+    "sha256": "c172eebe9548f48526271d4db3471c3d90ffa5157617f89c88a40faba8c9a483",
+    "sizeBytes": 12166012
+  },
+  "candidate_extension": {
+    "center": {
+      "length_m": 5.599999999999988,
+      "drop_m": 4.102310287070747,
+      "minimum_grade_pct": 52.886979686382745,
+      "maximum_grade_pct": 127.43852574957036,
+      "max_subinterval_rise_m": 0.0,
+      "sample_count": 225,
+      "min_to_route_axis_m": 2.9164237646720617,
+      "endpoint_ENH_m": [
+        44654.20393787406,
+        -93514.27730191381,
+        537.1334861270599
+      ],
+      "stop": "maximum trace span"
+    },
+    "north": {
+      "length_m": 5.599999999999988,
+      "drop_m": 4.12404507742666,
+      "minimum_grade_pct": 52.886979686382745,
+      "maximum_grade_pct": 127.43852574956681,
+      "max_subinterval_rise_m": 0.0,
+      "sample_count": 225,
+      "min_to_route_axis_m": 2.9545393671331066,
+      "endpoint_ENH_m": [
+        44654.20393787406,
+        -93514.0973019138,
+        537.1154861147879
+      ],
+      "stop": "maximum trace span"
+    },
+    "south": {
+      "length_m": 5.599999999999988,
+      "drop_m": 4.132415873067999,
+      "minimum_grade_pct": 52.886979686386205,
+      "maximum_grade_pct": 127.43852574956847,
+      "max_subinterval_rise_m": 0.0,
+      "sample_count": 225,
+      "min_to_route_axis_m": 2.8783081622110163,
+      "endpoint_ENH_m": [
+        44654.20393787406,
+        -93514.4573019138,
+        537.1514862720184
+      ],
+      "stop": "maximum trace span"
+    }
+  },
+  "stone_locations": [
+    {
+      "center_EN_m": [
+        -11.708456050246554,
+        -2.6114205075971277
+      ],
+      "lowest_Zlocal_m": -7.82636882925942,
+      "highest_Zlocal_m": -7.5436211740134125,
+      "min_to_trace_axis_m": 0.20290421327786476,
+      "min_to_route_axis_m": 3.0311758047743407,
+      "ring_ground_penetration_m": 0.012
+    },
+    {
+      "center_EN_m": [
+        -11.813786048478583,
+        -2.064880855355462
+      ],
+      "lowest_Zlocal_m": -8.042132537558398,
+      "highest_Zlocal_m": -7.7309943780725,
+      "min_to_trace_axis_m": 0.16733515160437712,
+      "min_to_route_axis_m": 3.2344378000494363,
+      "ring_ground_penetration_m": 0.012
+    },
+    {
+      "center_EN_m": [
+        -12.101988138369434,
+        -2.533751365605944
+      ],
+      "lowest_Zlocal_m": -8.292045460869087,
+      "highest_Zlocal_m": -8.047541204877884,
+      "min_to_trace_axis_m": 0.16375749842306536,
+      "min_to_route_axis_m": 3.4258256838286325,
+      "ring_ground_penetration_m": 0.012
+    },
+    {
+      "center_EN_m": [
+        -12.261747056685714,
+        -2.020938448433987
+      ],
+      "lowest_Zlocal_m": -8.517405947962956,
+      "highest_Zlocal_m": -8.277968431211933,
+      "min_to_trace_axis_m": 0.16418693568371953,
+      "min_to_route_axis_m": 3.6830128390767873,
+      "ring_ground_penetration_m": 0.012
+    },
+    {
+      "center_EN_m": [
+        -12.528895851786595,
+        -2.482275116471708
+      ],
+      "lowest_Zlocal_m": -8.733883452389948,
+      "highest_Zlocal_m": -8.495249925470798,
+      "min_to_trace_axis_m": 0.16525847989446416,
+      "min_to_route_axis_m": 3.8480781636772785,
+      "ring_ground_penetration_m": 0.012
+    }
+  ],
+  "stone_asset": {
+    "sha256": "448d56b5ece8b772d0905ca338e0de78e437604790213662cf53e90b079bd270",
+    "sizeBytes": 5996
+  },
+  "additional_cut_fill_m3": [
+    0,
+    0
+  ],
+  "additional_ground_change_m2": 0,
+  "prior_drain_cut_m3": 0.25564228818620904,
+  "prior_drain_plan_area_m2": 2.328125,
+  "variants": {
+    "bare": "no stones / same terrain",
+    "partial_lining": "#86 colored display-only comparison, not independent materials or geometry",
+    "checks": "not adopted; dams could cause pooling, no hydraulic analysis",
+    "flank_stones": "five model-only stones beside path, no bottom lining; provisional display choice only"
+  }
+}
