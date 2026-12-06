@@ -1,0 +1,465 @@
+{
+  "source_head": "de97ab4ad99ffda44a3303438a26b65980611ccf",
+  "source_tree": "5936ebb78f524646f18253cbe4f26848ed299e20",
+  "roof_supply": "wave 15 / 23",
+  "wall_ladder": "not placed; check supply #72",
+  "coordinate": "EPSG 6676 local EN, absolute heights; CAD mm with Z datum 548.66 m",
+  "parts_reused": 87,
+  "provisional_site_parts_added": [
+    "Stringer_W",
+    "Stringer_E",
+    "Pad_W1",
+    "Post_W1",
+    "Pad_W2",
+    "Post_W2",
+    "Pad_W3",
+    "Post_W3",
+    "Pad_E1",
+    "Post_E1",
+    "Pad_E2",
+    "Post_E2",
+    "Pad_E3",
+    "Post_E3",
+    "CrossTie_2",
+    "CrossTie_3"
+  ],
+  "solids": 103,
+  "candidate_BRep_pairs": 349,
+  "all_pairs": 5253,
+  "contacts": [
+    [
+      "AccessTread_01",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_02",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_03",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_04",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_05",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_06",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_07",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_08",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_09",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_10",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_11",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_12",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_13",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_14",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_15",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_16",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_17",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_18",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_19",
+      "Stringer_W"
+    ],
+    [
+      "AccessTread_01",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_02",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_03",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_04",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_05",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_06",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_07",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_08",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_09",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_10",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_11",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_12",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_13",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_14",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_15",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_16",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_17",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_18",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_19",
+      "Stringer_E"
+    ],
+    [
+      "Pad_W1",
+      "Post_W1"
+    ],
+    [
+      "Post_W1",
+      "Stringer_W"
+    ],
+    [
+      "Pad_W2",
+      "Post_W2"
+    ],
+    [
+      "Post_W2",
+      "Stringer_W"
+    ],
+    [
+      "Pad_W3",
+      "Post_W3"
+    ],
+    [
+      "Post_W3",
+      "Stringer_W"
+    ],
+    [
+      "Pad_E1",
+      "Post_E1"
+    ],
+    [
+      "Post_E1",
+      "Stringer_E"
+    ],
+    [
+      "Pad_E2",
+      "Post_E2"
+    ],
+    [
+      "Post_E2",
+      "Stringer_E"
+    ],
+    [
+      "Pad_E3",
+      "Post_E3"
+    ],
+    [
+      "Post_E3",
+      "Stringer_E"
+    ],
+    [
+      "AccessTread_19",
+      "Floor_01"
+    ],
+    [
+      "CrossTie_2",
+      "Post_W2"
+    ],
+    [
+      "CrossTie_2",
+      "Post_E2"
+    ],
+    [
+      "CrossTie_3",
+      "Post_W3"
+    ],
+    [
+      "CrossTie_3",
+      "Post_E3"
+    ]
+  ],
+  "positive_intersections": 0,
+  "threshold_mm3": 0.0001,
+  "faults": {
+    "missing_pad": "('Pad_W1', 'Post_W1', 'missing')",
+    "lowered_stringer": "('AccessTread_19', 'Stringer_W', 0.9999999999454303)",
+    "intersecting_post": "[['Post_W1', 'BadCopy', 4197231.669835306]]"
+  },
+  "geometry_changed": true,
+  "terrain_originals_changed": false,
+  "earthwork_m3": {
+    "cut": 0,
+    "fill": 0
+  },
+  "earthwork_area_m2": 0,
+  "pad_plan_area_m2": 0.4374,
+  "pad_points": [
+    {
+      "pad": "Pad_W1",
+      "post": "Post_W1",
+      "stringer": "Stringer_W",
+      "east_m": -131.32,
+      "north_m": 0.57,
+      "grade_h_min_m": 553.0052304077149,
+      "grade_h_max_m": 553.0084768676759,
+      "top_h_m": 553.0484768676758,
+      "toe_h_m": 552.9702304077149,
+      "toe_embed_min_m": 0.03499999999996817,
+      "post_max_m": 0.3249632922766068
+    },
+    {
+      "pad": "Pad_W2",
+      "post": "Post_W2",
+      "stringer": "Stringer_W",
+      "east_m": -131.32,
+      "north_m": 2.65,
+      "grade_h_min_m": 553.0301791381836,
+      "grade_h_max_m": 553.0334255981446,
+      "top_h_m": 553.0734255981446,
+      "toe_h_m": 552.9951791381836,
+      "toe_embed_min_m": 0.03499999999996817,
+      "post_max_m": 1.4609620814978825
+    },
+    {
+      "pad": "Pad_W3",
+      "post": "Post_W3",
+      "stringer": "Stringer_W",
+      "east_m": -131.32,
+      "north_m": 4.94,
+      "grade_h_min_m": 553.0576528930663,
+      "grade_h_max_m": 553.0608993530274,
+      "top_h_m": 553.1008993530273,
+      "toe_h_m": 553.0226528930664,
+      "toe_embed_min_m": 0.03499999999996817,
+      "post_max_m": 2.71164689396619
+    },
+    {
+      "pad": "Pad_E1",
+      "post": "Post_E1",
+      "stringer": "Stringer_E",
+      "east_m": -130.68,
+      "north_m": 0.57,
+      "grade_h_min_m": 553.0052304077147,
+      "grade_h_max_m": 553.0084768676759,
+      "top_h_m": 553.0484768676758,
+      "toe_h_m": 552.9702304077148,
+      "toe_embed_min_m": 0.03499999999996817,
+      "post_max_m": 0.3249632922766068
+    },
+    {
+      "pad": "Pad_E2",
+      "post": "Post_E2",
+      "stringer": "Stringer_E",
+      "east_m": -130.68,
+      "north_m": 2.65,
+      "grade_h_min_m": 553.0301791381835,
+      "grade_h_max_m": 553.0334255981446,
+      "top_h_m": 553.0734255981446,
+      "toe_h_m": 552.9951791381835,
+      "toe_embed_min_m": 0.03499999999996817,
+      "post_max_m": 1.4609620814978825
+    },
+    {
+      "pad": "Pad_E3",
+      "post": "Post_E3",
+      "stringer": "Stringer_E",
+      "east_m": -130.68,
+      "north_m": 4.94,
+      "grade_h_min_m": 553.0576528930663,
+      "grade_h_max_m": 553.0608993530274,
+      "top_h_m": 553.1008993530273,
+      "toe_h_m": 553.0226528930664,
+      "toe_embed_min_m": 0.03499999999996817,
+      "post_max_m": 2.71164689396619
+    }
+  ],
+  "min_sampled_stringer_ground_gap_m": 0.020987831089087194,
+  "length_m": 76.87755519,
+  "old_symbolic_ribbon_gap_mm": [
+    57.486,
+    75.919
+  ],
+  "new_surface_offset_mm": 0,
+  "seam_ground_minus_fixed_route_m": 2.441406195430318e-06,
+  "lower_grade_minus_nominal_start_m": 0.0,
+  "rise_m": 0.18066364489103356,
+  "tread_m": 0.32368421052631574,
+  "tread_count": 19,
+  "tread_ground_prior": [
+    {
+      "i": 1,
+      "under_tread_gap_m_min": 0.11677168996720866,
+      "under_tread_gap_m_max": 0.12066364489112402
+    },
+    {
+      "i": 2,
+      "under_tread_gap_m_min": 0.29354337993424906,
+      "under_tread_gap_m_max": 0.2974353348581644
+    },
+    {
+      "i": 3,
+      "under_tread_gap_m_min": 0.47031506990140315,
+      "under_tread_gap_m_max": 0.4742070248253185
+    },
+    {
+      "i": 4,
+      "under_tread_gap_m_min": 0.6470867598685572,
+      "under_tread_gap_m_max": 0.6509787147924726
+    },
+    {
+      "i": 5,
+      "under_tread_gap_m_min": 0.8238748329564487,
+      "under_tread_gap_m_max": 0.827750404759513
+    },
+    {
+      "i": 6,
+      "under_tread_gap_m_min": 1.0006662790399332,
+      "under_tread_gap_m_max": 1.0045384778475182
+    },
+    {
+      "i": 7,
+      "under_tread_gap_m_min": 1.1774577251234177,
+      "under_tread_gap_m_max": 1.1813299239310027
+    },
+    {
+      "i": 8,
+      "under_tread_gap_m_min": 1.3542345548930825,
+      "under_tread_gap_m_max": 1.3581213700143735
+    },
+    {
+      "i": 9,
+      "under_tread_gap_m_min": 1.5310062448602366,
+      "under_tread_gap_m_max": 1.534898199784152
+    },
+    {
+      "i": 10,
+      "under_tread_gap_m_min": 1.7077779348273907,
+      "under_tread_gap_m_max": 1.711669889751306
+    },
+    {
+      "i": 11,
+      "under_tread_gap_m_min": 1.8845624743011058,
+      "under_tread_gap_m_max": 1.8884415797184602
+    },
+    {
+      "i": 12,
+      "under_tread_gap_m_min": 2.0613539203844766,
+      "under_tread_gap_m_max": 2.0652261191920616
+    },
+    {
+      "i": 13,
+      "under_tread_gap_m_min": 2.238145366467961,
+      "under_tread_gap_m_max": 2.242017565275546
+    },
+    {
+      "i": 14,
+      "under_tread_gap_m_min": 2.4149257298520297,
+      "under_tread_gap_m_max": 2.4188090113590306
+    },
+    {
+      "i": 15,
+      "under_tread_gap_m_min": 2.59169741981907,
+      "under_tread_gap_m_max": 2.5955893747429855
+    },
+    {
+      "i": 16,
+      "under_tread_gap_m_min": 2.768469109786224,
+      "under_tread_gap_m_max": 2.7723610647101395
+    },
+    {
+      "i": 17,
+      "under_tread_gap_m_min": 2.9452407997533783,
+      "under_tread_gap_m_max": 2.9491327546772936
+    },
+    {
+      "i": 18,
+      "under_tread_gap_m_min": 3.1220124897204187,
+      "under_tread_gap_m_max": 3.125904444644334
+    },
+    {
+      "i": 19,
+      "under_tread_gap_m_min": 3.2987841796875728,
+      "under_tread_gap_m_max": 3.302676134611488
+    }
+  ],
+  "current_A_minus_inferred_C_range_m": [
+    -6.727800362112703,
+    -1.387451171875
+  ],
+  "notes": [
+    "Grounded geometry only; six pad soles intentionally below inferred surface, pads not included in soil work volume.",
+    "Support capacity, construction, horizontal bracing/anchorage and field safety unverified.",
+    "Rendering-context resampling is not an earthwork or survey.",
+    "D3 seam symbolic routing and grade preserved and measured, not definitive practical footpath."
+  ]
+}
