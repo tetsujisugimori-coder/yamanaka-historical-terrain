@@ -1,0 +1,56 @@
+[
+  {
+    "name": "chromium",
+    "width": 1280,
+    "version": "141.0.7390.0",
+    "status": "PASS",
+    "checks": [
+      "default fixed terrain, ten meshes and legacy C3",
+      "fixed-view A/B/C isolated overlays",
+      "legacy terrain switching remains available"
+    ]
+  },
+  {
+    "name": "chromium",
+    "width": 390,
+    "version": "141.0.7390.0",
+    "status": "PASS",
+    "checks": [
+      "default fixed terrain, ten meshes and legacy C3",
+      "fixed-view A/B/C isolated overlays",
+      "legacy terrain switching remains available"
+    ]
+  },
+  {
+    "name": "chromium",
+    "fault": "changed B GLB",
+    "status": "PASS"
+  },
+  {
+    "name": "webkit",
+    "width": 1280,
+    "version": "26.5",
+    "status": "PASS",
+    "checks": [
+      "default fixed terrain, ten meshes and legacy C3",
+      "fixed-view A/B/C isolated overlays",
+      "legacy terrain switching remains available"
+    ]
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "version": "26.5",
+    "status": "PASS",
+    "checks": [
+      "default fixed terrain, ten meshes and legacy C3",
+      "fixed-view A/B/C isolated overlays",
+      "legacy terrain switching remains available"
+    ]
+  },
+  {
+    "name": "webkit",
+    "fault": "changed B GLB",
+    "status": "PASS"
+  }
+]
