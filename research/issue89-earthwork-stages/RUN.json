@@ -1,0 +1,84 @@
+{
+  "assumptions": {
+    "L": 20.0,
+    "W": 8.0,
+    "D": 2.0,
+    "side": 1.5,
+    "ribs": [
+      5.0,
+      10.0,
+      15.0
+    ],
+    "H": 0.65,
+    "top": 0.35,
+    "base": 1.05,
+    "swollen": 1.2,
+    "compact": 0.9,
+    "use": 0.85
+  },
+  "wide_stage": {
+    "L": 20.0,
+    "W": 8.0,
+    "D": 2.0,
+    "side": 1.5,
+    "ribs": [
+      5.0,
+      10.0,
+      15.0
+    ],
+    "H": 0.65,
+    "top": 1.25,
+    "base": 1.95,
+    "swollen": 1.2,
+    "compact": 0.9,
+    "use": 0.85
+  },
+  "late_trim_bank_m3": 9.630562499999996,
+  "negative_controls_rejected": 6,
+  "models": [
+    {
+      "model": "A",
+      "bank_excavation_m3": 260.0,
+      "retained_relative_to_A_m3": 0.0,
+      "loose_by_assumption_m3": 312.0,
+      "usable_compacted_fill_by_assumption_m3": 198.9,
+      "mesh_integral_m3": 260.0000000000419,
+      "mesh_error_m3": 4.189359970041551e-11,
+      "vertices": 16281,
+      "faces": 32000
+    },
+    {
+      "model": "B",
+      "bank_excavation_m3": 252.62046875000001,
+      "retained_relative_to_A_m3": 7.379531249999985,
+      "loose_by_assumption_m3": 303.1445625,
+      "usable_compacted_fill_by_assumption_m3": 193.25465859375,
+      "mesh_integral_m3": 252.61450000003464,
+      "mesh_error_m3": -0.005968749965376219,
+      "vertices": 16281,
+      "faces": 32000
+    },
+    {
+      "model": "C",
+      "bank_excavation_m3": 244.55559375,
+      "retained_relative_to_A_m3": 15.444406249999986,
+      "loose_by_assumption_m3": 293.4667125,
+      "usable_compacted_fill_by_assumption_m3": 187.08502921875,
+      "mesh_integral_m3": 244.55914285716784,
+      "mesh_error_m3": 0.0035491071678279695,
+      "vertices": 16281,
+      "faces": 32000
+    },
+    {
+      "model": "B_wide_stage",
+      "bank_excavation_m3": 242.98990625000002,
+      "retained_relative_to_A_m3": 17.01009374999998,
+      "loose_by_assumption_m3": 291.5878875,
+      "usable_compacted_fill_by_assumption_m3": 185.88727828125002,
+      "mesh_integral_m3": 242.9814285714469,
+      "mesh_error_m3": -0.008477678553106216,
+      "vertices": 16281,
+      "faces": 32000
+    }
+  ]
+}
