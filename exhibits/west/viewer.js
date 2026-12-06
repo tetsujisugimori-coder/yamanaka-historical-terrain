@@ -20,7 +20,9 @@ function view(key){
   state.view=key;buttons('view',key);
   if(!orbit||!model)return;
   const [eye,aim]=contract[state.kind].views[key];
-  camera.position.fromArray(eye);orbit.target.fromArray(aim);orbit.update();
+  camera.position.fromArray(eye);orbit.target.fromArray(aim);
+  if(camera.aspect<.9)camera.position.sub(orbit.target).multiplyScalar(Math.min(1.65,.9/camera.aspect)).add(orbit.target);
+  orbit.update();
 }
 async function fixedModel(kind, signal) {
   const entry=contract[kind], result=await fetch(presentation[kind].url,{signal});
@@ -31,7 +33,15 @@ async function fixedModel(kind, signal) {
   if(digest!==entry.sha256)throw new Error('asset checksum mismatch');
   const d=new DataView(bin);if(d.getUint32(0,true)!==0x46546c67||d.getUint32(4,true)!==2||d.getUint32(8,true)!==bin.byteLength)throw new Error('invalid GLB');
   const gltf=await new GLTFLoader().parseAsync(bin,'');
-  let count=0;gltf.scene.traverse(x=>{if(x.isMesh)count++});
+  let count=0;gltf.scene.traverse(x=>{
+    if(!x.isMesh)return;
+    count++;
+    if(kind==='gate'&&['城外取付け・外側階段','B1・門前水平踊り場','排水案・概念側溝','取付き通路・派生比較'].includes(x.name)){
+      // Match the source viewer's draw bias on adjoining surfaces, without moving geometry.
+      x.material=x.material.clone();
+      Object.assign(x.material,{polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-2});
+    }
+  });
   if(count!==entry.meshes)throw new Error('mesh count mismatch');
   return {obj:gltf.scene,count,digest};
 }

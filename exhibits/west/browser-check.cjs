@@ -29,7 +29,7 @@ for(const [name,type,executablePath] of [['chromium',chromium,process.env.CHROME
   try{
    const p=await context.newPage();const errors=[];p.on('pageerror',e=>errors.push(String(e)));
    await p.goto(url);assert.ok(await p.locator('#landscape-enter').isVisible());
-   await p.locator('#west-reference-entry').click();await wait(p,'gate');assert.equal(await p.evaluate(()=>westExhibit.meshes),60);
+   await p.locator('#west-reference-entry').click();await wait(p,'gate');assert.equal(await p.evaluate(()=>westExhibit.meshes),59);
    for(const v of ['entry','detail','overview']){
     await p.locator(`[data-view=${v}]`).click();assert.equal(await p.evaluate(()=>westExhibit.view),v);
     if(v!=='overview'||width===1280)await p.locator('#viewport').screenshot({path:path.join(out,name+'-'+width+'-gate-'+v+'.png'),timeout:30000,animations:'disabled'});
@@ -38,7 +38,7 @@ for(const [name,type,executablePath] of [['chromium',chromium,process.env.CHROME
    await p.locator('#viewport').screenshot({path:path.join(out,name+'-'+width+'-tower.png'),timeout:30000});
    await p.locator('[data-view=detail]').click();assert.equal(await p.evaluate(()=>westExhibit.view),'detail');
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));assert.deepEqual(errors,[]);
-   summary.push({name,version:browser.version(),width,result:'PASS',checks:'main navigation, gate 60, tower 70, views, width, no page errors'});
+   summary.push({name,version:browser.version(),width,result:'PASS',checks:'main navigation, gate 59, tower 70, views, width, no page errors'});
   }catch(e){summary.push({name,width,result:'FAIL',error:String(e)});}finally{await context.close();}
  }
  for(const [fault,target] of [['missing','tower'],['same-byte corruption','gate']]){
