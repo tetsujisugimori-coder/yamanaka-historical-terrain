@@ -41,7 +41,7 @@ jobs:
       - name: Independent internal controller contract (not UI matrix)
         run: EVIDENCE_DIR="$EVIDENCE_DIR/controller" node scripts/stage3b-controller-contract.mjs
       - run: git diff --check
-      - run: npm run build
+      - run: npm run build -- --manifest
       - name: Production matrix (not Pages deployment)
         run: |
           ./node_modules/.bin/vite preview --host 127.0.0.1 --port 4394 --strictPort > "$EVIDENCE_DIR/server.log" 2>&1 &
