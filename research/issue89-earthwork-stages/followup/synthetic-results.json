@@ -1,0 +1,486 @@
+{
+  "fixed_git_head": "e57dc2778e8c331652b85c6b7e018c24b600fafd",
+  "fixed_git_tree": "920b9995b0d0fdd8d83613e5c204e2b1fd1ebdb4",
+  "CAD": {
+    "A": {
+      "bank_m3": 260.0,
+      "stl_triangles": 12,
+      "signed_residual_m3": 0.0,
+      "faults_rejected": 2
+    },
+    "B": {
+      "bank_m3": 252.62046875,
+      "stl_triangles": 60,
+      "signed_residual_m3": -2.842170943040401e-14,
+      "faults_rejected": 2
+    },
+    "C": {
+      "bank_m3": 244.55559375,
+      "stl_triangles": 124,
+      "signed_residual_m3": 0.0,
+      "faults_rejected": 2
+    },
+    "B_wide_stage": {
+      "bank_m3": 242.98990625,
+      "stl_triangles": 60,
+      "signed_residual_m3": -2.842170943040401e-14,
+      "faults_rejected": 2
+    }
+  },
+  "haul": {
+    "phase_bank_m3": [
+      242.98990625,
+      9.630562499999996
+    ],
+    "final_bank_m3": 252.62046875,
+    "direct_route_m_both_batches": [
+      14.0,
+      2.0,
+      14.0
+    ],
+    "direct_m3_m": [
+      3536.6865625,
+      505.2409375,
+      3536.6865625
+    ],
+    "metric_order": [
+      "loaded_horizontal",
+      "loaded_positive_rise",
+      "empty_return_volume_weighted_proxy"
+    ],
+    "scenarios": {
+      "access_favors_temporary_rib": {
+        "staged_route_m": [
+          [
+            11.0,
+            1.6,
+            11.0
+          ],
+          [
+            22.0,
+            2.4,
+            22.0
+          ]
+        ],
+        "staged_m3_m": [
+          2884.76134375,
+          411.8972,
+          2884.76134375
+        ],
+        "delta_m3_m": [
+          -651.9252187500001,
+          -93.34373749999997,
+          -651.9252187500001
+        ],
+        "loaded_index_delta": {
+          "0": -651.9252187500001,
+          "5": -1118.6439062499999,
+          "20": -2518.7999687499996,
+          "50": -5319.112093749998
+        },
+        "break_even_early_horizontal_m": 13.68293127402283
+      },
+      "same_main_access": {
+        "staged_route_m": [
+          [
+            14.0,
+            2.0,
+            14.0
+          ],
+          [
+            22.0,
+            2.4,
+            22.0
+          ]
+        ],
+        "staged_m3_m": [
+          3613.7310625,
+          509.09316249999995,
+          3613.7310625
+        ],
+        "delta_m3_m": [
+          77.04449999999997,
+          3.852224999999976,
+          77.04449999999997
+        ],
+        "loaded_index_delta": {
+          "0": 77.04449999999997,
+          "5": 96.30562499999985,
+          "20": 154.0889999999995,
+          "50": 269.65574999999876
+        },
+        "break_even_early_horizontal_m": 13.68293127402283
+      },
+      "shorter_but_steeper": {
+        "staged_route_m": [
+          [
+            11.0,
+            2.1,
+            11.0
+          ],
+          [
+            22.0,
+            2.4,
+            22.0
+          ]
+        ],
+        "staged_m3_m": [
+          2884.76134375,
+          533.392153125,
+          2884.76134375
+        ],
+        "delta_m3_m": [
+          -651.9252187500001,
+          28.151215625000077,
+          -651.9252187500001
+        ],
+        "loaded_index_delta": {
+          "0": -651.9252187500001,
+          "5": -511.1691406249997,
+          "20": -88.90090624999857,
+          "50": 755.6355625000037
+        },
+        "break_even_early_horizontal_m": 13.68293127402283
+      },
+      "early_detour": {
+        "staged_route_m": [
+          [
+            18.0,
+            2.2,
+            18.0
+          ],
+          [
+            22.0,
+            2.4,
+            22.0
+          ]
+        ],
+        "staged_m3_m": [
+          4585.6906874999995,
+          557.69114375,
+          4585.6906874999995
+        ],
+        "delta_m3_m": [
+          1049.0041249999995,
+          52.450206250000065,
+          1049.0041249999995
+        ],
+        "loaded_index_delta": {
+          "0": 1049.0041249999995,
+          "5": 1311.2551562499998,
+          "20": 2098.0082500000008,
+          "50": 3671.5144375000027
+        },
+        "break_even_early_horizontal_m": 13.68293127402283
+      }
+    }
+  },
+  "soil": {
+    "start_plane_offset_m": [
+      -0.2,
+      0,
+      0.2
+    ],
+    "conversion_factor_order": [
+      "swell",
+      "usable",
+      "compacted_per_usable_bank"
+    ],
+    "conversion_factors": {
+      "low": [
+        1.1,
+        0.65,
+        0.85
+      ],
+      "reference": [
+        1.2,
+        0.85,
+        0.9
+      ],
+      "high": [
+        1.35,
+        0.95,
+        0.98
+      ]
+    },
+    "receiver_order": [
+      "bank",
+      "platform",
+      "building"
+    ],
+    "receiver_compacted_targets_m3": [
+      140,
+      45,
+      12
+    ],
+    "scenarios": {
+      "-0.2": {
+        "A": {
+          "low": {
+            "bank_m3": 228.6,
+            "loose_m3": 251.46,
+            "unusable_bank_equiv_m3": 80.00999999999999,
+            "usable_compacted_m3": 126.3015,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 70.6985
+          },
+          "reference": {
+            "bank_m3": 228.6,
+            "loose_m3": 274.32,
+            "unusable_bank_equiv_m3": 34.290000000000006,
+            "usable_compacted_m3": 174.87900000000002,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 22.12099999999998
+          },
+          "high": {
+            "bank_m3": 228.6,
+            "loose_m3": 308.61,
+            "unusable_bank_equiv_m3": 11.43000000000001,
+            "usable_compacted_m3": 212.82659999999998,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 15.826599999999985,
+            "shortfall_compacted_m3": 0
+          }
+        },
+        "B": {
+          "low": {
+            "bank_m3": 221.22046874999998,
+            "loose_m3": 243.342515625,
+            "unusable_bank_equiv_m3": 77.42716406249998,
+            "usable_compacted_m3": 122.22430898437499,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 74.77569101562501
+          },
+          "reference": {
+            "bank_m3": 221.22046874999998,
+            "loose_m3": 265.46456249999994,
+            "unusable_bank_equiv_m3": 33.1830703125,
+            "usable_compacted_m3": 169.23365859375,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 27.766341406250007
+          },
+          "high": {
+            "bank_m3": 221.22046874999998,
+            "loose_m3": 298.6476328125,
+            "unusable_bank_equiv_m3": 11.061023437500008,
+            "usable_compacted_m3": 205.95625640624996,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 8.956256406249963,
+            "shortfall_compacted_m3": 0
+          }
+        },
+        "C": {
+          "low": {
+            "bank_m3": 213.15559375,
+            "loose_m3": 234.47115312500003,
+            "unusable_bank_equiv_m3": 74.6044578125,
+            "usable_compacted_m3": 117.76846554687502,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 79.23153445312498
+          },
+          "reference": {
+            "bank_m3": 213.15559375,
+            "loose_m3": 255.7867125,
+            "unusable_bank_equiv_m3": 31.973339062500006,
+            "usable_compacted_m3": 163.06402921875002,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 33.93597078124998
+          },
+          "high": {
+            "bank_m3": 213.15559375,
+            "loose_m3": 287.76005156250005,
+            "unusable_bank_equiv_m3": 10.65777968750001,
+            "usable_compacted_m3": 198.44785778125,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 1.4478577812500077,
+            "shortfall_compacted_m3": 0
+          }
+        }
+      },
+      "0": {
+        "A": {
+          "low": {
+            "bank_m3": 260.0,
+            "loose_m3": 286.0,
+            "unusable_bank_equiv_m3": 91.0,
+            "usable_compacted_m3": 143.65,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 53.349999999999994
+          },
+          "reference": {
+            "bank_m3": 260.0,
+            "loose_m3": 312.0,
+            "unusable_bank_equiv_m3": 39.00000000000001,
+            "usable_compacted_m3": 198.9,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 1.9000000000000057,
+            "shortfall_compacted_m3": 0
+          },
+          "high": {
+            "bank_m3": 260.0,
+            "loose_m3": 351.0,
+            "unusable_bank_equiv_m3": 13.00000000000001,
+            "usable_compacted_m3": 242.06,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 45.06,
+            "shortfall_compacted_m3": 0
+          }
+        },
+        "B": {
+          "low": {
+            "bank_m3": 252.62046875,
+            "loose_m3": 277.882515625,
+            "unusable_bank_equiv_m3": 88.41716406249999,
+            "usable_compacted_m3": 139.572808984375,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 57.427191015625
+          },
+          "reference": {
+            "bank_m3": 252.62046875,
+            "loose_m3": 303.14456249999995,
+            "unusable_bank_equiv_m3": 37.8930703125,
+            "usable_compacted_m3": 193.25465859374998,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 3.74534140625002
+          },
+          "high": {
+            "bank_m3": 252.62046875,
+            "loose_m3": 341.0376328125,
+            "unusable_bank_equiv_m3": 12.63102343750001,
+            "usable_compacted_m3": 235.18965640624998,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 38.18965640624998,
+            "shortfall_compacted_m3": 0
+          }
+        },
+        "C": {
+          "low": {
+            "bank_m3": 244.55559375,
+            "loose_m3": 269.011153125,
+            "unusable_bank_equiv_m3": 85.5944578125,
+            "usable_compacted_m3": 135.116965546875,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 61.88303445312499
+          },
+          "reference": {
+            "bank_m3": 244.55559375,
+            "loose_m3": 293.4667125,
+            "unusable_bank_equiv_m3": 36.68333906250001,
+            "usable_compacted_m3": 187.08502921875,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 9.914970781249991
+          },
+          "high": {
+            "bank_m3": 244.55559375,
+            "loose_m3": 330.15005156250004,
+            "unusable_bank_equiv_m3": 12.227779687500012,
+            "usable_compacted_m3": 227.68125778125,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 30.681257781249997,
+            "shortfall_compacted_m3": 0
+          }
+        }
+      },
+      "0.2": {
+        "A": {
+          "low": {
+            "bank_m3": 292.0,
+            "loose_m3": 321.20000000000005,
+            "unusable_bank_equiv_m3": 102.19999999999999,
+            "usable_compacted_m3": 161.33,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 35.66999999999999
+          },
+          "reference": {
+            "bank_m3": 292.0,
+            "loose_m3": 350.4,
+            "unusable_bank_equiv_m3": 43.800000000000004,
+            "usable_compacted_m3": 223.38,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 26.379999999999995,
+            "shortfall_compacted_m3": 0
+          },
+          "high": {
+            "bank_m3": 292.0,
+            "loose_m3": 394.20000000000005,
+            "unusable_bank_equiv_m3": 14.600000000000012,
+            "usable_compacted_m3": 271.852,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 74.85199999999998,
+            "shortfall_compacted_m3": 0
+          }
+        },
+        "B": {
+          "low": {
+            "bank_m3": 284.62046875,
+            "loose_m3": 313.082515625,
+            "unusable_bank_equiv_m3": 99.6171640625,
+            "usable_compacted_m3": 157.25280898437498,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 39.74719101562502
+          },
+          "reference": {
+            "bank_m3": 284.62046875,
+            "loose_m3": 341.5445625,
+            "unusable_bank_equiv_m3": 42.693070312500005,
+            "usable_compacted_m3": 217.73465859375,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 20.734658593749998,
+            "shortfall_compacted_m3": 0
+          },
+          "high": {
+            "bank_m3": 284.62046875,
+            "loose_m3": 384.2376328125,
+            "unusable_bank_equiv_m3": 14.231023437500012,
+            "usable_compacted_m3": 264.98165640624995,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 67.98165640624995,
+            "shortfall_compacted_m3": 0
+          }
+        },
+        "C": {
+          "low": {
+            "bank_m3": 276.55559375,
+            "loose_m3": 304.21115312500007,
+            "unusable_bank_equiv_m3": 96.7944578125,
+            "usable_compacted_m3": 152.79696554687501,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 0,
+            "shortfall_compacted_m3": 44.203034453124985
+          },
+          "reference": {
+            "bank_m3": 276.55559375,
+            "loose_m3": 331.8667125,
+            "unusable_bank_equiv_m3": 41.48333906250001,
+            "usable_compacted_m3": 211.56502921875,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 14.565029218749999,
+            "shortfall_compacted_m3": 0
+          },
+          "high": {
+            "bank_m3": 276.55559375,
+            "loose_m3": 373.3500515625,
+            "unusable_bank_equiv_m3": 13.827779687500014,
+            "usable_compacted_m3": 257.47325778124997,
+            "compacted_target_m3": 197,
+            "surplus_compacted_m3": 60.47325778124997,
+            "shortfall_compacted_m3": 0
+          }
+        }
+      }
+    }
+  }
+}
