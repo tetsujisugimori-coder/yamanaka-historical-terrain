@@ -1,0 +1,33 @@
+name: R6 isolated source contracts
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'research/castle-overview-r6/**'
+      - '.github/workflows/isolated-r6-contract.yml'
+permissions:
+  contents: read
+jobs:
+  contracts:
+    if: startsWith(github.head_ref, 'research/castle-overview-r6-')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Identity and source-only contracts
+        env:
+          CANDIDATE: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = "$CANDIDATE"
+          git show -s --format='HEAD=%H%nTREE=%T%nPARENT=%P'
+          cd research/castle-overview-r6
+          node --input-type=module --check < scene.js
+          node --input-type=module --check < r6-layers.js
+          node --check notes.js
+          python3 -m py_compile ./*.py
+          node check-contract.cjs
