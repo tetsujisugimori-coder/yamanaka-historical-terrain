@@ -1,0 +1,544 @@
+{
+  "version": "R7-study-1",
+  "base": "0f521739fb55ba296b0235914c888af8df6cb314",
+  "localOriginEN": [
+    44862.121277226666,
+    -93478.07235405142
+  ],
+  "crs": "EPSG:6676",
+  "unit": "m",
+  "facilities": [
+    {
+      "id": "y7-honmaru",
+      "name": "本丸",
+      "view": "r6-honmaru",
+      "sourceAnchorLocal": [
+        194,
+        579.8071,
+        -60
+      ],
+      "positionLocal": [
+        201,
+        579.5427923583984,
+        -53
+      ],
+      "positionEN": [
+        45063.121277226666,
+        -93425.07235405142
+      ],
+      "observationalWindow": [
+        145.5,
+        10.5,
+        251.5,
+        102.5
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "provenance": "展示仮説・未採用",
+      "reason": "居住・詰所の展示仮説",
+      "type": "hall",
+      "dimensions": [
+        11,
+        1.5,
+        8
+      ],
+      "demGroundRangeM": [
+        579.1943969726562,
+        579.5027923583984
+      ],
+      "rangeM": 0.3083953857421875,
+      "camera": [
+        [
+          240,
+          644.81,
+          4
+        ],
+        [
+          194,
+          579.8071,
+          -60
+        ]
+      ],
+      "section": "honmaru-R6-A.glb"
+    },
+    {
+      "id": "y7-ninomaru",
+      "name": "二ノ丸（北条丸）",
+      "view": "r6-ninomaru",
+      "sourceAnchorLocal": [
+        135,
+        578.1585,
+        -15
+      ],
+      "positionLocal": [
+        142,
+        577.9668218994141,
+        -12
+      ],
+      "positionEN": [
+        45004.121277226666,
+        -93466.07235405142
+      ],
+      "observationalWindow": [
+        84.5,
+        -51.5,
+        181.5,
+        71.5
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "provenance": "展示仮説・未採用",
+      "reason": "物資の仮置き・貯蔵場面",
+      "type": "store",
+      "dimensions": [
+        7.5,
+        1.5,
+        4.7
+      ],
+      "demGroundRangeM": [
+        577.097787475586,
+        577.9268218994141
+      ],
+      "rangeM": 0.8290344238281477,
+      "camera": [
+        [
+          181,
+          643.16,
+          49
+        ],
+        [
+          135,
+          578.1585,
+          -15
+        ]
+      ],
+      "section": "ninomaru-R6-A.glb"
+    },
+    {
+      "id": "y7-kitanomaru",
+      "name": "北ノ丸",
+      "view": "r6-kitanomaru",
+      "sourceAnchorLocal": [
+        198,
+        583.9942,
+        -128
+      ],
+      "positionLocal": [
+        195,
+        583.9424047851562,
+        -123
+      ],
+      "positionEN": [
+        45057.121277226666,
+        -93355.07235405142
+      ],
+      "observationalWindow": [
+        142.5,
+        85.5,
+        261.5,
+        175.5
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "provenance": "展示仮説・未採用",
+      "reason": "縁の表示・柵の仮説",
+      "type": "fence",
+      "dimensions": [
+        18,
+        1.6,
+        3
+      ],
+      "demGroundRangeM": [
+        583.7955932617188,
+        583.9024047851562
+      ],
+      "rangeM": 0.1068115234375,
+      "camera": [
+        [
+          244,
+          648.99,
+          -64
+        ],
+        [
+          198,
+          583.9942,
+          -128
+        ]
+      ],
+      "section": "kitanomaru-R6-A.glb"
+    },
+    {
+      "id": "y7-motonishi-yagura",
+      "name": "元西櫓",
+      "view": "r6-motonishi-yagura",
+      "sourceAnchorLocal": [
+        72,
+        571.672,
+        8
+      ],
+      "positionLocal": [
+        72,
+        571.8892431640625,
+        3
+      ],
+      "positionEN": [
+        44934.121277226666,
+        -93481.07235405142
+      ],
+      "observationalWindow": [
+        36.5,
+        -60.5,
+        111.5,
+        33.5
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "provenance": "展示仮説・未採用",
+      "reason": "見張りのモデル。元西櫓の復元ではない",
+      "type": "lookout",
+      "dimensions": [
+        5,
+        1.5,
+        4.5
+      ],
+      "demGroundRangeM": [
+        571.7227172851562,
+        571.8492431640625
+      ],
+      "rangeM": 0.12652587890625,
+      "camera": [
+        [
+          118,
+          636.67,
+          72
+        ],
+        [
+          72,
+          571.672,
+          8
+        ]
+      ],
+      "section": "motonishi-yagura-R6-A.glb"
+    },
+    {
+      "id": "y7-sannomaru",
+      "name": "三ノ丸周辺",
+      "view": "r6-sannomaru",
+      "sourceAnchorLocal": [
+        176,
+        550.7849,
+        205
+      ],
+      "positionLocal": [
+        183,
+        551.11568359375,
+        212
+      ],
+      "positionEN": [
+        45045.121277226666,
+        -93690.07235405142
+      ],
+      "observationalWindow": [
+        103.5,
+        -266.5,
+        245.5,
+        -114.5
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "provenance": "展示仮説・未採用",
+      "reason": "短い通路の説明。遺構・現道ではない",
+      "type": "route",
+      "dimensions": [
+        19,
+        0.3,
+        2
+      ],
+      "demGroundRangeM": [
+        550.6810607910156,
+        551.07568359375
+      ],
+      "rangeM": 0.394622802734375,
+      "camera": [
+        [
+          235.8,
+          635.28,
+          288.2
+        ],
+        [
+          176,
+          550.7849,
+          205
+        ]
+      ],
+      "section": "sannomaru-R6-A.glb"
+    },
+    {
+      "id": "y7-daizaki",
+      "name": "岱崎出丸",
+      "view": "r6-daizaki",
+      "sourceAnchorLocal": [
+        49,
+        550.1974,
+        551
+      ],
+      "positionLocal": [
+        56,
+        550.6809301757812,
+        554
+      ],
+      "positionEN": [
+        44918.121277226666,
+        -94032.07235405142
+      ],
+      "observationalWindow": [
+        -47.5,
+        -631.5,
+        182.5,
+        -430.5
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "provenance": "展示仮説・未採用",
+      "reason": "柵と木戸口の展示仮説",
+      "type": "wall",
+      "dimensions": [
+        19,
+        1.6,
+        4
+      ],
+      "demGroundRangeM": [
+        549.9320373535156,
+        550.6409301757812
+      ],
+      "rangeM": 0.708892822265625,
+      "camera": [
+        [
+          108.8,
+          634.7,
+          634.2
+        ],
+        [
+          49,
+          550.1974,
+          551
+        ]
+      ],
+      "section": "daizaki-R6-A.glb"
+    },
+    {
+      "id": "y7-westgate",
+      "name": "西木戸口",
+      "view": "gate",
+      "sourceAnchorLocal": [
+        -191.5,
+        549.61,
+        36.2
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "西側参考C。実測地盤とは別。",
+      "provenance": "位置参照"
+    },
+    {
+      "id": "y7-tower",
+      "name": "西櫓",
+      "view": "tower",
+      "sourceAnchorLocal": [
+        -131,
+        555.11,
+        -3.9
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "R6参考姿勢。新CADの正式供給なし。",
+      "provenance": "位置参照"
+    },
+    {
+      "id": "y7-west",
+      "name": "西ノ丸",
+      "view": "west",
+      "sourceAnchorLocal": [
+        -16,
+        573,
+        2
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "R6観察中心。R7柵は展示仮説。",
+      "provenance": "位置参照"
+    },
+    {
+      "id": "y7-bridge",
+      "name": "本丸西堀",
+      "view": "bridge-study",
+      "sourceAnchorLocal": [
+        179.705,
+        580.1,
+        -35.925
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "実測原図での支点未比定。",
+      "provenance": "位置参照"
+    },
+    {
+      "id": "y7-b1",
+      "name": "B1階段",
+      "view": "stair-study",
+      "sourceAnchorLocal": [
+        -194.2,
+        548,
+        35
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "比較展示。名目・実荷重未成立。",
+      "provenance": "位置参照"
+    },
+    {
+      "id": "y7-drain",
+      "name": "西側排水",
+      "view": "stair-study",
+      "sourceAnchorLocal": [
+        -194.2,
+        548,
+        35
+      ],
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "部分石張りは比較基準。流量・土質・放流点未確定。",
+      "provenance": "位置参照"
+    },
+    {
+      "id": "y7-raoshiba",
+      "name": "ラオシバ",
+      "view": "",
+      "sourceAnchorLocal": null,
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "市教委第19次図は北ノ丸北側。調査区は遺構範囲ではない。",
+      "provenance": "未比定"
+    },
+    {
+      "id": "y7-south",
+      "name": "南櫓",
+      "view": "",
+      "sourceAnchorLocal": null,
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "現代整備南櫓と古図名の候補は別。位置は未比定。",
+      "provenance": "未比定"
+    },
+    {
+      "id": "y7-hojyo",
+      "name": "北条丸",
+      "view": "",
+      "sourceAnchorLocal": null,
+      "historicalBoundary": null,
+      "crs": "EPSG:6676",
+      "unit": "m",
+      "reason": "二ノ丸と重複する可能性。案内名とは別管理し、新規曲輪は描かない。",
+      "provenance": "未比定"
+    }
+  ],
+  "props": [
+    {
+      "facility": "y7-honmaru",
+      "file": "prop-HOBJ-001-light.glb",
+      "asset": "HOBJ-001",
+      "position": [
+        194.43,
+        579.4066607666016,
+        -52.0
+      ],
+      "sha256": "153fff9ad96c011f9ab06d44930762402b34690c4035e4055475e8f9fb6288b5"
+    },
+    {
+      "facility": "y7-honmaru",
+      "file": "prop-HOBJ-003-light.glb",
+      "asset": "HOBJ-003",
+      "position": [
+        195.04,
+        579.4046166895143,
+        -51.98
+      ],
+      "sha256": "6546757eb3b83bab21d9a5968de37ea40258e0d3ff1eda687c011d590bfce1ac"
+    },
+    {
+      "facility": "y7-honmaru",
+      "file": "prop-HOBJ-004-light.glb",
+      "asset": "HOBJ-004",
+      "position": [
+        195.67,
+        579.405033569336,
+        -52.06
+      ],
+      "sha256": "893e91f6466d2e29b6201240fffa65440cbe0767ed3549cd26e559454cc635c5"
+    },
+    {
+      "facility": "y7-ninomaru",
+      "file": "prop-HOBJ-002-light.glb",
+      "asset": "HOBJ-002",
+      "position": [
+        141.45,
+        580.2746466064453,
+        -27.04
+      ],
+      "sha256": "74b97c592aef354e92dddcc8c7333fbce1e3ac9ade127882a3e47cdac7d596d4"
+    },
+    {
+      "facility": "y7-ninomaru",
+      "file": "prop-teoke.glb",
+      "asset": "teoke",
+      "position": [
+        141.87,
+        580.2542028808593,
+        -26.82
+      ],
+      "sha256": "36e9603672d72838457332d271e37ea433a60c21fce75609d46adae7961dc6cc"
+    },
+    {
+      "facility": "y7-ninomaru",
+      "file": "prop-hishaku.glb",
+      "asset": "hishaku",
+      "position": [
+        142.29,
+        580.2383203125,
+        -26.67
+      ],
+      "sha256": "78efbbd2f61b4f29712254e8e79b2bc13a0e2b7b837c715e772aad1b55325506"
+    },
+    {
+      "facility": "y7-ninomaru",
+      "file": "prop-AGAV-water-vat-light.glb",
+      "asset": "AGAV-water-vat",
+      "position": [
+        142.43,
+        580.3023229980469,
+        -27.26
+      ],
+      "sha256": "4ac4c2ded0b8278c6783ef7a953a9c4f6046808a62a421974f159e6bafa0f900"
+    }
+  ]
+}
