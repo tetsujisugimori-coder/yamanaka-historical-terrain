@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>山中城 R8｜建築図面・数量帳票</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f0e7;color:#19322b;font:16px/1.65 system-ui,sans-serif}main{margin:auto;max-width:1140px;padding:24px min(5vw,44px)}header{border-top:5px solid #57766a;padding:18px 0}h1{font-size:clamp(25px,5vw,42px);margin:.25em 0}a{color:#206252;text-underline-offset:.18em}a:focus-visible,select:focus-visible{outline:3px solid #b56727}section{background:#fffcf4;padding:18px;margin:18px 0;border:1px solid #d5d9cc;border-radius:12px}label{display:block;font-weight:700}select{width:min(100%,420px);font:inherit;padding:10px;background:white;border:1px solid #849a92;border-radius:7px}h2{margin:0 0 6px}ul{margin:0;padding-left:1.3em}img{width:100%;display:block;border:1px solid #d5d9cc;min-height:90px;background:white}figure{margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:18px}small{color:#41584e}.badge{display:inline-block;padding:2px 8px;border:1px solid #b58050;color:#6c431e;border-radius:5px;font-size:.86em}
+</style><main>
+<header><a id="back" href="../viewer/index.html">← R8 城郭体験へ戻る</a><h1>建築図面・数量帳票</h1><p>山中城 R8 建築研究 ｜ 3Dと同じ模型形状から出力した正投影・断面・部材数量</p><span class="badge">展示仮説・施工用ではありません</span></header>
+<section><label for="building">建築模型</label><select id="building" disabled><option>読込中…</option></select><p id="spec" role="status">図面台帳を読み込んでいます。</p><p id="provenance"></p><div id="sheets"></div></section>
+<section><h2>全5棟の帳票</h2>
+<ul><li><a href="sheets/buildings.csv">建築概要書・各高さと外形 CSV</a></li><li><a href="sheets/finishes.csv">内外の仕上・材料候補表 CSV</a></li><li><a href="sheets/joinery.csv">建具・開口表 CSV</a></li><li><a href="sheets/components.csv">部材明細（木・石・壁・屋根の区分付き）CSV</a></li><li><a href="sheets/quantities.csv">材種区分別の数量表 CSV</a></li><li><a href="sheets/drawings.json">図面・寸法・参照版 JSON</a></li></ul>
+<p>数値は展示模型の幾何量です。箱形体積の和から、接触・重複・仕口は控除していません。屋根は厚みのない面で、材料体積は UNKNOWN です。建具・建築金物を図化していないことと、史実上の不存在は別です。平面図は床上1 mで切断。断面図は中心線と形状の交差のみを表示し、切断線の背後は省略しています。原寸印刷時の縮尺は1:100。</p>
+<a href="../viewer/architecture.mjs">編集可能な共通形状ソース</a> ／ <a href="draw.mjs">図面再生成スクリプト</a>
+</section></main><script type="module">
+const select=document.querySelector('#building'), spec=document.querySelector('#spec'), sheets=document.querySelector('#sheets'), back=document.querySelector('#back'), prov=document.querySelector('#provenance');
+const dims=n=>Math.round(n*1000).toLocaleString('ja-JP');
+let data;
+function show(p){
+ select.value=p.id; back.href='../viewer/index.html?facility='+encodeURIComponent(p.parent);
+ const b=p.model;
+ spec.textContent=p.label+' ｜ 床 '+dims(b.width)+' × '+dims(b.depth)+' mm、床上面 '+dims(b.floorTop)+'、軒 '+dims(b.eaves)+'、棟 '+dims(b.ridge)+' mm（いずれも模型基準）';
+ prov.replaceChildren(document.createTextNode(p.parent+' ／ '+p.id+' ｜ '+data.phase+' ｜ '+data.date+' ｜ 形状 SHA-256 '));
+ const small=document.createElement('small');small.style.overflowWrap='anywhere';small.textContent=data.sha256;prov.append(small);
+ const grid=document.createElement('div');grid.className='grid';
+ for(const sheet of p.sheets){
+  const f=document.createElement('figure'),a=document.createElement('a'),im=document.createElement('img'),cap=document.createElement('figcaption');
+  a.href='sheets/'+sheet.file;im.alt=sheet.name;im.src=a.href;im.loading='lazy';
+  a.append(im);cap.textContent=sheet.id+'｜'+sheet.name+'｜SVGを開く';f.append(a,cap);grid.append(f);
+ }
+ sheets.replaceChildren(grid);
+}
+function current(){
+ const key=location.hash.slice(1);const b=data.registry.find(x=>x.id===key||x.parent===key);
+ if(b || !key)show(b||data.registry[0]);
+ else{select.value='';spec.textContent='この施設にはR8の建築投影図がありません。別の模型を選ぶか、3D画面へ戻ってください。';prov.textContent='';sheets.replaceChildren();back.href='../viewer/index.html?facility='+encodeURIComponent(key);}
+}
+fetch('sheets/drawings.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{
+ data=x;select.replaceChildren(new Option('建築模型を選択',''));for(const a of x.registry)select.add(new Option(a.label+'（'+a.id+'）',a.id));select.disabled=false;
+ select.onchange=()=>{if(select.value)location.hash=select.value;};window.addEventListener('hashchange',current);current();
+}).catch(()=>{spec.textContent='図面台帳を読み込めません。ZIPは起動スクリプト経由のHTTPで開いてください。帳票CSVは単独で閲覧できます。';});
+</script></html>

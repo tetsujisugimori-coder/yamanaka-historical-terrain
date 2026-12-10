@@ -1,0 +1,384 @@
+﻿facility_id,metric,value,unit,status,case,evidence_basis
+y7-honmaru,rangeM,0.26997070312484084,m,研究比較・未採用,R7中心,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxGapM,0.3201986694334664,m,研究比較・未採用,R7中心,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxBurialM,0,m,研究比較・未採用,R7中心,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,supportMaxShimM,0.30419921875,m,研究比較・未採用,R7中心,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,cutOnlyAtMinM3,10.186460571281083,m³,研究比較・未採用,R7中心,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,fillOnlyAtMaxM3,13.57096130370491,m³,研究比較・未採用,R7中心,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelCutM3,1.7935817565933325,m³,研究比較・未採用,R7中心,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelFillM3,3.485832122800243,m³,研究比較・未採用,R7中心,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,rangeM,0.3115982055662698,m,研究比較・未採用,中心同じ・90°,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxGapM,0.3100241088866369,m,研究比較・未採用,中心同じ・90°,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxBurialM,0.0015740966796329303,m,研究比較・未採用,中心同じ・90°,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,supportMaxShimM,0.293731689453125,m,研究比較・未採用,中心同じ・90°,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,cutOnlyAtMinM3,9.806865234371099,m³,研究比較・未採用,中心同じ・90°,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,fillOnlyAtMaxM3,17.613776855460646,m³,研究比較・未採用,中心同じ・90°,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelCutM3,1.25012475585979,m³,研究比較・未採用,中心同じ・90°,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelFillM3,5.153580566404564,m³,研究比較・未採用,中心同じ・90°,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,rangeM,1.1753097534179915,m,研究比較・未採用,東3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxGapM,1.2276754760741824,m,研究比較・未採用,東3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxBurialM,0,m,研究比較・未採用,東3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,supportMaxShimM,1.3494873046875,m,研究比較・未採用,東3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,cutOnlyAtMinM3,83.68688381957982,m³,研究比較・未採用,東3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,fillOnlyAtMaxM3,19.74037448120343,m³,研究比較・未採用,東3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelCutM3,32.55286114502318,m³,研究比較・未採用,東3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelFillM3,0.579606475829978,m³,研究比較・未採用,東3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,rangeM,0.3465988159180142,m,研究比較・未採用,西3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxGapM,0.2900488281250091,m,研究比較・未採用,西3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxBurialM,0.05654998779300513,m,研究比較・未採用,西3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,supportMaxShimM,0.394195556640625,m,研究比較・未採用,西3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,cutOnlyAtMinM3,11.672318603519557,m³,研究比較・未採用,西3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,fillOnlyAtMaxM3,18.828377197265695,m³,研究比較・未採用,西3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelCutM3,0.9355851135259309,m³,研究比較・未採用,西3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelFillM3,4.513614410399,m³,研究比較・未採用,西3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,rangeM,0.3708831787108693,m,研究比較・未採用,北3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxGapM,0.31381591796866815,m,研究比較・未採用,北3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxBurialM,0.05706726074220114,m,研究比較・未採用,北3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,supportMaxShimM,0.409088134765625,m,研究比較・未採用,北3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,cutOnlyAtMinM3,14.446598632808168,m³,研究比較・未採用,北3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,fillOnlyAtMaxM3,18.19112109374833,m³,研究比較・未採用,北3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelCutM3,2.3472475280776077,m³,研究比較・未採用,北3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelFillM3,4.219508758542686,m³,研究比較・未採用,北3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,rangeM,0.7998168945313182,m,研究比較・未採用,南3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxGapM,0.9206243896484239,m,研究比較・未採用,南3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,directMaxBurialM,0,m,研究比較・未採用,南3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,supportMaxShimM,1.0867919921875,m,研究比較・未採用,南3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,cutOnlyAtMinM3,59.30101107788271,m³,研究比較・未採用,南3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,fillOnlyAtMaxM3,11.082875640873288,m³,研究比較・未採用,南3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelCutM3,24.317729675296775,m³,研究比較・未採用,南3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,levelFillM3,0.20866195678705934,m³,研究比較・未採用,南3 m,honmaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-honmaru,fullPlatformVolume,,m³,UNKNOWN,全面造成,敷地・法面の調査未確定
+y7-ninomaru,rangeM,0.7831030273437136,m,研究比較・未採用,R7中心,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxGapM,0.8432646179198855,m,研究比較・未採用,R7中心,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxBurialM,0,m,研究比較・未採用,R7中心,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,supportMaxShimM,0.8290344238281477,m,研究比較・未採用,R7中心,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,cutOnlyAtMinM3,13.725688255689878,m³,研究比較・未採用,R7中心,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,fillOnlyAtMaxM3,13.878693458176027,m³,研究比較・未採用,R7中心,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelCutM3,3.382738205336992,m³,研究比較・未採用,R7中心,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelFillM3,3.4592408065800666,m³,研究比較・未採用,R7中心,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,rangeM,1.2916235351561909,m,研究比較・未採用,中心同じ・90°,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxGapM,1.1044987487792923,m,研究比較・未採用,中心同じ・90°,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxBurialM,0.18712478637689856,m,研究比較・未採用,中心同じ・90°,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,supportMaxShimM,1.3473968505859375,m,研究比較・未採用,中心同じ・90°,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,cutOnlyAtMinM3,22.901966416167635,m³,研究比較・未採用,中心同じ・90°,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,fillOnlyAtMaxM3,22.62776319808809,m³,研究比較・未採用,中心同じ・90°,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelCutM3,5.574689176942132,m³,研究比較・未採用,中心同じ・90°,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelFillM3,5.437587567900356,m³,研究比較・未採用,中心同じ・90°,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,rangeM,0.857156066894504,m,研究比較・未採用,東3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxGapM,0.8934487915039426,m,研究比較・未採用,東3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxBurialM,0,m,研究比較・未採用,東3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,supportMaxShimM,0.9115173339843068,m,研究比較・未採用,東3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,cutOnlyAtMinM3,15.778268603897919,m³,研究比較・未採用,東3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,fillOnlyAtMaxM3,14.436482754133344,m³,研究比較・未採用,東3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelCutM3,3.8936885985380987,m³,研究比較・未採用,東3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelFillM3,3.2227956736558117,m³,研究比較・未採用,東3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,rangeM,0.9145158386230605,m,研究比較・未採用,西3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxGapM,0.8916560363769577,m,研究比較・未採用,西3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxBurialM,0.022859802246102845,m,研究比較・未採用,西3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,supportMaxShimM,0.9684356689452898,m,研究比較・未採用,西3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,cutOnlyAtMinM3,15.554133472251602,m³,研究比較・未採用,西3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,fillOnlyAtMaxM3,16.68254983921128,m³,研究比較・未採用,西3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelCutM3,3.3566274829395013,m³,研究比較・未採用,西3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelFillM3,3.920835666417336,m³,研究比較・未採用,西3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,rangeM,0.9451182556152844,m,研究比較・未採用,北3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxGapM,0.3419024658203398,m,研究比較・未採用,北3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxBurialM,0.6032157897949446,m,研究比較・未採用,北3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,supportMaxShimM,0.9989166259765625,m,研究比較・未採用,北3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,cutOnlyAtMinM3,14.807871834755579,m³,研究比較・未採用,北3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,fillOnlyAtMaxM3,18.507546675683194,m³,研究比較・未採用,北3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelCutM3,3.21684527964495,m³,研究比較・未採用,北3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelFillM3,5.066682700110762,m³,研究比較・未採用,北3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,rangeM,0.9164453124999454,m,研究比較・未採用,南3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxGapM,1.4704341125487872,m,研究比較・未採用,南3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,directMaxBurialM,0,m,研究比較・未採用,南3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,supportMaxShimM,0.9713043212890398,m,研究比較・未採用,南3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,cutOnlyAtMinM3,17.79951208076319,m³,研究比較・未採用,南3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,fillOnlyAtMaxM3,14.505185184859885,m³,研究比較・未採用,南3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelCutM3,4.576973967074931,m³,研究比較・未採用,南3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,levelFillM3,2.9298105191232784,m³,研究比較・未採用,南3 m,ninomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-ninomaru,fullPlatformVolume,,m³,UNKNOWN,全面造成,敷地・法面の調査未確定
+y7-kitanomaru,rangeM,0.11395416259767899,m,研究比較・未採用,R7中心,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxGapM,0.1486914062500091,m,研究比較・未採用,R7中心,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxBurialM,0,m,研究比較・未採用,R7中心,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,supportMaxShimM,0.086395263671875,m,研究比較・未採用,R7中心,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,cutOnlyAtMinM3,2.987208091738348,m³,研究比較・未採用,R7中心,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,fillOnlyAtMaxM3,3.166316688536318,m³,研究比較・未採用,R7中心,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelCutM3,0.5495411109948106,m³,研究比較・未採用,R7中心,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelFillM3,0.6390954093907261,m³,研究比較・未採用,R7中心,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,rangeM,0.5007873535157614,m,研究比較・未採用,中心同じ・90°,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxGapM,0.32882904052735284,m,研究比較・未採用,中心同じ・90°,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxBurialM,0.17195831298840858,m,研究比較・未採用,中心同じ・90°,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,supportMaxShimM,0.509063720703125,m,研究比較・未採用,中心同じ・90°,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,cutOnlyAtMinM3,13.109202644350775,m³,研究比較・未採用,中心同じ・90°,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,fillOnlyAtMaxM3,13.933314445500343,m³,研究比較・未採用,中心同じ・90°,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelCutM3,2.8800271224970215,m³,研究比較・未採用,中心同じ・90°,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelFillM3,3.292083023071805,m³,研究比較・未採用,中心同じ・90°,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,rangeM,0.1410812377930597,m,研究比較・未採用,東3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxGapM,0.17611907958985284,m,研究比較・未採用,東3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxBurialM,0,m,研究比較・未採用,東3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,supportMaxShimM,0.132476806640625,m,研究比較・未採用,東3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,cutOnlyAtMinM3,4.444964813234936,m³,研究比較・未採用,東3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,fillOnlyAtMaxM3,3.1734220275902882,m³,研究比較・未採用,東3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelCutM3,1.005005126953036,m³,研究比較・未採用,東3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelFillM3,0.3692337341307121,m³,研究比較・未採用,東3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,rangeM,0.1526062011718068,m,研究比較・未採用,西3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxGapM,0.1863363647460119,m,研究比較・未採用,西3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxBurialM,0,m,研究比較・未採用,西3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,supportMaxShimM,0.16119384765625,m,研究比較・未採用,西3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,cutOnlyAtMinM3,4.591043975827601,m³,研究比較・未採用,西3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,fillOnlyAtMaxM3,3.6496908874499656,m³,研究比較・未採用,西3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelCutM3,0.890679885865676,m³,研究比較・未採用,西3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelFillM3,0.4200033416737887,m³,研究比較・未採用,西3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,rangeM,0.17502593994151994,m,研究比較・未採用,北3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxGapM,0.1169226074218841,m,研究比較・未採用,北3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxBurialM,0.05810333251963584,m,研究比較・未採用,北3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,supportMaxShimM,0.15081787109375,m,研究比較・未採用,北3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,cutOnlyAtMinM3,5.224089866640597,m³,研究比較・未採用,北3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,fillOnlyAtMaxM3,4.227310890201481,m³,研究比較・未採用,北3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelCutM3,1.0986448974624325,m³,研究比較・未採用,北3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelFillM3,0.6002554092398049,m³,研究比較・未採用,北3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,rangeM,0.13946533203125,m,研究比較・未採用,南3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxGapM,0.23878540039061136,m,研究比較・未採用,南3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,directMaxBurialM,0,m,研究比較・未採用,南3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,supportMaxShimM,0.13995361328125,m,研究比較・未採用,南3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,cutOnlyAtMinM3,4.656171752930968,m³,研究比較・未採用,南3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,fillOnlyAtMaxM3,2.8749561767565326,m³,研究比較・未採用,南3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelCutM3,1.192346672058916,m³,研究比較・未採用,南3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,levelFillM3,0.30173888397169835,m³,研究比較・未採用,南3 m,kitanomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-kitanomaru,fullPlatformVolume,,m³,UNKNOWN,全面造成,敷地・法面の調査未確定
+y7-motonishi-yagura,rangeM,0.12209167480466476,m,研究比較・未採用,R7中心,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxGapM,0.16666931152337838,m,研究比較・未採用,R7中心,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxBurialM,0,m,研究比較・未採用,R7中心,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,supportMaxShimM,0.1141357421875,m,研究比較・未採用,R7中心,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,cutOnlyAtMinM3,1.0956795501703447,m³,研究比較・未採用,R7中心,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,fillOnlyAtMaxM3,1.6513831329346125,m³,研究比較・未採用,R7中心,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelCutM3,0.14630471706419287,m³,研究比較・未採用,R7中心,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelFillM3,0.4241565084450478,m³,研究比較・未採用,R7中心,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,rangeM,0.12516479492182953,m,研究比較・未採用,中心同じ・90°,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxGapM,0.1696264648436454,m,研究比較・未採用,中心同じ・90°,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxBurialM,0,m,研究比較・未採用,中心同じ・90°,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,supportMaxShimM,0.11932373046875,m,研究比較・未採用,中心同じ・90°,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,cutOnlyAtMinM3,1.1517074203476299,m³,研究比較・未採用,中心同じ・90°,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,fillOnlyAtMaxM3,1.6645004653935345,m³,研究比較・未採用,中心同じ・90°,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelCutM3,0.1511656951900818,m³,研究比較・未採用,中心同じ・90°,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelFillM3,0.4075622177130342,m³,研究比較・未採用,中心同じ・90°,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,rangeM,0.14377059936532532,m,研究比較・未採用,東3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxGapM,0.24798797607422784,m,研究比較・未採用,東3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxBurialM,0,m,研究比較・未採用,東3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,supportMaxShimM,0.1495819091796875,m,研究比較・未採用,東3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,cutOnlyAtMinM3,1.935395507813564,m³,研究比較・未採用,東3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,fillOnlyAtMaxM3,1.2994429779062557,m³,研究比較・未採用,東3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelCutM3,0.48515712976461317,m³,研究比較・未採用,東3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelFillM3,0.16718086481095895,m³,研究比較・未採用,東3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,rangeM,0.16417312622070312,m,研究比較・未採用,西3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxGapM,0.13737014770504175,m,研究比較・未採用,西3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxBurialM,0.02680297851566138,m,研究比較・未採用,西3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,supportMaxShimM,0.1756439208984375,m,研究比較・未採用,西3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,cutOnlyAtMinM3,1.6294803428649864,m³,研究比較・未採用,西3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,fillOnlyAtMaxM3,2.064414997100834,m³,研究比較・未採用,西3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelCutM3,0.2197887468338358,m³,研究比較・未採用,西3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelFillM3,0.4372560739517596,m³,研究比較・未採用,西3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,rangeM,0.49253082275390625,m,研究比較・未採用,北3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxGapM,0.1334921264648301,m,研究比較・未採用,北3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxBurialM,0.35903869628907614,m,研究比較・未採用,北3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,supportMaxShimM,0.508697509765625,m,研究比較・未採用,北3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,cutOnlyAtMinM3,2.960706338882982,m³,研究比較・未採用,北3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,fillOnlyAtMaxM3,8.121237173079908,m³,研究比較・未採用,北3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelCutM3,0.48682248115552085,m³,研究比較・未採用,北3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelFillM3,3.067087898253984,m³,研究比較・未採用,北3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,rangeM,0.16082839965827134,m,研究比較・未採用,南3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxGapM,0.2523733520507676,m,研究比較・未採用,南3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,directMaxBurialM,0,m,研究比較・未採用,南3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,supportMaxShimM,0.1729888916015625,m,研究比較・未採用,南3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,cutOnlyAtMinM3,2.0222948741917612,m³,研究比較・未採用,南3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,fillOnlyAtMaxM3,1.5963441181193438,m³,研究比較・未採用,南3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelCutM3,0.4092057895666962,m³,研究比較・未採用,南3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,levelFillM3,0.19623041152920848,m³,研究比較・未採用,南3 m,motonishi-yagura-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-motonishi-yagura,fullPlatformVolume,,m³,UNKNOWN,全面造成,敷地・法面の調査未確定
+y7-sannomaru,rangeM,0.2767150878905795,m,研究比較・未採用,R7中心,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxGapM,0.36427825927728463,m,研究比較・未採用,R7中心,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxBurialM,0,m,研究比較・未採用,R7中心,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,supportMaxShimM,0.394622802734375,m,研究比較・未採用,R7中心,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,cutOnlyAtMinM3,6.614325424193662,m³,研究比較・未採用,R7中心,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,fillOnlyAtMaxM3,3.90084791564836,m³,研究比較・未採用,R7中心,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelCutM3,1.6474447555543958,m³,研究比較・未採用,R7中心,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelFillM3,0.2907060012817448,m³,研究比較・未採用,R7中心,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,rangeM,4.92291259765625,m,研究比較・未採用,中心同じ・90°,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxGapM,0.4139227294921284,m,研究比較・未採用,中心同じ・90°,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxBurialM,4.508989868164122,m,研究比較・未採用,中心同じ・90°,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,supportMaxShimM,4.89776611328125,m,研究比較・未採用,中心同じ・90°,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,cutOnlyAtMinM3,32.030644065855974,m³,研究比較・未採用,中心同じ・90°,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,fillOnlyAtMaxM3,155.04003464508156,m³,研究比較・未採用,中心同じ・90°,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelCutM3,8.100517333984195,m³,研究比較・未採用,中心同じ・90°,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelFillM3,69.60521262359697,m³,研究比較・未採用,中心同じ・90°,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,rangeM,0.6185012817381903,m,研究比較・未採用,東3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxGapM,0.28353942871081017,m,研究比較・未採用,東3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxBurialM,0.33496185302738013,m,研究比較・未採用,東3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,supportMaxShimM,0.61480712890625,m,研究比較・未採用,東3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,cutOnlyAtMinM3,5.604268104549866,m³,研究比較・未採用,東3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,fillOnlyAtMaxM3,17.898780601501365,m³,研究比較・未採用,東3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelCutM3,0.6108779335020893,m³,研究比較・未採用,東3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelFillM3,6.758134181977839,m³,研究比較・未採用,東3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,rangeM,1.9637954711913608,m,研究比較・未採用,西3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxGapM,2.0819555664062364,m,研究比較・未採用,西3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxBurialM,0,m,研究比較・未採用,西3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,supportMaxShimM,2.385528564453125,m,研究比較・未採用,西3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,cutOnlyAtMinM3,66.27822698211723,m³,研究比較・未採用,西3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,fillOnlyAtMaxM3,8.346000923154474,m³,研究比較・未採用,西3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelCutM3,30.482684036256185,m³,研究比較・未採用,西3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelFillM3,1.516571006774805,m³,研究比較・未採用,西3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,rangeM,2.5141952514647983,m,研究比較・未採用,北3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxGapM,0.6258322143554551,m,研究比較・未採用,北3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxBurialM,1.8883630371093432,m,研究比較・未採用,北3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,supportMaxShimM,2.8555908203125,m,研究比較・未採用,北3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,cutOnlyAtMinM3,25.849603790283954,m³,研究比較・未採用,北3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,fillOnlyAtMaxM3,69.68981576537838,m³,研究比較・未採用,北3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelCutM3,2.646385932922564,m³,研究比較・未採用,北3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelFillM3,24.56649192046978,m³,研究比較・未採用,北3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,rangeM,0.19419097900390625,m,研究比較・未採用,南3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxGapM,0.32223419189449487,m,研究比較・未採用,南3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,directMaxBurialM,0,m,研究比較・未採用,南3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,supportMaxShimM,0.148406982421875,m,研究比較・未採用,南3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,cutOnlyAtMinM3,3.912247741699346,m³,研究比較・未採用,南3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,fillOnlyAtMaxM3,3.4670094604490913,m³,研究比較・未採用,南3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelCutM3,0.8161807670593737,m³,研究比較・未採用,南3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,levelFillM3,0.5935616264342463,m³,研究比較・未採用,南3 m,sannomaru-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-sannomaru,fullPlatformVolume,,m³,UNKNOWN,全面造成,敷地・法面の調査未確定
+y7-daizaki,rangeM,0.6575210571289745,m,研究比較・未採用,R7中心,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxGapM,0.7201895141602108,m,研究比較・未採用,R7中心,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxBurialM,0,m,研究比較・未採用,R7中心,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,supportMaxShimM,0.708892822265625,m,研究比較・未採用,R7中心,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,cutOnlyAtMinM3,23.399422515876143,m³,研究比較・未採用,R7中心,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,fillOnlyAtMaxM3,26.572177825925916,m³,研究比較・未採用,R7中心,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelCutM3,3.669059715271018,m³,研究比較・未採用,R7中心,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelFillM3,5.255437370300224,m³,研究比較・未採用,R7中心,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,rangeM,0.604277038574196,m,研究比較・未採用,中心同じ・90°,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxGapM,0.7673529052733556,m,研究比較・未採用,中心同じ・90°,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxBurialM,0,m,研究比較・未採用,中心同じ・90°,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,supportMaxShimM,0.715423583984375,m,研究比較・未採用,中心同じ・90°,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,cutOnlyAtMinM3,26.176011474605865,m³,研究比較・未採用,中心同じ・90°,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,fillOnlyAtMaxM3,19.749043457033036,m³,研究比較・未採用,中心同じ・90°,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelCutM3,4.6048863983110015,m³,研究比較・未採用,中心同じ・90°,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelFillM3,1.3914023895289074,m³,研究比較・未採用,中心同じ・90°,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,rangeM,0.8403503417969205,m,研究比較・未採用,東3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxGapM,0.5520391845702761,m,研究比較・未採用,東3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxBurialM,0.28831115722664435,m,研究比較・未採用,東3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,supportMaxShimM,0.913116455078125,m,研究比較・未採用,東3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,cutOnlyAtMinM3,17.944597488402927,m³,研究比較・未採用,東3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,fillOnlyAtMaxM3,45.92202848816303,m³,研究比較・未採用,東3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelCutM3,2.7135540466301986,m³,研究比較・未採用,東3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelFillM3,16.702269546510248,m³,研究比較・未採用,東3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,rangeM,0.8497802734374318,m,研究比較・未採用,西3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxGapM,1.0748114013671284,m,研究比較・未採用,西3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxBurialM,0,m,研究比較・未採用,西3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,supportMaxShimM,1.0657958984375,m,研究比較・未採用,西3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,cutOnlyAtMinM3,43.12762818908503,m³,研究比較・未採用,西3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,fillOnlyAtMaxM3,21.455672592159786,m³,研究比較・未採用,西3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelCutM3,12.23781517028502,m³,研究比較・未採用,西3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelFillM3,1.4018373718267163,m³,研究比較・未採用,西3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,rangeM,0.856813049316429,m,研究比較・未採用,北3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxGapM,0.8631750488281114,m,研究比較・未採用,北3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxBurialM,0,m,研究比較・未採用,北3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,supportMaxShimM,1.037200927734375,m,研究比較・未採用,北3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,cutOnlyAtMinM3,39.010240112306626,m³,研究比較・未採用,北3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,fillOnlyAtMaxM3,26.107551635741977,m³,研究比較・未採用,北3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelCutM3,8.11851741027626,m³,研究比較・未採用,北3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelFillM3,1.667173171998254,m³,研究比較・未採用,北3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,rangeM,0.9541778564453125,m,研究比較・未採用,南3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxGapM,1.025047912597529,m,研究比較・未採用,南3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,directMaxBurialM,0,m,研究比較・未採用,南3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,supportMaxShimM,1.06317138671875,m,研究比較・未採用,南3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,cutOnlyAtMinM3,41.758392562859385,m³,研究比較・未採用,南3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,fillOnlyAtMaxM3,30.759124526984365,m³,研究比較・未採用,南3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelCutM3,8.21401780700141,m³,研究比較・未採用,南3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,levelFillM3,2.7143837890638998,m³,研究比較・未採用,南3 m,daizaki-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-daizaki,fullPlatformVolume,,m³,UNKNOWN,全面造成,敷地・法面の調査未確定
+y7-west,rangeM,0.7322212219239645,m,研究比較・未採用,R7中心,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxGapM,0,m,研究比較・未採用,R7中心,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxBurialM,2.740248870849655,m,研究比較・未採用,R7中心,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,supportMaxShimM,0.7719573974609375,m,研究比較・未採用,R7中心,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,cutOnlyAtMinM3,8.198104019167113,m³,研究比較・未採用,R7中心,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,fillOnlyAtMaxM3,9.375205307008036,m³,研究比較・未採用,R7中心,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelCutM3,1.697425094604773,m³,研究比較・未採用,R7中心,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelFillM3,2.285975738525235,m³,研究比較・未採用,R7中心,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,rangeM,0.8816619873045966,m,研究比較・未採用,中心同じ・90°,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxGapM,0,m,研究比較・未採用,中心同じ・90°,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxBurialM,2.835524749755791,m,研究比較・未採用,中心同じ・90°,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,supportMaxShimM,1.0971145629882812,m,研究比較・未採用,中心同じ・90°,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,cutOnlyAtMinM3,9.156350509643053,m³,研究比較・未採用,中心同じ・90°,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,fillOnlyAtMaxM3,12.003537185667264,m³,研究比較・未採用,中心同じ・90°,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelCutM3,1.5371998901369466,m³,研究比較・未採用,中心同じ・90°,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelFillM3,2.9607932281490523,m³,研究比較・未採用,中心同じ・90°,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,rangeM,0.681910705566338,m,研究比較・未採用,東3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxGapM,0,m,研究比較・未採用,東3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxBurialM,2.5388320922851335,m,研究比較・未採用,東3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,supportMaxShimM,0.7094345092773438,m,研究比較・未採用,東3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,cutOnlyAtMinM3,7.99410026550164,m³,研究比較・未採用,東3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,fillOnlyAtMaxM3,8.371756668090471,m³,研究比較・未採用,東3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelCutM3,1.6677994079593828,m³,研究比較・未採用,東3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelFillM3,1.8566276092524343,m³,研究比較・未採用,東3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,rangeM,1.507353210449196,m,研究比較・未採用,西3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxGapM,0,m,研究比較・未採用,西3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxBurialM,3.6461914062499545,m,研究比較・未採用,西3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,supportMaxShimM,1.7225418090820312,m,研究比較・未採用,西3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,cutOnlyAtMinM3,10.457885971069697,m³,研究比較・未採用,西3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,fillOnlyAtMaxM3,25.718591079711008,m³,研究比較・未採用,西3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelCutM3,1.216653442382949,m³,研究比較・未採用,西3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelFillM3,8.847005996702238,m³,研究比較・未採用,西3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,rangeM,0.7787666320800781,m,研究比較・未採用,北3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxGapM,0,m,研究比較・未採用,北3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxBurialM,2.5798217773437955,m,研究比較・未採用,北3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,supportMaxShimM,0.8201065063476562,m,研究比較・未採用,北3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,cutOnlyAtMinM3,8.91905310058485,m³,研究比較・未採用,北3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,fillOnlyAtMaxM3,9.771346069337023,m³,研究比較・未採用,北3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelCutM3,1.962513793944772,m³,研究比較・未採用,北3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelFillM3,2.388660278320858,m³,研究比較・未採用,北3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,rangeM,1.94470901489251,m,研究比較・未採用,南3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxGapM,0,m,研究比較・未採用,南3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,directMaxBurialM,4.110918426513649,m,研究比較・未採用,南3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,supportMaxShimM,2.1505203247070312,m,研究比較・未採用,南3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,cutOnlyAtMinM3,11.15239425659078,m³,研究比較・未採用,南3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,fillOnlyAtMaxM3,35.520622100829456,m³,研究比較・未採用,南3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelCutM3,1.2847296524049487,m³,研究比較・未採用,南3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,levelFillM3,13.468843574522923,m³,研究比較・未採用,南3 m,overview-R6-A.glb；形状寸法はR7比較平面、地表は三角面
+y7-west,fullPlatformVolume,,m³,UNKNOWN,全面造成,敷地・法面の調査未確定
+y7-bridge,gradePct,5.481928346739988,%,研究比較・未採用,A,R6比較断面測点CSV・端部高を結ぶ線
+y7-bridge,minUnderDeckM,-0.06547238277710221,m,研究比較・未採用,A,R6比較断面測点CSV・端部高を結ぶ線
+y7-bridge,approachCutOrFill,,m³,UNKNOWN,A,支点・取付通路・橋台位置未確定
+y7-bridge,gradePct,-0.09801264587260775,%,研究比較・未採用,B,R6比較断面測点CSV・端部高を結ぶ線
+y7-bridge,minUnderDeckM,-0.9344360828970366,m,研究比較・未採用,B,R6比較断面測点CSV・端部高を結ぶ線
+y7-bridge,approachCutOrFill,,m³,UNKNOWN,B,支点・取付通路・橋台位置未確定
+y7-bridge,gradePct,1.3751881072374819,%,研究比較・未採用,C,R6比較断面測点CSV・端部高を結ぶ線
+y7-bridge,minUnderDeckM,-1.0087933755166887,m,研究比較・未採用,C,R6比較断面測点CSV・端部高を結ぶ線
+y7-bridge,approachCutOrFill,,m³,UNKNOWN,C,支点・取付通路・橋台位置未確定
+y7-drain,lengthM,6.875054793242159,m,研究比較・未採用,1,R7 DEM探索折線・候補
+y7-drain,steepestPct,53.678119266387846,%,研究比較・未採用,1,R7 DEM探索折線・候補
+y7-drain,upslopeEdges,0,区間,研究比較・未採用,1,R7 DEM探索折線・候補
+y7-drain,lengthM,7.590963000186042,m,研究比較・未採用,2,R7 DEM探索折線・候補
+y7-drain,steepestPct,54.235994284907065,%,研究比較・未採用,2,R7 DEM探索折線・候補
+y7-drain,upslopeEdges,0,区間,研究比較・未採用,2,R7 DEM探索折線・候補
+y7-drain,lengthM,8.603868569554894,m,研究比較・未採用,3,R7 DEM探索折線・候補
+y7-drain,steepestPct,54.067433864885125,%,研究比較・未採用,3,R7 DEM探索折線・候補
+y7-drain,upslopeEdges,0,区間,研究比較・未採用,3,R7 DEM探索折線・候補
+y7-drain,lengthM,9.893765999278486,m,研究比較・未採用,4,R7 DEM探索折線・候補
+y7-drain,steepestPct,54.93368148800073,%,研究比較・未採用,4,R7 DEM探索折線・候補
+y7-drain,upslopeEdges,0,区間,研究比較・未採用,4,R7 DEM探索折線・候補
+y7-drain,lengthM,10.851518926458834,m,研究比較・未採用,5,R7 DEM探索折線・候補
+y7-drain,steepestPct,54.99111316151744,%,研究比較・未採用,5,R7 DEM探索折線・候補
+y7-drain,upslopeEdges,0,区間,研究比較・未採用,5,R7 DEM探索折線・候補
+y7-drain,lengthM,11.563851759580762,m,研究比較・未採用,6,R7 DEM探索折線・候補
+y7-drain,steepestPct,54.93368148800073,%,研究比較・未採用,6,R7 DEM探索折線・候補
+y7-drain,upslopeEdges,0,区間,研究比較・未採用,6,R7 DEM探索折線・候補
+y7-drain,capacity,,m³/s,UNKNOWN,全案,流量・断面・土質・放流先未確定
+y7-b1,constructionVolume,,m³,UNKNOWN,natural,地盤は模式のみ
+y7-b1,constructionLabour,,人日,UNKNOWN,natural,施工条件・通行頻度・材料未確定
+y7-b1,constructionVolume,,m³,UNKNOWN,cut,地盤は模式のみ
+y7-b1,constructionLabour,,人日,UNKNOWN,cut,施工条件・通行頻度・材料未確定
+y7-b1,constructionVolume,,m³,UNKNOWN,stop,地盤は模式のみ
+y7-b1,constructionLabour,,人日,UNKNOWN,stop,施工条件・通行頻度・材料未確定
+y7-b1,constructionVolume,,m³,UNKNOWN,bed,地盤は模式のみ
+y7-b1,constructionLabour,,人日,UNKNOWN,bed,施工条件・通行頻度・材料未確定
+y7-b1,constructionVolume,,m³,UNKNOWN,frame,地盤は模式のみ
+y7-b1,constructionLabour,,人日,UNKNOWN,frame,施工条件・通行頻度・材料未確定
+y7-b1,constructionVolume,,m³,UNKNOWN,hybrid,地盤は模式のみ
+y7-b1,constructionLabour,,人日,UNKNOWN,hybrid,施工条件・通行頻度・材料未確定

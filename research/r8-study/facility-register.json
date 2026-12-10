@@ -1,0 +1,650 @@
+{
+  "version": "R8-study-1",
+  "r7": {
+    "head": "b50737c8a8a70f2fab6b11cd330569261970174b",
+    "tree": "2567231f304c36270131d3cb40903971abff245d"
+  },
+  "crs": "EPSG:6676",
+  "unit": "m",
+  "localOriginEN": [
+    44862.121277226666,
+    -93478.07235405142
+  ],
+  "assemblyIdentity": "FIXED-VERSION.json",
+  "notes": "位置・観察窓はR7台帳を継承。historyBoundary=nullは歴史境界未確定。参考建物の寸法は施工指示でない。",
+  "facilities": [
+    {
+      "id": "y7-honmaru",
+      "name": "本丸",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        194,
+        579.8071,
+        -60
+      ],
+      "referencePositionLocal": [
+        201,
+        579.5427923583984,
+        -53
+      ],
+      "referencePositionEN": [
+        45063.121277226666,
+        -93425.07235405142
+      ],
+      "observationalWindow": [
+        145.5,
+        10.5,
+        251.5,
+        102.5
+      ],
+      "demGroundRangeM": [
+        579.1943969726562,
+        579.5027923583984
+      ],
+      "historicBoundary": null,
+      "view": "r6-honmaru",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "useHypothesis": "居住・詰所の展示仮説",
+      "evidenceClass": "展示仮説・未採用",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-honmaru",
+      "civilRecord": "civil/index.html#y7-honmaru",
+      "architectureRecord": "engineering/index.html#y7-honmaru",
+      "models": [
+        {
+          "modelId": "r8-hall",
+          "source": "viewer/architecture.mjs",
+          "sha256": "7bce4c42061789926b2c36f6eedab6626b900d1c202d9b236006f76706aa5dd4",
+          "editVersion": "R8-study-1",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "span": {
+            "width": 11,
+            "depth": 8,
+            "floorTopOverBase": 0.59,
+            "eavesOverBase": 3.24,
+            "ridgeOverBase": 4.42,
+            "baseHeight": 0.28,
+            "fullHeight": 4.42,
+            "fullWidth": 12.44,
+            "fullDepth": 9.54
+          },
+          "orthographicIndex": "engineering/sheets/drawings.json"
+        },
+        {
+          "modelId": "r8-cook",
+          "source": "viewer/architecture.mjs",
+          "sha256": "7bce4c42061789926b2c36f6eedab6626b900d1c202d9b236006f76706aa5dd4",
+          "editVersion": "R8-study-1",
+          "offset": [
+            0,
+            -0.03,
+            11.4
+          ],
+          "span": {
+            "width": 5.4,
+            "depth": 4.3,
+            "floorTopOverBase": 0.28,
+            "eavesOverBase": 2.57,
+            "ridgeOverBase": 3.26,
+            "baseHeight": 0.16,
+            "fullHeight": 3.26,
+            "fullWidth": 6.84,
+            "fullDepth": 5.84
+          },
+          "orthographicIndex": "engineering/sheets/drawings.json"
+        }
+      ]
+    },
+    {
+      "id": "y7-ninomaru",
+      "name": "二ノ丸（北条丸）",
+      "alternateNames": [
+        "北条丸（同区域の可能性、別の模型は作らない）"
+      ],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        135,
+        578.1585,
+        -15
+      ],
+      "referencePositionLocal": [
+        142,
+        577.9668218994141,
+        -12
+      ],
+      "referencePositionEN": [
+        45004.121277226666,
+        -93466.07235405142
+      ],
+      "observationalWindow": [
+        84.5,
+        -51.5,
+        181.5,
+        71.5
+      ],
+      "demGroundRangeM": [
+        577.097787475586,
+        577.9268218994141
+      ],
+      "historicBoundary": null,
+      "view": "r6-ninomaru",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "useHypothesis": "物資の仮置き・貯蔵場面",
+      "evidenceClass": "展示仮説・未採用",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-ninomaru",
+      "civilRecord": "civil/index.html#y7-ninomaru",
+      "architectureRecord": "engineering/index.html#y7-ninomaru",
+      "models": [
+        {
+          "modelId": "r8-store",
+          "source": "viewer/architecture.mjs",
+          "sha256": "7bce4c42061789926b2c36f6eedab6626b900d1c202d9b236006f76706aa5dd4",
+          "editVersion": "R8-study-1",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "span": {
+            "width": 7.5,
+            "depth": 4.7,
+            "floorTopOverBase": 0.59,
+            "eavesOverBase": 2.88,
+            "ridgeOverBase": 3.85,
+            "baseHeight": 0.28,
+            "fullHeight": 3.85,
+            "fullWidth": 8.94,
+            "fullDepth": 6.24
+          },
+          "orthographicIndex": "engineering/sheets/drawings.json"
+        },
+        {
+          "modelId": "r8-work",
+          "source": "viewer/architecture.mjs",
+          "sha256": "7bce4c42061789926b2c36f6eedab6626b900d1c202d9b236006f76706aa5dd4",
+          "editVersion": "R8-study-1",
+          "offset": [
+            -10,
+            0,
+            0.4
+          ],
+          "span": {
+            "width": 4.9,
+            "depth": 4.1,
+            "floorTopOverBase": 0.3,
+            "eavesOverBase": 2.57,
+            "ridgeOverBase": 3.17,
+            "baseHeight": 0.15,
+            "fullHeight": 3.17,
+            "fullWidth": 6.34,
+            "fullDepth": 5.64
+          },
+          "orthographicIndex": "engineering/sheets/drawings.json"
+        }
+      ]
+    },
+    {
+      "id": "y7-kitanomaru",
+      "name": "北ノ丸",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        198,
+        583.9942,
+        -128
+      ],
+      "referencePositionLocal": [
+        195,
+        583.9424047851562,
+        -123
+      ],
+      "referencePositionEN": [
+        45057.121277226666,
+        -93355.07235405142
+      ],
+      "observationalWindow": [
+        142.5,
+        85.5,
+        261.5,
+        175.5
+      ],
+      "demGroundRangeM": [
+        583.7955932617188,
+        583.9024047851562
+      ],
+      "historicBoundary": null,
+      "view": "r6-kitanomaru",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "useHypothesis": "縁の表示・柵の仮説",
+      "evidenceClass": "展示仮説・未採用",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-kitanomaru",
+      "civilRecord": "civil/index.html#y7-kitanomaru",
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-motonishi-yagura",
+      "name": "元西櫓",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        72,
+        571.672,
+        8
+      ],
+      "referencePositionLocal": [
+        72,
+        571.8892431640625,
+        3
+      ],
+      "referencePositionEN": [
+        44934.121277226666,
+        -93481.07235405142
+      ],
+      "observationalWindow": [
+        36.5,
+        -60.5,
+        111.5,
+        33.5
+      ],
+      "demGroundRangeM": [
+        571.7227172851562,
+        571.8492431640625
+      ],
+      "historicBoundary": null,
+      "view": "r6-motonishi-yagura",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "useHypothesis": "見張りのモデル。元西櫓の復元ではない",
+      "evidenceClass": "展示仮説・未採用",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-motonishi-yagura",
+      "civilRecord": "civil/index.html#y7-motonishi-yagura",
+      "architectureRecord": "engineering/index.html#y7-motonishi-yagura",
+      "models": [
+        {
+          "modelId": "r8-lookout",
+          "source": "viewer/architecture.mjs",
+          "sha256": "7bce4c42061789926b2c36f6eedab6626b900d1c202d9b236006f76706aa5dd4",
+          "editVersion": "R8-study-1",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "span": {
+            "width": 5,
+            "depth": 4.5,
+            "floorTopOverBase": 0.55,
+            "eavesOverBase": 2.73,
+            "ridgeOverBase": 4.03,
+            "baseHeight": 0.28,
+            "fullHeight": 4.03,
+            "fullWidth": 6.4399999999999995,
+            "fullDepth": 6.04
+          },
+          "orthographicIndex": "engineering/sheets/drawings.json"
+        }
+      ]
+    },
+    {
+      "id": "y7-sannomaru",
+      "name": "三ノ丸周辺",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        176,
+        550.7849,
+        205
+      ],
+      "referencePositionLocal": [
+        183,
+        551.11568359375,
+        212
+      ],
+      "referencePositionEN": [
+        45045.121277226666,
+        -93690.07235405142
+      ],
+      "observationalWindow": [
+        103.5,
+        -266.5,
+        245.5,
+        -114.5
+      ],
+      "demGroundRangeM": [
+        550.6810607910156,
+        551.07568359375
+      ],
+      "historicBoundary": null,
+      "view": "r6-sannomaru",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "useHypothesis": "短い通路の説明。遺構・現道ではない",
+      "evidenceClass": "展示仮説・未採用",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-sannomaru",
+      "civilRecord": "civil/index.html#y7-sannomaru",
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-daizaki",
+      "name": "岱崎出丸",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        49,
+        550.1974,
+        551
+      ],
+      "referencePositionLocal": [
+        56,
+        550.6809301757812,
+        554
+      ],
+      "referencePositionEN": [
+        44918.121277226666,
+        -94032.07235405142
+      ],
+      "observationalWindow": [
+        -47.5,
+        -631.5,
+        182.5,
+        -430.5
+      ],
+      "demGroundRangeM": [
+        549.9320373535156,
+        550.6409301757812
+      ],
+      "historicBoundary": null,
+      "view": "r6-daizaki",
+      "source": "三島市案内図・R6 DEM（位置参照のみ）",
+      "useHypothesis": "柵と木戸口の展示仮説",
+      "evidenceClass": "展示仮説・未採用",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-daizaki",
+      "civilRecord": "civil/index.html#y7-daizaki",
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-westgate",
+      "name": "西木戸口",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        -191.5,
+        549.61,
+        36.2
+      ],
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": "gate",
+      "source": "PROVENANCE.md",
+      "useHypothesis": "西側参考C。実測地盤とは別。",
+      "evidenceClass": "位置参照",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-westgate",
+      "civilRecord": null,
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-tower",
+      "name": "西櫓",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        -131,
+        555.11,
+        -3.9
+      ],
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": "tower",
+      "source": "PROVENANCE.md",
+      "useHypothesis": "R6参考姿勢。新CADの正式供給なし。",
+      "evidenceClass": "位置参照",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-tower",
+      "civilRecord": null,
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-west",
+      "name": "西ノ丸",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        -16,
+        573,
+        2
+      ],
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": "west",
+      "source": "PROVENANCE.md",
+      "useHypothesis": "R6観察中心。R7柵は展示仮説。",
+      "evidenceClass": "位置参照",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-west",
+      "civilRecord": "civil/index.html#y7-west",
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-bridge",
+      "name": "本丸西堀",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        179.705,
+        580.1,
+        -35.925
+      ],
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": "bridge-study",
+      "source": "PROVENANCE.md",
+      "useHypothesis": "実測原図での支点未比定。",
+      "evidenceClass": "位置参照",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-bridge",
+      "civilRecord": "civil/index.html#y7-bridge",
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-b1",
+      "name": "B1階段",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        -194.2,
+        548,
+        35
+      ],
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": "stair-study",
+      "source": "PROVENANCE.md",
+      "useHypothesis": "比較展示。名目・実荷重未成立。",
+      "evidenceClass": "位置参照",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-b1",
+      "civilRecord": "civil/index.html#y7-b1",
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-drain",
+      "name": "西側排水",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": [
+        -194.2,
+        548,
+        35
+      ],
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": "stair-study",
+      "source": "PROVENANCE.md",
+      "useHypothesis": "部分石張りは比較基準。流量・土質・放流点未確定。",
+      "evidenceClass": "位置参照",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-drain",
+      "civilRecord": "civil/index.html#y7-drain",
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-raoshiba",
+      "name": "ラオシバ",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": null,
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": null,
+      "source": "PROVENANCE.md",
+      "useHypothesis": "市教委第19次図は北ノ丸北側。調査区は遺構範囲ではない。",
+      "evidenceClass": "未比定",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-raoshiba",
+      "civilRecord": null,
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-south",
+      "name": "南櫓",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": null,
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": null,
+      "source": "PROVENANCE.md",
+      "useHypothesis": "現代整備南櫓と古図名の候補は別。位置は未比定。",
+      "evidenceClass": "未比定",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-south",
+      "civilRecord": null,
+      "architectureRecord": null,
+      "models": []
+    },
+    {
+      "id": "y7-hojyo",
+      "name": "北条丸",
+      "alternateNames": [],
+      "crs": "EPSG:6676",
+      "sourceAnchorLocal": null,
+      "referencePositionLocal": null,
+      "referencePositionEN": null,
+      "observationalWindow": null,
+      "demGroundRangeM": null,
+      "historicBoundary": null,
+      "view": null,
+      "source": "PROVENANCE.md",
+      "useHypothesis": "二ノ丸と重複する可能性。案内名とは別管理し、新規曲輪は描かない。",
+      "evidenceClass": "未比定",
+      "studies": {
+        "technical": "comparison only",
+        "historicalAdoption": "not adopted",
+        "publication": "not approved"
+      },
+      "legacyRecord": "viewer/records/index.html#y7-hojyo",
+      "civilRecord": null,
+      "architectureRecord": null,
+      "models": []
+    }
+  ]
+}
