@@ -1,10 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {existsSync,readFileSync} from 'node:fs';
 import {architecture,parts,bounds,publicSpace,placementEvidence} from './architecture.mjs';
 import {checkedLedger,facilityForView} from './facility.mjs';
 
-const ledger=JSON.parse(readFileSync(new URL('../../r7-study/viewer/facilities-r7.json',import.meta.url)));
+const packaged=new URL('./facilities-r7.json',import.meta.url);
+const ledger=JSON.parse(readFileSync(existsSync(packaged)?packaged:new URL('../../r7-study/viewer/facilities-r7.json',import.meta.url)));
 const facilities=checkedLedger(ledger).facilities;
 // Test expectations are fixed constants; do not derive them from the reported geometry.
 const expectedRidge={ 'r8-hall':4.42,'r8-cook':3.26,'r8-store':3.85,'r8-work':3.17,'r8-lookout':4.03 };
