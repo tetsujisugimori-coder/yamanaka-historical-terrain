@@ -1,0 +1,17 @@
+{
+  "schema": "r12-landscape-layout/v1",
+  "lockedR11": "6eba9a8ac338464cbaf3ec15c8435cd781a6ce5e",
+  "lockedR11Tree": "024f2f0a030a4b4be1769998fdd57b26ddf474e7",
+  "crs": "EPSG:6676",
+  "unit": "m",
+  "world": "local east / absolute elevation / local south",
+  "originEN": [44862.121277226666,-93478.07235405142],
+  "demSha256":"4da1dea8ef87e7bb0dbeb3a0edbf9959f2e93b5753343bb9224eee44bd10c850",
+  "placements":[
+    {"id":"C-KITA-FENCE","facility":"y7-kitanomaru","view":"r6-kitanomaru","label":"北ノ丸｜木柵断片","class":"C","kind":"fence","points":[[190,-127],[200,-127]],"postIntervalM":2,"postWidthM":0.15,"intentionalEmbedM":0.24,"heightM":1.25,"railCrossSectionM":0.12,"railOffsetsM":[0.56,0.98],"detailA":"kitanomaru-R6-A.glb","purpose":"曲輪の縁辺を伝える断片。観察窓内の仮置き。柵の歴史的位置・長さ・材種は未確認。周囲を一周しない。"},
+    {"id":"C-SANNO-MAIN","facility":"y7-sannomaru","view":"r6-sannomaru","label":"三ノ丸周辺｜主要通路の土面比較","class":"C","kind":"ribbon","points":[[178,214],[184,213],[189,212]],"widthM":1.45,"displayOffsetM":0.025,"detailA":"sannomaru-R6-A.glb","purpose":"現況TINに沿わせた側方比較。下の地表との差は描画バイアスであり盛土でない。主用途と曲輪横断を史実として扱わない。端部は開放、既設経路に結ばない。"},
+    {"id":"C-DAIZAKI-AUX","facility":"y7-daizaki","view":"r6-daizaki","label":"岱崎出丸｜補助通路の自然面比較","class":"C","kind":"ribbon","points":[[51,554],[54,556],[58,558],[61,559]],"widthM":0.85,"displayOffsetM":0.025,"detailA":"daizaki-R6-A.glb","purpose":"曲折した短い回遊断片。三ノ丸に接続しない。階段・石畳・切盛土は加えず、近世石畳を戦国の根拠にしない。"}
+  ],
+  "regression":"既存15施設・8接続参考線、A地形および過去の参考景観は読み取りのみ。",
+  "status":{"historical":"UNKNOWN","siteAdoption":"HOLD","walkability":"UNKNOWN","engineering":"UNKNOWN","existingTerrainMutation":"NONE"}
+}

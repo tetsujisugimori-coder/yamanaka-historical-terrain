@@ -1,0 +1,44 @@
+{
+  "frame": {
+    "axisAnchorsE_S": [
+      [
+        171.39,
+        -30.71
+      ],
+      [
+        177.81044,
+        -34.73677
+      ]
+    ]
+  },
+  "commonStationsM": [
+    -1.95,
+    9.5
+  ],
+  "studyThresholds": {
+    "stepM": 0.07,
+    "timberM": 0.01,
+    "gradePct": 15
+  },
+  "D": {
+    "widthM": 1.2,
+    "offsetM": 0.16,
+    "spanM": [
+      -0.55,
+      7.85
+    ],
+    "trialDeckEndY": [
+      580.087,
+      580.29
+    ],
+    "deckDepthM": 0.14,
+    "girderWidthM": 0.17,
+    "girderDepthM": 0.22,
+    "minimumTimberM": 0.01,
+    "clearanceMarginM": 0.004,
+    "bearingInsetM": 0.31,
+    "bearingHalfLengthM": 0.17,
+    "bearingWidthM": 0.2,
+    "bedCutMarginM": 0.015
+  }
+}
