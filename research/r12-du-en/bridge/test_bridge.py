@@ -70,8 +70,18 @@ class Checks(unittest.TestCase):
       obj=(D/(c['id']+'.obj')).read_text()
       self.assertEqual(sum(r.startswith('f ') for r in obj.splitlines()),6*len(c['parts']))
  def test_negative_wrong_coordinates(self):
-    d=C['BR-D']['sections'][0]; q,e,s,_=d['ground'][0]
-    self.assertFalse(math.isclose(s+.08,s,abs_tol=.00005))
+    q=json.loads(Path('parameters.json').read_text())
+    q['frame']['axisAnchorsE_S'][0][0]+=.08
+    with self.assertRaisesRegex(ValueError,'comparison axes mismatch'):build(None,None,q,None)
+    q=json.loads(Path('parameters.json').read_text())
+    q['commonStationsM'][0]-=.08
+    with self.assertRaisesRegex(ValueError,'common comparison station mismatch'):build(None,None,q,None)
+ def test_negative_false_dem(self):
+    with self.assertRaisesRegex(ValueError,'wrong DEM bytes'):Terrain(Path('parameters.json'))
+ def test_negative_unregistered_baseline(self):
+    q=json.loads(Path('parameters.json').read_text())
+    with self.assertRaisesRegex(ValueError,'missing or reordered R11 candidates'):
+      build(None,[{'id':'BR-C'},{'id':'BR-B'},{'id':'BR-A'}],q,None)
  def test_negative_reversed_or_wrong_geometry_faces(self):
     for c in C.values():
       for p in c['parts']:

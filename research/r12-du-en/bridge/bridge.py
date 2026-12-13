@@ -56,7 +56,14 @@ def exact_amount(t,p,height):
     if not math.isclose(cover,area(p),abs_tol=1e-7):raise ValueError('footprint coverage')
     return dict(footprintM2=cover,cutM3=max(0,cut),fillM3=max(0,fill),balanceM3=fill-cut)
 def build(t,old,params,source_sha):
-    a,b=params['frame']['axisAnchorsE_S'];mag=math.dist(a,b);u=((b[0]-a[0])/mag,(b[1]-a[1])/mag);l=(-u[1],u[0])
+    anchors=params['frame']['axisAnchorsE_S']
+    if anchors!=[[171.39,-30.71],[177.81044,-34.73677]]:
+        raise ValueError('R11 comparison axes mismatch')
+    if params['commonStationsM']!=[-1.95,9.5]:
+        raise ValueError('common comparison station mismatch')
+    if [m['id'] for m in old]!=['BR-A','BR-B','BR-C']:
+        raise ValueError('missing or reordered R11 candidates')
+    a,b=anchors;mag=math.dist(a,b);u=((b[0]-a[0])/mag,(b[1]-a[1])/mag);l=(-u[1],u[0])
     def f(s,q):return a[0]+u[0]*s+l[0]*q,a[1]+u[1]*s+l[1]*q
     def xy(p):
         x,s=p[0]-a[0],p[1]-a[1]
@@ -192,7 +199,7 @@ def build(t,old,params,source_sha):
                 pt=[];lower_contact=upper_contact=post_intr=0
             cent=[sum(v[k] for v in f0)/4 for k in (0,1)]
             seats.append(dict(id=st['id'],part=name,bearable=deck['id'],centreEPSG6676=[ORIGIN[0]+cent[0],ORIGIN[1]-cent[1]],
-                              footprintM2=st['volumeM3'] and area(f0),groundBottomSignedRangeM=[gd['deltaMinM'],gd['deltaMaxM']],
+                              footprintM2=area(f0),groundBottomSignedRangeM=[gd['deltaMinM'],gd['deltaMaxM']],
                               maxUnintendedGroundPenetrationM=0 if cand['id']=='BR-D' else max(0,-gd['deltaMinM']),
                               maxPlannedEmbedmentM=max(0,-gd['deltaMinM']) if cand['id']=='BR-D' else 0,
                               seatToWoodGapM=[min(top_to_wood),max(top_to_wood)] if top_to_wood else None,seatToWoodProjectionM2=ap,
