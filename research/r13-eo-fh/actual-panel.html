@@ -1,0 +1,31 @@
+<section id="r13-actual"><h2>固定地形で比べる｜東岸 E1〜E4</h2><p><strong>R12の同一1m DEM・EPSG:6676に置いた未採用候補。</strong> 工房の合成図とは別です。橋D東端から同方向+1m地点の地表中央へ結ぶ比較。R12の端部最適化とは終点高の定義が違います。</p>
+<label>実地形への配置候補 <select id="actual-choice"><option>E1</option><option>E2</option><option>E3</option><option>E4</option></select></label><p id="actual-note" aria-live="polite"></p><div class="grid"><figure><svg id="actual-p3" viewBox="0 0 440 212" role="img" aria-label="候補の軸測図（回転可能）"></svg><figcaption>軸測図・研究表示。下のスライダーで回転</figcaption><label>視点角度<input id="actual-angle" type="range" min="-180" max="180" value="25"></label></figure><figure><svg id="actual-long" viewBox="0 0 440 212" role="img" aria-label="縦断図・路面と地形の比較"></svg><figcaption>緑：路面／灰：現況DEMの中心線。縦横縮尺は別。</figcaption></figure></div>
+<p>全幅の差は幅方向17点の地表との差。橋面・束・支持座の接合誤差や地盤支持力ではありません。E4は終点差を縮めますが横断勾配が大きく、採用しません。</p></section>
+<section id="r13-status"><h2>全城域・5段階の状態</h2><ol><li>地形俯瞰：R12参照を収録（新規の全城域制作ではない）</li><li>主要曲輪の参考景観：PARTIAL。既設15施設と参考8線・R12の推定C3点を保持</li><li>施設・通路の一体化：PARTIAL。東岸4候補の隔離模型のみ、全城域に上書きなし</li><li>図面・台帳・史料：PARTIAL。東岸の断面・土量・データを追加、支持・地盤・排水流末は未検証</li><li>展示サイト・正式公開：HOLD。正式CI・長期保全・必要な受入未成立</li></ol><p>Windows全城域3Dは確認ZIP中の <code>R12/START-R12.cmd</code>。R12の元のファイルを維持しています。iPhone Safari実機は未試験です。</p></section>
+<script type="application/json" id="actual-json">__R13_DATA__</script>
+<script>
+(function(){
+const d=JSON.parse(document.getElementById('actual-json').textContent),get=id=>document.getElementById(id);
+const fmt=(n,places=2)=>n==null?'対象外':Number(n).toFixed(places);
+function line(svg,points,color,w=2){
+ const el=document.createElementNS('http://www.w3.org/2000/svg','polyline');el.setAttribute('points',points.map(v=>v.join(',')).join(' '));el.setAttribute('stroke',color);el.setAttribute('stroke-width',w);el.setAttribute('fill','none');svg.append(el);
+}
+function paint(){
+ const r=d.routes.find(r=>r.id===get('actual-choice').value), rows=d.meshRows[r.id];
+ get('actual-note').textContent=r.id+'｜経路 '+fmt(r.lengthM)+' m、平均縦断 '+fmt(Math.abs(r.meanPct))+'%、局所最大（段差を除く） '+fmt(r.maxLocalGradePct)+'%、最大横断 '+fmt(r.maxCrossPct)+'%、終端地表差 '+fmt(r.endTerrainGapMm,1)+' mm、切 '+fmt(r.cutApproxM3,3)+'／盛 '+fmt(r.fillApproxM3,3)+' m³'+(r.stepRiseM==null?'':'、模型蹴上 '+fmt(r.stepRiseM*100,1)+' cm／踏面 '+fmt(r.stepRunM*100,1)+' cm');
+ const shape=get('actual-p3'),p=get('actual-long');shape.replaceChildren();p.replaceChildren();
+ const angle=get('actual-angle').value*Math.PI/180;
+ const vector=([x,z,y])=>{x-=d.startXYZ[0];y-=d.startXYZ[2];z-=d.startXYZ[1];return [204+(x*Math.cos(angle)-y*Math.sin(angle))*55,100+(x*Math.sin(angle)+y*Math.cos(angle))*26-z*75];};
+ for (const row of rows)line(shape,row.map(vector),'#81b7a2',1);
+ for (let i=0;i<2;i++)line(shape,rows.map(row=>vector(row[i])),'#16614e',4);
+ const ord=z=>175-((z-d.startXYZ[1])+1)*120;
+ const lineProfile=k=>r.stations.map(v=>[26+390*v.station/r.lengthM,ord(v[k])]);
+ line(p,lineProfile('terrain'),'#686e75',3);
+ if(r.kind==='stepped'){
+  const x0=r.stations[0].east,y0=r.stations[0].south,x1=r.stations.at(-1).east,y1=r.stations.at(-1).south;
+  line(p,rows.map(row=>{const xx=(row[0][0]+row[1][0])/2,yy=(row[0][2]+row[1][2])/2;return [26+390*((xx-x0)*(x1-x0)+(yy-y0)*(y1-y0))/r.lengthM**2,ord(row[0][1])]}),'#16614e',4);
+ }else line(p,lineProfile('design'),'#16614e',4);
+}
+get('actual-choice').addEventListener('change',paint);get('actual-angle').addEventListener('input',paint);paint();
+})();
+</script>
