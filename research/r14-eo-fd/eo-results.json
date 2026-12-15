@@ -1,0 +1,27 @@
+{
+  "E1": {
+    "groundPlanProperCrossings": 0,
+    "stripSignedAreaSignReversals": 0,
+    "crossPctMax": 0.0
+  },
+  "E2": {
+    "groundPlanProperCrossings": 0,
+    "stripSignedAreaSignReversals": 0,
+    "crossPctMax": 0.0
+  },
+  "E3": {
+    "groundPlanProperCrossings": 0,
+    "stripSignedAreaSignReversals": 0,
+    "crossPctMax": 0.0
+  },
+  "E4": {
+    "groundPlanProperCrossings": 0,
+    "stripSignedAreaSignReversals": 0,
+    "crossPctMax": 28.307571943116518
+  },
+  "prior": {
+    "crcPassed": true,
+    "members": 682,
+    "R12_files": 654
+  }
+}

@@ -1,0 +1,18 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>山中城 HTML切り分け control 1.0</title>
+<style>body{font:1.1rem system-ui,sans-serif;max-width:36rem;margin:1em auto;padding:0 1em;color:#18332c}button,summary{font:inherit;padding:0.65em;cursor:pointer}p{line-height:1.6}button[disabled]{cursor:default}</style>
+<h1>山中城 HTML切り分け</h1><p>R14-EP control 1.0 · 外部読込みなし。閉じると元の会話へ戻れます。</p>
+<details><summary>① 標準の開閉を試す</summary><p>この行が見えれば、HTML標準の開閉は反応しています。</p></details>
+<p id="script">② スクリプト：初期通知なし</p>
+<button id="probe" type="button" disabled>③ 押して入力を確認</button>
+<p id="count" aria-live="polite">入力処理：0回</p>
+<p>②が変わらないだけでは、SafariやWebKitの故障とは判定しません。</p>
+<script>
+(() => {
+const b = document.getElementById('probe');
+const n = document.getElementById('count');
+let clicks = 0;
+b.addEventListener('click', () => { n.textContent = '入力処理：' + (++clicks) + '回'; });
+b.disabled = false;
+document.getElementById('script').textContent = '② スクリプト：初期化完了';
+})();
+</script></html>

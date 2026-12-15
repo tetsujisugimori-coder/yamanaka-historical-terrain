@@ -1,0 +1,142 @@
+{
+  "schema": "r12-landscape-layout/v1",
+  "lockedR11": "6eba9a8ac338464cbaf3ec15c8435cd781a6ce5e",
+  "lockedR11Tree": "024f2f0a030a4b4be1769998fdd57b26ddf474e7",
+  "crs": "EPSG:6676",
+  "unit": "m",
+  "world": "local east / absolute elevation / local south",
+  "originEN": [
+    44862.121277226666,
+    -93478.07235405142
+  ],
+  "demSha256": "4da1dea8ef87e7bb0dbeb3a0edbf9959f2e93b5753343bb9224eee44bd10c850",
+  "placements": [
+    {
+      "id": "R14-C-HON-MAIN",
+      "facility": "y7-honmaru",
+      "view": "r6-honmaru",
+      "label": "本丸｜主動線の土面断片",
+      "kind": "ribbon",
+      "points": [
+        [
+          196,
+          -50
+        ],
+        [
+          206.39,
+          -56
+        ]
+      ],
+      "class": "C",
+      "widthM": 1.65,
+      "displayOffsetM": 0.025,
+      "purpose": "R14の比較配置。現況TINを参照。史料で位置・形状を確定していない。既存施設や曲輪間を結ぶ設計・施工図ではない。"
+    },
+    {
+      "id": "R14-C-NINO-MAIN",
+      "facility": "y7-ninomaru",
+      "view": "r6-ninomaru",
+      "label": "二ノ丸｜曲輪内の主動線断片",
+      "kind": "ribbon",
+      "points": [
+        [
+          135,
+          -12
+        ],
+        [
+          147,
+          -12
+        ]
+      ],
+      "class": "C",
+      "widthM": 1.45,
+      "displayOffsetM": 0.025,
+      "purpose": "R14の比較配置。現況TINを参照。史料で位置・形状を確定していない。既存施設や曲輪間を結ぶ設計・施工図ではない。"
+    },
+    {
+      "id": "R14-C-MOTO-AUX",
+      "facility": "y7-motonishi-yagura",
+      "view": "r6-motonishi-yagura",
+      "label": "元西櫓｜補助の短い土面",
+      "kind": "ribbon",
+      "points": [
+        [
+          68,
+          6
+        ],
+        [
+          78.39,
+          0
+        ]
+      ],
+      "class": "C",
+      "widthM": 0.8,
+      "displayOffsetM": 0.025,
+      "purpose": "R14の比較配置。現況TINを参照。史料で位置・形状を確定していない。既存施設や曲輪間を結ぶ設計・施工図ではない。"
+    },
+    {
+      "id": "R14-C-SANNO-EDGE",
+      "facility": "y7-sannomaru",
+      "view": "r6-sannomaru",
+      "label": "三ノ丸｜縁の柵断片",
+      "kind": "fence",
+      "points": [
+        [
+          173,
+          217
+        ],
+        [
+          181,
+          217
+        ]
+      ],
+      "class": "C",
+      "postIntervalM": 2,
+      "postWidthM": 0.14,
+      "intentionalEmbedM": 0.45,
+      "heightM": 1.15,
+      "railCrossSectionM": 0.1,
+      "railOffsetsM": [
+        0.51,
+        0.9
+      ],
+      "purpose": "R14の比較配置。現況TINを参照。史料で位置・形状を確定していない。既存施設や曲輪間を結ぶ設計・施工図ではない。"
+    },
+    {
+      "id": "R14-C-DAIZAKI-EDGE",
+      "facility": "y7-daizaki",
+      "view": "r6-daizaki",
+      "label": "岱崎出丸｜低い木柵の配置例",
+      "kind": "fence",
+      "points": [
+        [
+          53,
+          563
+        ],
+        [
+          61,
+          563
+        ]
+      ],
+      "class": "C",
+      "postIntervalM": 2,
+      "postWidthM": 0.14,
+      "intentionalEmbedM": 0.45,
+      "heightM": 1.15,
+      "railCrossSectionM": 0.1,
+      "railOffsetsM": [
+        0.51,
+        0.9
+      ],
+      "purpose": "R14の比較配置。現況TINを参照。史料で位置・形状を確定していない。既存施設や曲輪間を結ぶ設計・施工図ではない。"
+    }
+  ],
+  "regression": "元のR12とR13を変更しない。既存15施設、8参考線、R12追加3景観は別層。",
+  "status": {
+    "historical": "UNKNOWN",
+    "siteAdoption": "HOLD",
+    "walkability": "UNKNOWN",
+    "engineering": "UNKNOWN",
+    "existingTerrainMutation": "NONE"
+  }
+}
