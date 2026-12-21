@@ -16,6 +16,11 @@ import {refineObservationMetadata} from './refined-observation.js';
 import {sampleSurfaceHeight} from './surface.js';
 import {createSectionExhibit} from './section-exhibit.js';
 import {landscapeModel,landscapeColor} from './landscape.js';
+import {westGateLandscapeModel} from './west-gate-landscape.js';
+import {createWestGateD0Trial} from './west-gate-d0-trial.js';
+import westGateD0Asset from './assets/west-gate-left-leaf-d0.glb?url&no-inline';
+import {WEST_GATE_FINISH} from './west-gate-finish.js';
+import {createWestGateDoorInspector,leftDoorDetailWorldTarget,doorPartNodeNames,westGateComparison} from './west-gate-door-inspection.js';
 import {contextOutsidePatch,createSurfaceFinish} from './phase3b.js';
 import {supportedPose,validateInnerMetadata,createInnerPanel} from './phase3c.js';
 import {DEFENCE_PAIRS,validateConnectedMetadata,createConnectedPanel} from './phase3d.js';
@@ -24,7 +29,7 @@ import {createNatureFinish,shrubSupports,makeShrubs,NATURE} from './nature-finis
 import {createPartsPanel,loadPart,supportPlan,triangleSampler,buildPalisade,disposePart} from './library-parts.js';
 import {createExplorationPanel,createWalkInput,createWalkWorld,GUIDE_IDS,WALK} from './exploration.js';
 createInnerPanel();createConnectedPanel();createExplorationPanel();createPartsPanel();
-const refinementNote=document.createElement('p');refinementNote.id='terrain-revision';refinementNote.textContent='第3期I：西側接続区域の小区間を改良したC推定です。自然景観はDの演出です。現況Aは変更していません。固定断面と歩行は新版の実三角形を参照します。材質Dの演出とは別で、史実の形状・通行路を確定するものではありません。';document.querySelector('#landscape-toolbar').prepend(refinementNote);const natureNote=document.createElement('p');natureNote.id='nature-provenance';natureNote.textContent='I景観D：赤土・草地の色と粗さ、低木は独自の手続き生成。樹種・分布・通路材質は史実未確認。軽量品質は追加低木を省略します。';document.querySelector('#landscape-toolbar').append(natureNote);
+const refinementNote=document.createElement('p');refinementNote.id='terrain-revision';refinementNote.textContent='第3期I：西側接続区域の小区間を改良したC推定です。自然景観はDの演出です。現況Aは変更していません。固定断面と歩行は新版の実三角形を参照します。材質Dの演出とは別で、史実の形状・通行路を確定するものではありません。';document.querySelector('#landscape-toolbar').prepend(refinementNote);const natureNote=document.createElement('p');natureNote.id='nature-provenance';natureNote.textContent='I景観D：赤土・草地の色と粗さ、低木は独自の手続き生成。樹種・分布・通路材質は史実未確認。西木戸口では土と草の境界、木材の明暗と遠景色をD演出でつなぎます。地表・施設の形と位置は変更していません。軽量品質は追加低木を省略します。';document.querySelector('#landscape-toolbar').append(natureNote);
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const assetPath=path=>`${import.meta.env.BASE_URL}${path}`;
@@ -51,7 +56,7 @@ function showError(message,error,kind='error'){
  $('#loading')?.remove();$('#app-status').textContent=message;viewport.querySelector('.error')?.remove();const block=document.createElement('div');block.className='error';block.setAttribute('role','status');const p=document.createElement('p');p.textContent=message;block.append(p);viewport.append(block);console.error(error);
 }
 async function json(url){const r=await fetch(url);if(!r.ok)throw new Error(`${r.status} ${url}`);return r.json();}
-const castleOverview=createCastleOverview({load:()=>json(assetPath('data/castle-overview.json'))});
+const castleOverview=createCastleOverview({load:()=>json(assetPath('data/castle-overview.json')),loadInferred:()=>json(assetPath('data/inferred-regions.json'))});
 setRenderControls(false);
 async function bootstrap(){
  let features,sources;
@@ -78,10 +83,11 @@ async function initialize(features){
  const innerGroup=new THREE.Group();scene.add(innerGroup);let innerMeta=null,innerPending=null,innerUnavailable=false,innerRequested=false,innerPose=null,innerAcquisition={sequence:0,status:'idle',terminal:false},innerLoadSequence=0;const innerLoadOperations=[];
  const connectedGroup=new THREE.Group(),sightlineGroup=new THREE.Group();scene.add(connectedGroup,sightlineGroup);let connectedMeta=null,connectedPending=null,connectedError=null,connectedPair=null,connectedRay=null;
  const innerCuts=new WeakMap();const comparisonNotice=document.createElement('p');comparisonNotice.className='inner-unavailable';comparisonNotice.hidden=true;comparisonNotice.setAttribute('role','status');viewport.append(comparisonNotice);
- const westernGroup=new THREE.Group();scene.add(westernGroup);let westernUnavailable=false;const finish=createSurfaceFinish(),closeDetail=createCloseDetail(),nature=createNatureFinish(),contextGeometry=new WeakMap();
- const natureGroup=new THREE.Group();scene.add(natureGroup);let natureSupports=[];
+ const westernGroup=new THREE.Group();scene.add(westernGroup);let westernUnavailable=false;const finish=createSurfaceFinish(),closeDetail=createCloseDetail(),nature=createNatureFinish(westernMeta.bounds),contextGeometry=new WeakMap();
+ const natureGroup=new THREE.Group();scene.add(natureGroup);let natureSupports=[],westGateApplied=false;
+ const hasWesternSurface=()=>westernGroup.visible&&westernGroup.children.some(group=>group.children.some(mesh=>mesh.isMesh&&mesh.visible&&mesh.userData.surface));
  function clearNature(){for(const mesh of [...natureGroup.children]){natureGroup.remove(mesh);mesh.geometry.dispose();mesh.material.dispose();}natureGroup.visible=false;natureSupports=[];}
- function syncNature(active){nature.restore();clearNature();if(!active||comparison!=='restored'||!state.drama||!$('#category-c').checked||!$('#surface-finish').checked)return;for(const group of [terrainGroup,westernGroup,innerGroup])group.traverseVisible(o=>nature.apply(o));if($('#quality').value!=='light'){natureSupports=shrubSupports(triangleSampler(stationSurfaces()),state.exaggeration);if(natureSupports.length){natureGroup.add(makeShrubs(natureSupports));natureGroup.visible=true;}}}
+ function syncNature(active){nature.restore();clearNature();westGateApplied=false;if(!active||comparison!=='restored'||!state.drama||!$('#category-c').checked||!$('#surface-finish').checked)return;westGateApplied=hasWesternSurface();for(const group of [terrainGroup,westernGroup,innerGroup])group.traverseVisible(o=>nature.apply(o,westGateApplied));if($('#quality').value!=='light'){natureSupports=shrubSupports(triangleSampler(stationSurfaces()),state.exaggeration);if(natureSupports.length){natureGroup.add(makeShrubs(natureSupports));natureGroup.visible=true;}}}
 
  function syncWestern(active){
   nature.restore();
@@ -96,10 +102,84 @@ async function initialize(features){
   renderer.shadowMap.enabled=shadows;light.castShadow=shadows;
   light.position.set(...(enabled?[-250,850,150]:[-1500,3000,-1500]));light.target.position.set(...(enabled?[-120,550,0]:[0,0,0]));light.intensity=enabled?2.6:2;ambient.intensity=enabled?1.35:2.1;
   for(const group of [terrainGroup,sceneryGroup,westernGroup,innerGroup,connectedGroup])group.traverse(o=>{finish.apply(o,enabled);closeDetail.apply(o,enabled&&quality!=='light');});
-  scene.background=new THREE.Color(enabled?'#cfdee1':'#e2e9de');scene.fog=enabled?new THREE.Fog('#cfdee1',220,1300):null;
+  const horizon=hasWesternSurface()?'#cdd9d1':'#cfdee1';
+  scene.background=new THREE.Color(enabled?horizon:'#e2e9de');scene.fog=enabled?new THREE.Fog(horizon,220,1300):null;
  }
  const loader=new GLTFLoader(),models=new Map(),grids={regional,castle};let currentModel,routeLine;const intents=createIntentController();
  let comparison='restored';const hiddenFacilities=new Set();
+ const gateFocusGroup=new THREE.Group();scene.add(gateFocusGroup);
+ function gateParts(side,part){
+  const western=westernGroup.children[0];
+  const parts=western?.userData.westGateParts;
+  const result=doorPartNodeNames(side,part).map(name=>parts?.get(name));
+  if(result.some(value=>!value||value.bounds.isEmpty()))throw Error('C模型の対象部材が見つかりません');
+  western.updateWorldMatrix(true,false);
+  return result.map(value=>({...value,bounds:value.bounds.clone().applyMatrix4(western.matrixWorld)}));
+ }
+ function clearGateFocus(){
+  for(const helper of [...gateFocusGroup.children]){
+   helper.removeFromParent();helper.geometry.dispose();helper.material.dispose();
+  }
+ }
+ const gateInspector=createWestGateDoorInspector({
+  camera,controls,render:()=>{gateTrial.sync();render();},
+  canInspect:()=>{
+   if(!state.ready||renderFailed||state.station!=='ic-station-westgate'||state.view!=='reconstruction'||comparison!=='restored'||!westernGroup.visible||!innerGroup.visible)return false;
+   let gateVisible=false;westernGroup.traverseVisible(o=>{if(o.isMesh&&o.userData.elementId==='wb-gate')gateVisible=true;});
+   return gateVisible;
+  },
+  highlight:(side,part)=>{
+   const parts=side===null?[]:gateParts(side,part);
+   clearGateFocus();
+   for(const {name,bounds} of parts){
+    const helper=new THREE.Box3Helper(bounds,0xffd56c);
+    helper.material.depthTest=false;helper.material.transparent=true;helper.material.opacity=.82;
+    helper.renderOrder=20;helper.userData.gateNode=name;
+    gateFocusGroup.add(helper);
+   }
+  },
+  compare:()=>{
+   const parts=['left','right'].flatMap(side=>[...gateParts(side,'leaf'),...gateParts(side,'postSide')]);
+   const ground=parts[0].groundHeight;
+   if(!Number.isFinite(ground)||!parts.every(o=>o.groundHeight===ground))throw Error('C模型に共通の支持基準高を確認できません');
+   const comparison=westGateComparison(ground);
+   for(const side of ['left','right']){
+    const bounds=new THREE.Box3();
+    for(const part of gateParts(side,'leaf'))bounds.union(part.bounds);
+    const extent=bounds.getSize(new THREE.Vector3());
+    comparison[side].extent=[extent.x,extent.z,extent.y/state.exaggeration];
+    const [post]=gateParts(side,'postSide');
+    const bottom=post.bounds.min.y/state.exaggeration;
+    try{
+     const localGround=sampleSurfaceHeight(stationSurfaces(),...comparison[side].postCenter,state.exaggeration);
+     comparison[side].postGround={bottom,localGround,gap:bottom-localGround};
+    }catch{comparison[side].postGround=null;}
+   }
+   return comparison;
+  },
+  target:(part,side)=>{
+   const station=innerMeta?.stations.find(s=>s.id==='ic-station-westgate');
+   if(!station)throw Error('西木戸口の観察地点が未読込です');
+   if(Math.abs(camera.position.x-station.eye[0])>1e-3||Math.abs(camera.position.z+station.eye[1])>1e-3)throw Error('既存の西木戸口地点を選び直してください');
+   supportedPose(station,stationSurfaces(),state.exaggeration,camera.position.y);
+   const ground=sampleSurfaceHeight(stationSurfaces(),-191,-35,state.exaggeration);
+   // Keep the established north/left sightlines unchanged.
+   if(side==='left')return leftDoorDetailWorldTarget(ground,state.exaggeration,part);
+   const parts=gateParts(side,part);
+   const combined=new THREE.Box3();
+   for(const piece of part==='board'?[parts[2]]:parts)combined.union(piece.bounds);
+   return combined.getCenter(new THREE.Vector3()).toArray();
+  }
+ });
+ const gateTrial=createWestGateD0Trial({scene,loader,render,url:westGateD0Asset,mount:$('#west-gate-door-inspection'),
+  context:()=>{
+   if(!state.ready||renderFailed||state.station!=='ic-station-westgate'||state.view!=='reconstruction'||comparison!=='restored'||!state.drama||walk?.active||!westernGroup.visible||!innerGroup.visible||!gateInspector.diagnostics().available||gateInspector.diagnostics().side!=='left')return null;
+   const pieces=gateParts('left','leaf'),ground=pieces[0].groundHeight;
+   if(!Number.isFinite(ground)||!pieces.every(p=>p.groundHeight===ground))return null;
+   const left=westGateComparison(ground).left;
+   return {east:left.boardCenter[0],north:left.boardCenter[1],angle:left.yawRadians,ground,scale:state.exaggeration};
+  }
+ });
  const modelFeatures=features.filter(f=>f.reconstruction&&!f.landscape);
  function setBaseExtent(){const view=state.view;$('#extent').textContent=view==='regional'?'広域 · 4 × 4 km':view==='study'?'断面教材 · 仮定配置 C':view==='reconstruction'?`西ノ丸候補 · ${comparison==='current'?'現況 A':'復元 C'} / 位置UNKNOWN`:'城域 · 1 × 1.1 km';}
  const cadSupportCache=createCadSupportCache();const partsGroup=new THREE.Group();scene.add(partsGroup);let partAsset=null,partError=null,partPosts=[],partPlacement=null;
@@ -138,11 +218,11 @@ async function initialize(features){
   if(active)$('#extent').textContent=comparison==='current'?'現況 A（1590年地表ではない）':sceneryUnavailable?'1590 C地形のみ（追加景観の読込失敗）':state.drama?'1590 C推定＋D創作（史実未確定）':'1590 C推定（史実未確定）';
   else setBaseExtent();
   // Update western visibility/scale and private geometry ownership before support queries.
-  syncWestern(active);syncInner(active);syncConnected();syncParts();syncNature(active);sceneryGroup.traverse(o=>{if(o.isMesh&&o.userData.westernOverlap)o.visible=o.visible&&!westernGroup.visible;});
+  syncWestern(active);syncInner(active);gateInspector.sync();gateTrial.sync();syncConnected();syncParts();syncNature(active);sceneryGroup.traverse(o=>{if(o.isMesh&&o.userData.westernOverlap)o.visible=o.visible&&!westernGroup.visible;});
   $$('[data-landscape-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.landscapeMode===(comparison==='current'?'a':state.drama?'cd':'c'))));
   const f=features.find(f=>f.id===state.selected);$('#landscape-selection-status').textContent=f?.landscape?(comparison==='current'?'選択中の景観要素に現況Aの対応物はありません。解説を保持しています。':f.category==='D'&&!state.drama?'選択中のD要素は非表示です。創作の解説を保持しています。':f.id==='wb-building'&&!$('#western-building').checked?'選択中の建物候補は非表示です。推定の解説を保持しています。':'選択中：'+f.category+' '+f.name):'';if(active&&comparison==='restored'&&overviewDestination(state.selected)){const reason=selectedModelVisibilityReason(state.selected);if(reason)$('#landscape-selection-status').textContent=reason;else if(state.selected==='sc-vegetation'){const meshes=modelMeshDiagnostics().filter(m=>m.featureId===state.selected),excluded=meshes.filter(m=>m.visibilityExclusion);if(excluded.length)$('#landscape-selection-status').textContent+='。表示中の植生部品 '+meshes.filter(m=>m.effectiveVisible).length+' 群／重複除外 '+excluded.length+' 群。保存済み範囲に含まれる一部の旧植生は、新版西方地形と重なるため非表示です。樹木が新版地形に置き換わったという意味ではありません。';}}
  }
- function leaveStation(){stopWalk();state.station=null;connectedPair=null;syncConnected();innerPose=null;comparisonNotice.hidden=true;renderer.domElement.style.visibility='';$('#inner-location').textContent='現在地：未選択';$('#inner-comparison').textContent='';controls.enabled=true;camera.fov=38;camera.updateProjectionMatrix();syncNavigationControls();$('#station-status').textContent='低視点は定点観察。左右ドラッグ・矢印キーで周囲を見る。観察地点は史実の通行経路ではありません。';}
+ function leaveStation(){gateInspector.cancel();stopWalk();state.station=null;connectedPair=null;syncConnected();innerPose=null;comparisonNotice.hidden=true;renderer.domElement.style.visibility='';$('#inner-location').textContent='現在地：未選択';$('#inner-comparison').textContent='';controls.enabled=true;camera.fov=38;camera.updateProjectionMatrix();syncNavigationControls();$('#station-status').textContent='低視点は定点観察。左右ドラッグ・矢印キーで周囲を見る。観察地点は史実の通行経路ではありません。';gateInspector.sync();gateTrial.sync();}
  function applyLayers(){stopWalk();if(state.view!=='reconstruction'){syncLandscape();return;}currentModel.children.forEach(ob=>{ob.visible=!(comparison==='restored'&&ob.userData.facilityId&&ob.userData.facilityId!=='nm-context'&&(!$('#category-c').checked||hiddenFacilities.has(ob.userData.facilityId)));});syncLandscape();}
  $('#facility-layers').replaceChildren(...modelFeatures.map(f=>{const label=document.createElement('label');label.className='check';const input=document.createElement('input');input.type='checkbox';input.checked=true;input.dataset.facility=f.id;input.onchange=()=>{if(input.checked)hiddenFacilities.delete(f.id);else hiddenFacilities.add(f.id);applyLayers();sectionExhibit?.sync();render();};label.append(input,document.createTextNode(`C ${f.shortLabel}`));return label;}));
  $('#category-c').onchange=()=>{applyLayers();sectionExhibit?.sync();render();};
@@ -183,13 +263,13 @@ async function initialize(features){
  async function getModel(view,variant){
   const file=view==='reconstruction'?(variant==='current'?'castle':'phase3i'):view==='study'?'moat-study':view==='phase3c'?'phase3i-inner':view;
   if(models.has(file))return models.get(file);
-  const pending=loader.loadAsync(assetPath(`data/${file}.glb`)).then(gltf=>{if(['landscape','phase3b','phase3c','phase3f-inner','phase3h-inner','phase3i-inner','phase3d'].includes(file))return landscapeModel(gltf,westernMeta.bounds);gltf.scene.updateMatrixWorld(true);const group=new THREE.Group();gltf.scene.traverse(ob=>{if(!ob.isMesh)return;const geo=ob.geometry.clone();geo.applyMatrix4(ob.matrixWorld);geo.computeVertexNormals();const mat=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,metalness:0,side:THREE.DoubleSide});const mesh=new THREE.Mesh(geo,mat);mesh.name=ob.name;mesh.userData={...ob.userData};group.add(mesh);});return group;});
+  const pending=loader.loadAsync(assetPath(`data/${file}.glb`)).then(gltf=>{if(file==='phase3b')return westGateLandscapeModel(gltf,westernMeta.bounds);if(['landscape','phase3c','phase3f-inner','phase3h-inner','phase3i-inner','phase3d'].includes(file))return landscapeModel(gltf,westernMeta.bounds);gltf.scene.updateMatrixWorld(true);const group=new THREE.Group();gltf.scene.traverse(ob=>{if(!ob.isMesh)return;const geo=ob.geometry.clone();geo.applyMatrix4(ob.matrixWorld);geo.computeVertexNormals();const mat=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,metalness:0,side:THREE.DoubleSide});const mesh=new THREE.Mesh(geo,mat);mesh.name=ob.name;mesh.userData={...ob.userData};group.add(mesh);});return group;});
   models.set(file,pending);try{return await pending;}catch(error){if(models.get(file)===pending)models.delete(file);throw error;}
  }
  sectionExhibit=createSectionExhibit({getModel,scene,render,context:()=>({ready:state.ready,view:state.view,comparison,exaggeration:state.exaggeration,failed:renderFailed,visible:currentModel?.children.filter(o=>o.visible).map(o=>o.userData.facilityId??o.name)??[]}),open:s=>runAction(async intent=>{leaveStation();if(!await setView('reconstruction',{reset:false,intent}))return;if(!intent.canMoveCamera())return;const e=(s.start[0]+s.end[0])/2,n=(s.start[1]+s.end[1])/2,h=sampleSurfaceHeight(currentModel.children,e,n,state.exaggeration)*state.exaggeration;controls.target.set(e,h,-n);camera.position.set(e-28,h+42,-n+45);controls.update();render();})});
  function render(){if(renderFailed||document.hidden)return;const r=viewport.getBoundingClientRect();if(r.width===0||r.height===0)return;syncConnected();renderer.render(scene,camera);updateLabels();updateScale();}
- function resize(){const r=viewport.getBoundingClientRect(),ratio=renderer.getPixelRatio(),width=Math.max(1,Math.floor(r.width*ratio))/ratio,height=Math.max(1,Math.floor(r.height*ratio))/ratio;renderer.setSize(width,height,false);camera.aspect=width/height;camera.updateProjectionMatrix();syncWestern(state.landscape&&state.view==='reconstruction');render();}
- const ro=new ResizeObserver(resize);ro.observe(viewport);controls.addEventListener('change',render);controls.addEventListener('start',()=>beginCameraIntent());const onVisibility=()=>{if(!document.hidden)render();};document.addEventListener('visibilitychange',onVisibility);teardownTerrain=()=>{castleOverview.dispose();walk?.dispose();cadSupportCache.clear();disposePart(partsGroup);nature.dispose();clearNature();closeDetail.dispose();sectionExhibit?.dispose();controls.dispose();ro.disconnect();document.removeEventListener('visibilitychange',onVisibility);renderer.dispose();};
+ function resize(){const r=viewport.getBoundingClientRect(),ratio=renderer.getPixelRatio(),width=Math.max(1,Math.floor(r.width*ratio))/ratio,height=Math.max(1,Math.floor(r.height*ratio))/ratio;renderer.setSize(width,height,false);camera.aspect=width/height;camera.updateProjectionMatrix();const active=state.landscape&&state.view==='reconstruction';syncWestern(active);if(active)syncNature(active);render();}
+ const ro=new ResizeObserver(resize);ro.observe(viewport);controls.addEventListener('change',render);controls.addEventListener('start',()=>beginCameraIntent());const onVisibility=()=>{if(!document.hidden)render();};document.addEventListener('visibilitychange',onVisibility);teardownTerrain=()=>{gateTrial.dispose();gateInspector.cancel();castleOverview.dispose();walk?.dispose();cadSupportCache.clear();disposePart(partsGroup);nature.dispose();clearNature();closeDetail.dispose();sectionExhibit?.dispose();controls.dispose();ro.disconnect();document.removeEventListener('visibilitychange',onVisibility);renderer.dispose();};
  function fitTerrain(g){
   const direction=camera.position.clone().sub(controls.target).normalize();let distance=camera.position.distanceTo(controls.target);
   for(let i=0;i<15;i++){camera.position.copy(controls.target).addScaledVector(direction,distance);camera.lookAt(controls.target);camera.updateMatrixWorld();let fits=true;for(const x of [g.bounds[0],g.bounds[2]])for(const n of [g.bounds[1],g.bounds[3]])for(const h of [g.min,g.max]){const p=new THREE.Vector3(x,h*state.exaggeration,-n).project(camera);if(Math.abs(p.x)>.86||Math.abs(p.y)>.76||p.z>1)fits=false;}if(fits)break;distance*=1.12;}
@@ -218,7 +298,7 @@ async function initialize(features){
  function reportReady(){document.body.dataset.renderState='ready';$('#app-status').textContent=`表示準備完了 · ${state.view==='regional'?'国土地理院 DEM5A + 欠測部DEM10B / Web20m':state.view==='castle'?'国土地理院 DEM1A / Web5m':state.view==='reconstruction'?`西ノ丸候補 ${comparison==='current'?'現況A':'推定C'} / B形状0・位置UNKNOWN`:'資料を参考にした推定教材 / 平面位置UNKNOWN'} · 連続アニメーションなし`;}
  async function setView(view,{reset=true,variant=comparison,intent=beginIntent(),selected,landscape=state.landscape,drama=state.drama,overview=false}={}){
   if(!overview)castleOverview.deactivate(false);
-  state.ready=false;$('#reconstruction-controls').hidden=view!=='reconstruction';sectionExhibit?.sync();$('#app-status').textContent='地形を切り替えています…';let model,scenery;
+  state.ready=false;gateTrial.sync();$('#reconstruction-controls').hidden=view!=='reconstruction';sectionExhibit?.sync();$('#app-status').textContent='地形を切り替えています…';let model,scenery;
   // Seed a usable pose before initial input; late data may attach without refocusing.
   if(!currentModel&&reset){resize();focusPreset(view);}
   let sceneryFailure=false,western=null,westernFailure=false;
@@ -234,10 +314,10 @@ async function initialize(features){
   terrainGroup.clear();currentModel=model;terrainGroup.add(model);state.view=view;comparison=variant;state.landscape=landscape&&view==='reconstruction';state.drama=drama;sceneryUnavailable=sceneryFailure;sceneryGroup.clear();if(scenery)sceneryGroup.add(scenery);westernUnavailable=westernFailure;westernGroup.clear();if(western)westernGroup.add(western);if(reset)leaveStation();
   if(selected!==undefined)state.selected=selected;else if(view==='study')state.selected='west';else if(view==='reconstruction'&&!state.selected.startsWith('nm-')&&!features.find(f=>f.id===state.selected)?.landscape)state.selected='nm-bailey';
   terrainGroup.scale.y=state.exaggeration;paint();applyLayers();placeMarkers();makeRoute();$$('[data-compare]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.compare===comparison)));$('#reconstruction-controls').hidden=view!=='reconstruction';$$('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));$('#study-note').hidden=view!=='study';$('#extent').textContent=view==='regional'?'広域 · 4 × 4 km':view==='study'?'断面教材 · 推定配置 C':view==='reconstruction'?`西ノ丸候補 · ${comparison==='current'?'現況 A':'復元 C'} / 位置UNKNOWN`:'城域 · 1 × 1.1 km';
-  select(state.selected);if(reset&&intent.canMoveCamera())focusPreset(view);$('#loading')?.remove();state.ready=true;setRenderControls(true);$('#route-toggle').disabled=view!=='regional';reportReady();sectionExhibit?.sync();syncInnerNavigation();render();return true;
+  select(state.selected);if(reset&&intent.canMoveCamera())focusPreset(view);$('#loading')?.remove();state.ready=true;setRenderControls(true);$('#route-toggle').disabled=view!=='regional';reportReady();sectionExhibit?.sync();syncInnerNavigation();gateInspector.sync();gateTrial.sync();render();return true;
  }
  $$('[data-view]').forEach(b=>b.onclick=()=>runAction(intent=>setView(b.dataset.view,{intent})));
- $$('[data-mode]').forEach(b=>b.onclick=()=>{state.mode=b.dataset.mode;$$('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));paint();render();});
+ $$('[data-mode]').forEach(b=>b.onclick=()=>{state.mode=b.dataset.mode;$$('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));nature.restore();paint();syncNature(state.landscape&&state.view==='reconstruction');render();});
  $('#exaggeration').onchange=()=>{stopWalk();intents.adjustCamera();state.exaggeration=$('#exaggeration').checked?2:1;terrainGroup.scale.y=state.exaggeration;syncLandscape();sectionExhibit?.sync();$('#height-mode').textContent=`標高倍率 ${state.exaggeration}×${state.exaggeration===2?'（誇張）':''}`;placeMarkers();makeRoute();focusPreset();};
  $('#features-toggle').onchange=()=>{state.features=$('#features-toggle').checked;placeMarkers();render();};$('#route-toggle').onchange=()=>{state.route=$('#route-toggle').checked;makeRoute();render();};
  $('#focus-feature').onclick=()=>runAction(async intent=>{leaveStation();const f=features.find(f=>f.id===state.selected);if(f.id==='route'){if(!await setView('regional',{intent}))return;state.route=true;$('#route-toggle').checked=true;makeRoute();render();return;}if(!await setView(f.reconstruction?'reconstruction':'castle',{reset:false,intent})||!intent.canMoveCamera())return;const [e,n]=f.local,h=displayedHeight(f)*state.exaggeration;controls.target.set(e,h,-n);camera.position.set(e-(f.reconstruction?35:230),h+(f.reconstruction?30:230),-n+(f.reconstruction?45:280));controls.update();render();});
@@ -258,7 +338,7 @@ async function initialize(features){
    const b=new THREE.Box3().setFromObject(o);const visibilityExclusion=featureId==='sc-vegetation'&&o.userData.westernOverlap===true&&westernGroup.visible&&replacementMeshCount>0&&!o.visible?{reason:'western-terrain-overlap',sourceFlag:true,replacementGroupVisible:true,replacementMeshCount}:null;meshes.push({featureId,name:o.name,visible:o.visible,ancestors,visibilityExclusion,effectiveVisible:o.visible&&ancestors.every(p=>p.visible),category:o.userData.evidenceCategory??'C',positionCount:o.geometry?.attributes.position?.count??0,worldBounds:b.isEmpty()?null:[...b.min.toArray(),...b.max.toArray()]});});
   return meshes;
  }
- window.__terrainDiagnostics=()=>({modelMeshes:modelMeshDiagnostics(),castleOverview:castleOverview.diagnostics(),phase3iModel:{version:"phase3i-v1",terrain:"data/phase3i.glb",inner:"data/phase3i-inner.glb"},nature:{version:NATURE.version,category:'D',visible:natureGroup.visible,supports:natureSupports},parts:{...cadPanel.diagnostics(),supportCache:cadSupportCache.diagnostics(),visible:partsGroup.visible,error:partError,manifest:cadPanel.mode==='cad'?cadPanel.asset?.manifest:partAsset?.manifest,posts:partPosts,placement:partPlacement},phase3h:{baseline:'phase3h-v1',active:false},phase3f:{baseline:'phase3f-v1',active:false},phase3e:walk?.diagnostics(),phase3d:{loaded:Boolean(connectedMeta),error:connectedError,visible:connectedGroup.visible,ray:connectedRay,objects:connectedGroup.children.flatMap(g=>g.children).filter(o=>connectedGroup.visible&&o.visible).map(o=>({name:o.name,id:o.userData.elementId,category:o.userData.evidenceCategory}))},state:{...state},landscape:{visible:sceneryGroup.visible,scale:sceneryGroup.scale.y,objects:sceneryGroup.children.flatMap(g=>g.children).filter(o=>sceneryGroup.visible&&o.visible).map(o=>({id:o.userData.elementId,category:o.userData.evidenceCategory})),stations:landscapeMeta.stations},phase3c:{acquisition:{...innerAcquisition},operations:innerLoadOperations.map(o=>({...o})),dependencyUnavailable:westernUnavailable||westernGroup.children.length===0,visible:innerGroup.visible,unavailable:innerUnavailable,loaded:Boolean(innerMeta),pose:innerPose,stations:innerMeta?.stations??[],objects:innerGroup.children.flatMap(g=>g.children).filter(o=>innerGroup.visible&&o.visible).map(o=>({id:o.userData.elementId,category:o.userData.evidenceCategory,surface:Boolean(o.userData.surface)}))},phase3b:{visible:westernGroup.visible,unavailable:westernUnavailable,objects:westernGroup.children.flatMap(g=>g.children).filter(o=>westernGroup.visible&&o.visible).map(o=>({id:o.userData.elementId,category:o.userData.evidenceCategory,surface:Boolean(o.userData.surface)})),quality:$('#quality').value,finish:$('#surface-finish').checked,building:$('#western-building').checked,bounds:westernMeta.bounds,shadows:renderer.shadowMap.enabled},section:sectionExhibit?.diagnostics(),cameraFov:camera.fov,camera:camera.position.toArray(),target:controls.target.toArray(),scale:currentScale,triangles:renderer.info.render.triangles,drawCalls:renderer.info.render.calls,geometries:renderer.info.memory.geometries,modelBounds:currentModel?new THREE.Box3().setFromObject(currentModel).min.toArray().concat(new THREE.Box3().setFromObject(currentModel).max.toArray()):null,canvas:renderer.getSize(new THREE.Vector2()).toArray(),studyBounds:studyMeta.bounds,facilityScreen:modelFeatures.map(f=>({id:f.id,ndc:new THREE.Vector3(f.local[0],f.height*state.exaggeration,-f.local[1]).project(camera).toArray()})),reconstruction:{comparison,visible:currentModel?.children.filter(o=>o.visible).map(o=>o.userData.facilityId??o.name),hidden:[...hiddenFacilities]},markerScreen:markers.map(m=>({id:m.userData.featureId,ndc:m.position.clone().project(camera).toArray()}))});
+ window.__terrainDiagnostics=()=>({westGateD0:gateTrial.diagnostics(),westGateDoor:{...gateInspector.diagnostics(),highlightNodes:gateFocusGroup.children.map(o=>o.userData.gateNode)},modelMeshes:modelMeshDiagnostics(),castleOverview:castleOverview.diagnostics(),phase3iModel:{version:"phase3i-v1",terrain:"data/phase3i.glb",inner:"data/phase3i-inner.glb"},nature:{westGateFinish:westGateApplied?WEST_GATE_FINISH:null,version:NATURE.version,category:'D',visible:natureGroup.visible,supports:natureSupports},parts:{...cadPanel.diagnostics(),supportCache:cadSupportCache.diagnostics(),visible:partsGroup.visible,error:partError,manifest:cadPanel.mode==='cad'?cadPanel.asset?.manifest:partAsset?.manifest,posts:partPosts,placement:partPlacement},phase3h:{baseline:'phase3h-v1',active:false},phase3f:{baseline:'phase3f-v1',active:false},phase3e:walk?.diagnostics(),phase3d:{loaded:Boolean(connectedMeta),error:connectedError,visible:connectedGroup.visible,ray:connectedRay,objects:connectedGroup.children.flatMap(g=>g.children).filter(o=>connectedGroup.visible&&o.visible).map(o=>({name:o.name,id:o.userData.elementId,category:o.userData.evidenceCategory}))},state:{...state},landscape:{visible:sceneryGroup.visible,scale:sceneryGroup.scale.y,objects:sceneryGroup.children.flatMap(g=>g.children).filter(o=>sceneryGroup.visible&&o.visible).map(o=>({id:o.userData.elementId,category:o.userData.evidenceCategory})),stations:landscapeMeta.stations},phase3c:{acquisition:{...innerAcquisition},operations:innerLoadOperations.map(o=>({...o})),dependencyUnavailable:westernUnavailable||westernGroup.children.length===0,visible:innerGroup.visible,unavailable:innerUnavailable,loaded:Boolean(innerMeta),pose:innerPose,stations:innerMeta?.stations??[],objects:innerGroup.children.flatMap(g=>g.children).filter(o=>innerGroup.visible&&o.visible).map(o=>({id:o.userData.elementId,category:o.userData.evidenceCategory,surface:Boolean(o.userData.surface)}))},phase3b:{visible:westernGroup.visible,unavailable:westernUnavailable,objects:westernGroup.children.flatMap(g=>g.children).filter(o=>westernGroup.visible&&o.visible).map(o=>({id:o.userData.elementId,category:o.userData.evidenceCategory,surface:Boolean(o.userData.surface)})),quality:$('#quality').value,finish:$('#surface-finish').checked,building:$('#western-building').checked,bounds:westernMeta.bounds,shadows:renderer.shadowMap.enabled},section:sectionExhibit?.diagnostics(),cameraFov:camera.fov,camera:camera.position.toArray(),target:controls.target.toArray(),scale:currentScale,triangles:renderer.info.render.triangles,drawCalls:renderer.info.render.calls,geometries:renderer.info.memory.geometries,modelBounds:currentModel?new THREE.Box3().setFromObject(currentModel).min.toArray().concat(new THREE.Box3().setFromObject(currentModel).max.toArray()):null,canvas:renderer.getSize(new THREE.Vector2()).toArray(),studyBounds:studyMeta.bounds,facilityScreen:modelFeatures.map(f=>({id:f.id,ndc:new THREE.Vector3(f.local[0],f.height*state.exaggeration,-f.local[1]).project(camera).toArray()})),reconstruction:{comparison,visible:currentModel?.children.filter(o=>o.visible).map(o=>o.userData.facilityId??o.name),hidden:[...hiddenFacilities]},markerScreen:markers.map(m=>({id:m.userData.featureId,ndc:m.position.clone().project(camera).toArray()}))});
 
 
  function syncInnerNavigation(){const stationIndex=innerMeta?.stations.findIndex(p=>p.id===state.station)??-1;$('#inner-previous').disabled=stationIndex<=0;$('#inner-next').disabled=stationIndex<0||stationIndex===innerMeta.stations.length-1;}
@@ -305,10 +385,10 @@ async function initialize(features){
   const p=innerMeta.stations.find(s=>s.id===id);if(!p)return;
   if(comparison==='restored'&&!innerGroup.visible){$('#inner-comparison').textContent='観察不可：接続先の西方地形を読み込めないため、城内の追加地形は非表示です。既存の観察地点は利用できます。';return;}
   let pose;try{pose=supportedPose(p,stationSurfaces(),state.exaggeration);}catch(e){$('#inner-comparison').textContent='観察不可：支持する地表データがありません。補間せず停止しました。';return;}
-  state.station=p.id;connectedPair=DEFENCE_PAIRS.find(pair=>pair.attacker===p.id||pair.defender===p.id)??null;innerPose={...pose,id:p.id,category:comparison==='current'?'A':'C'};controls.enabled=false;camera.fov=p.fov??60;camera.updateProjectionMatrix();camera.position.fromArray(pose.eye);controls.target.fromArray(pose.target);camera.lookAt(controls.target);syncNavigationControls();select(p.elementId);
+  gateInspector.cancel();state.station=p.id;connectedPair=DEFENCE_PAIRS.find(pair=>pair.attacker===p.id||pair.defender===p.id)??null;innerPose={...pose,id:p.id,category:comparison==='current'?'A':'C'};controls.enabled=false;camera.fov=p.fov??60;camera.updateProjectionMatrix();camera.position.fromArray(pose.eye);controls.target.fromArray(pose.target);camera.lookAt(controls.target);syncNavigationControls();select(p.elementId);
   $('#inner-direction').textContent=p.direction??p.description??'地表の高低差と、土塁によって隠れる方向を見比べてください。';
   $('#station-status').textContent=p.name+'：表示中の実三角形面＋1.7mの静止観察。ドラッグ・矢印キーで見回す。自由歩行なし。';
-  $$('[data-inner-station]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.innerStation===id)));const i=innerMeta.stations.indexOf(p);$('#inner-previous').disabled=i===0;$('#inner-next').disabled=i===innerMeta.stations.length-1;render();
+  $$('[data-inner-station]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.innerStation===id)));const i=innerMeta.stations.indexOf(p);$('#inner-previous').disabled=i===0;$('#inner-next').disabled=i===innerMeta.stations.length-1;gateInspector.sync();render();
  });}
 
  function syncConnected(){
@@ -374,6 +454,8 @@ async function initialize(features){
   if(westernMeta.stations.includes(p)&&westernGroup.children.length&&!westernUnavailable)heights.push(sampleSurfaceHeight(westernGroup.children.flatMap(g=>g.children).filter(o=>o.userData.surface),e,n,state.exaggeration));
   const y=Math.max(...heights)*state.exaggeration+1.7;state.station=p.id;controls.enabled=false;camera.fov=p.fov??38;camera.updateProjectionMatrix();syncNavigationControls();if(p.elementId)select(p.elementId);
   camera.position.set(e,y,-n);controls.target.set(p.look[0],y-p.lookDown,-p.look[1]);camera.lookAt(controls.target);
+  // Committing any fixed station changes D0 eligibility, even without an element selection.
+  gateTrial.sync();
   $('#station-status').textContent=p.name+'：固定観察、足場はA/Cの高い方＋1.7m。左右ドラッグ・矢印で周囲を見る。自由歩行なし。史実の経路ではありません。';render();
  }));
  let lookPointer;

@@ -1,0 +1,29 @@
+{
+  "conditions": {
+    "A": {
+      "stl_volume_m3": 260.0,
+      "residual_m3": 0.0,
+      "triangles": 12,
+      "paired_closed_edges": 18
+    },
+    "B": {
+      "stl_volume_m3": 252.62046874999996,
+      "residual_m3": -5.684341886080802e-14,
+      "triangles": 60,
+      "paired_closed_edges": 90
+    },
+    "C": {
+      "stl_volume_m3": 244.55559374999993,
+      "residual_m3": -8.526512829121202e-14,
+      "triangles": 124,
+      "paired_closed_edges": 186
+    },
+    "B_wide_stage": {
+      "stl_volume_m3": 242.98990625,
+      "residual_m3": -2.842170943040401e-14,
+      "triangles": 60,
+      "paired_closed_edges": 90
+    }
+  },
+  "negative_controls_rejected": 8
+}
