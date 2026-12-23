@@ -1,0 +1,103 @@
+{
+  "honmaru": {
+    "file": "honmaru-A.glb",
+    "camera": [
+      [
+        96,
+        669,
+        123
+      ],
+      [
+        0,
+        570,
+        0
+      ]
+    ],
+    "overview": [
+      [
+        -245,
+        747,
+        210
+      ],
+      [
+        -79,
+        554,
+        15
+      ]
+    ],
+    "source": "production/gis/castle-dem-1m.tif (現況のみ)"
+  },
+  "seam": {
+    "before": "seam-before.glb",
+    "after": "seam-trial.glb",
+    "camera": [
+      [
+        -201.7,
+        550.4,
+        40.8
+      ],
+      [
+        -198,
+        546.792114,
+        37
+      ]
+    ]
+  },
+  "version": "R6 · 2026-12-10 JST",
+  "overview": {
+    "file": "overview-R6-A.glb",
+    "camera": [
+      [
+        -420,
+        1170,
+        650
+      ],
+      [
+        40,
+        533,
+        202
+      ]
+    ],
+    "fallback": "overview-A.glb",
+    "fallbackCamera": [
+      [
+        -209,
+        818,
+        329
+      ],
+      [
+        -68,
+        547,
+        34
+      ]
+    ]
+  },
+  "ninomaru": {
+    "file": "ninomaru-A.glb",
+    "camera": [
+      [
+        -108,
+        631,
+        46
+      ],
+      [
+        -49,
+        568,
+        6
+      ]
+    ],
+    "low": [
+      [
+        -71,
+        577,
+        16
+      ],
+      [
+        -43,
+        571,
+        0
+      ]
+    ],
+    "source": "production/gis/castle-dem-1m.tif（曲輪境界・橋は未確定）"
+  }
+}
