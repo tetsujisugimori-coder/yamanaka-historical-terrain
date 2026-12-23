@@ -1,0 +1,581 @@
+{
+  "head": "0779dbe3e3658d9c6899c43957f01ef4f8a538f8",
+  "tree": "45d00cf2e1d1e4bc2455baa90b2775b672bd9092",
+  "versions": {
+    "freecad": [
+      "1",
+      "0",
+      "0",
+      "",
+      "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+      "2026/08/25 11:49:11"
+    ],
+    "occt": "7.8.1"
+  },
+  "assembly": {
+    "path": "assembly/stage4b-wave7/example.json",
+    "bytes": 9551,
+    "sha256": "ce7f042e0cf8a6e1e6bd6da18aec99e301a76b1e512418e0441fcc7e5b9a9ec8"
+  },
+  "frame": "assembly Z-up millimetres; standalone solids registered from metre placements; shapes closed",
+  "parts": {
+    "YAM-WEST-BASE": {
+      "step": {
+        "path": "cad/stage4b/west-gate-wave3/west-gate-base.step",
+        "bytes": 7016,
+        "sha256": "9d59c3a3fbaad1bc0e9a923eace700aa419d6339a259ad0973aa4bece91165b5"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-wave3/west-gate-base.FCStd",
+        "bytes": 2293,
+        "sha256": "f3189cc09c83852b69e747f829989973606545bc63f4665c496740f232b23e70"
+      },
+      "native_common": [
+        [
+          "WestGateBase",
+          103680000.0,
+          103680000.0
+        ]
+      ],
+      "step_volume_mm3": 103680000.0,
+      "step_box_mm": [
+        -360.0,
+        -360.0,
+        -200.0,
+        360.0,
+        360.0,
+        0.0
+      ]
+    },
+    "YAM-WEST-BEARING": {
+      "step": {
+        "path": "cad/stage4b/west-gate-wave2/west-gate-bearing.step",
+        "bytes": 11919,
+        "sha256": "ff87fffab50134fedb00eb8899c13431c78b6924aedee3b6ffdbf2bb47a43b77"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-wave2/west-gate-bearing.FCStd",
+        "bytes": 3014,
+        "sha256": "4ed8a5093ec5127030fbd63ed88cc74a9a2bd45bfbe79db243d34b636dac82b6"
+      },
+      "native_common": [
+        [
+          "WestGateBearing",
+          564847.291115675,
+          564847.2911156749
+        ]
+      ],
+      "step_volume_mm3": 564847.2911156768,
+      "step_box_mm": [
+        -150.0,
+        -50.0,
+        0.0,
+        50.0,
+        50.0,
+        50.0
+      ]
+    },
+    "YAM-WEST-BOARD-4200": {
+      "step": {
+        "path": "cad/stage4b/west-gate-wave7/west-gate-board-4200.step",
+        "bytes": 6908,
+        "sha256": "2d7957c35db89e565480cf84573e3c5607aeb0a8f526f0164c5dea9d7573cf82"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-wave7/west-gate-board-4200.FCStd",
+        "bytes": 2571,
+        "sha256": "cec02a7223273222a836adb3f493f165ff66baacf5f9562267555172a075d60a"
+      },
+      "native_common": [
+        [
+          "WestGateBoard4200",
+          25935000.0,
+          25935000.0
+        ]
+      ],
+      "step_volume_mm3": 25935000.0,
+      "step_box_mm": [
+        0.0,
+        0.0,
+        0.0,
+        70.0,
+        130.0,
+        2850.0
+      ]
+    },
+    "YAM-WEST-FOOT": {
+      "step": {
+        "path": "cad/stage4b/west-gate-wave3/west-gate-foot.step",
+        "bytes": 7016,
+        "sha256": "dd2858eae1bcd306c35f40048b5c184c409a724b9967cb2edd9f916dac4f6fe3"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-wave3/west-gate-foot.FCStd",
+        "bytes": 2299,
+        "sha256": "12016aea5ca72005cb6bbf84f8af4d117a6245ef2570c150b28435cf120a484b"
+      },
+      "native_common": [
+        [
+          "WestGateFoot",
+          31740000.0,
+          31740000.0
+        ]
+      ],
+      "step_volume_mm3": 31740000.0,
+      "step_box_mm": [
+        -230.0,
+        -230.0,
+        -150.0,
+        230.0,
+        230.0,
+        0.0
+      ]
+    },
+    "YAM-WEST-LEFT-BOARD": {
+      "step": {
+        "path": "cad/stage4b/west-gate-left/west-gate-board-draft.step",
+        "bytes": 6917,
+        "sha256": "d1c9f112caa949c296d0b133c422f497f2b21f77f724aaa78fb7c1fbb642de8e"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-left/west-gate-board-draft.FCStd",
+        "bytes": 2651,
+        "sha256": "c7ab631138477a20923d324992540c8ffdc729fdc37e5eafc876ab2e8833e3f8"
+      },
+      "native_common": [
+        [
+          "WestGateBoard",
+          100035000.0,
+          100035000.0
+        ]
+      ],
+      "step_volume_mm3": 100035000.0,
+      "step_box_mm": [
+        0.0,
+        0.0,
+        0.0,
+        270.0,
+        130.0,
+        2850.0
+      ]
+    },
+    "YAM-WEST-LINTEL-4200": {
+      "step": {
+        "path": "cad/stage4b/west-gate-wave7/west-gate-lintel-4200.step",
+        "bytes": 7087,
+        "sha256": "82391fb50e47eb62804b95b8ba5093112b1cf0d31248ced1043aeb13feb3860a"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-wave7/west-gate-lintel-4200.FCStd",
+        "bytes": 2592,
+        "sha256": "94175a0196929d68c0fc2a1fc5029ee2cbbafb778be46d0868f7e70d9a8e22ff"
+      },
+      "native_common": [
+        [
+          "WestGateLintel4200",
+          775710000.0,
+          775710000.0
+        ]
+      ],
+      "step_volume_mm3": 775710000.0,
+      "step_box_mm": [
+        -2550.0,
+        -195.0,
+        0.0,
+        2550.0,
+        195.0,
+        390.0
+      ]
+    },
+    "YAM-WEST-PIVOT": {
+      "step": {
+        "path": "cad/stage4b/west-gate-wave2/west-gate-pivot.step",
+        "bytes": 8398,
+        "sha256": "8c12ea9f53b130a331eef5de604610572c3286134da4246c26e381aa9c6c6f41"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-wave2/west-gate-pivot.FCStd",
+        "bytes": 2636,
+        "sha256": "ae059688c4e283dee5bcd223aead6631ca781cc4d56d20f69de0342b2faf64eb"
+      },
+      "native_common": [
+        [
+          "WestGatePivot",
+          491897.1097219577,
+          491897.1097219577
+        ]
+      ],
+      "step_volume_mm3": 491897.1097219577,
+      "step_box_mm": [
+        -25.0,
+        -25.0,
+        0.0,
+        130.0,
+        25.0,
+        110.0
+      ]
+    },
+    "YAM-WEST-POST": {
+      "step": {
+        "path": "cad/stage4b/west-gate-wave2/west-gate-post.step",
+        "bytes": 7001,
+        "sha256": "00de85b495c8982cc5179fdf520f338d1da796e8bc2c070b9f295dda883da905"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-wave2/west-gate-post.FCStd",
+        "bytes": 2295,
+        "sha256": "d28b0e328cc6f5761842208008047793c362096be8daebd68861beec87d9aa2d"
+      },
+      "native_common": [
+        [
+          "WestGatePost",
+          270000000.0,
+          270000000.0
+        ]
+      ],
+      "step_volume_mm3": 270000000.0,
+      "step_box_mm": [
+        -150.0,
+        -150.0,
+        0.0,
+        150.0,
+        150.0,
+        3000.0
+      ]
+    },
+    "YAM-WEST-RAIL-4200": {
+      "step": {
+        "path": "cad/stage4b/west-gate-wave7/west-gate-rail-4200.step",
+        "bytes": 6917,
+        "sha256": "4791d2cc2d8f547cfe785b05127ce1cb018a631b7d41896f8ddc862762940bc6"
+      },
+      "fcstd": {
+        "path": "cad/stage4b/west-gate-wave7/west-gate-rail-4200.FCStd",
+        "bytes": 2572,
+        "sha256": "a11438ef2f67e46a016fde68acf2e2fe8c9eadb3814b8a6857aa05bf37226278"
+      },
+      "native_common": [
+        [
+          "WestGateRail4200",
+          42075000.0,
+          42075000.0
+        ]
+      ],
+      "step_volume_mm3": 42075000.0,
+      "step_box_mm": [
+        0.0,
+        0.0,
+        0.0,
+        1650.0,
+        170.0,
+        150.0
+      ]
+    }
+  },
+  "group_data": {
+    "leaf_left_timber": {
+      "instances": [
+        "L-B01",
+        "L-B02",
+        "L-B03",
+        "L-B04",
+        "L-B05",
+        "L-B06",
+        "L-R01",
+        "L-R02"
+      ],
+      "volume_mm3": 610260000.0,
+      "center_mm": [
+        -851.0711827745552,
+        85.68380690197621,
+        1431.2107953986824
+      ],
+      "mass_kg_at_350_500_650": [
+        213.591,
+        305.13,
+        396.66900000000004
+      ]
+    },
+    "leaf_right_timber": {
+      "instances": [
+        "R-B01",
+        "R-B02",
+        "R-B03",
+        "R-B04",
+        "R-B05",
+        "R-B06",
+        "R-R01",
+        "R-R02"
+      ],
+      "volume_mm3": 610260000.0,
+      "center_mm": [
+        851.0711827745552,
+        85.68380690197621,
+        1431.2107953986824
+      ],
+      "mass_kg_at_350_500_650": [
+        213.591,
+        305.13,
+        396.66900000000004
+      ]
+    },
+    "both_posts": {
+      "instances": [
+        "L-post",
+        "R-post"
+      ],
+      "volume_mm3": 540000000.0,
+      "center_mm": [
+        0.0,
+        200.0,
+        1500.0
+      ],
+      "mass_kg_at_350_500_650": [
+        189.0,
+        270.0,
+        351.0
+      ]
+    },
+    "lintel": {
+      "instances": [
+        "lintel"
+      ],
+      "volume_mm3": 775710000.0,
+      "center_mm": [
+        -4.66856008158589e-15,
+        200.0,
+        3195.0
+      ],
+      "mass_kg_at_350_500_650": [
+        271.4985,
+        387.855,
+        504.2115
+      ]
+    },
+    "all_metal_hardware": {
+      "instances": [
+        "L-bearing-0",
+        "L-pin-0",
+        "L-bearing-1",
+        "L-pin-1",
+        "R-bearing-0",
+        "R-pin-0",
+        "R-bearing-1",
+        "R-pin-1"
+      ],
+      "volume_mm3": 4226977.603350539,
+      "center_mm": [
+        0.0,
+        199.99999999999997,
+        1296.7974107239463
+      ]
+    },
+    "both_feet": {
+      "instances": [
+        "L-foot",
+        "R-foot"
+      ],
+      "volume_mm3": 63480000.0,
+      "center_mm": [
+        0.0,
+        200.0,
+        -75.0
+      ]
+    },
+    "both_temporary_bases": {
+      "instances": [
+        "L-base",
+        "R-base"
+      ],
+      "volume_mm3": 207360000.0,
+      "center_mm": [
+        0.0,
+        200.0,
+        -250.0
+      ]
+    },
+    "all_timber": {
+      "instances": [
+        "L-B01",
+        "L-B02",
+        "L-B03",
+        "L-B04",
+        "L-B05",
+        "L-B06",
+        "L-R01",
+        "L-R02",
+        "R-B01",
+        "R-B02",
+        "R-B03",
+        "R-B04",
+        "R-B05",
+        "R-B06",
+        "R-R01",
+        "R-R02",
+        "L-post",
+        "R-post",
+        "lintel"
+      ],
+      "volume_mm3": 2536230000.0,
+      "center_mm": [
+        -1.4278865642654613e-15,
+        144.98716599046617,
+        1985.314758519535
+      ],
+      "mass_kg_at_350_500_650": [
+        887.6805,
+        1268.115,
+        1648.5495
+      ]
+    }
+  },
+  "contacts": {
+    "L-post/L-foot": {
+      "area_mm2": 90000.0,
+      "min_separation_mm": 0.0
+    },
+    "L-foot/L-base": {
+      "area_mm2": 211600.0,
+      "min_separation_mm": 0.0
+    },
+    "L-bearing-0/L-post": {
+      "area_mm2": 2800.0,
+      "min_separation_mm": 0.0
+    },
+    "L-bearing-1/L-post": {
+      "area_mm2": 2800.0,
+      "min_separation_mm": 0.0
+    },
+    "L-pin-0/L-bearing-0": {
+      "area_mm2": 0.0,
+      "min_separation_mm": 1.9999999999998752
+    },
+    "L-pin-1/L-bearing-1": {
+      "area_mm2": 0.0,
+      "min_separation_mm": 1.9999999999998248
+    },
+    "L-post/lintel": {
+      "area_mm2": 90000.0,
+      "min_separation_mm": 0.0
+    },
+    "L-base/nominal_plane": {
+      "max_area_mm2": 518400.0,
+      "z_mm": -350.0,
+      "caution": "potential geometry only, not terrain contact"
+    },
+    "R-post/R-foot": {
+      "area_mm2": 90000.0,
+      "min_separation_mm": 0.0
+    },
+    "R-foot/R-base": {
+      "area_mm2": 211600.0,
+      "min_separation_mm": 0.0
+    },
+    "R-bearing-0/R-post": {
+      "area_mm2": 2800.0,
+      "min_separation_mm": 0.0
+    },
+    "R-bearing-1/R-post": {
+      "area_mm2": 2800.0,
+      "min_separation_mm": 0.0
+    },
+    "R-pin-0/R-bearing-0": {
+      "area_mm2": 0.0,
+      "min_separation_mm": 1.9999999999998543
+    },
+    "R-pin-1/R-bearing-1": {
+      "area_mm2": 0.0,
+      "min_separation_mm": 1.9999999999998197
+    },
+    "R-post/lintel": {
+      "area_mm2": 90000.0,
+      "min_separation_mm": 0.0
+    },
+    "R-base/nominal_plane": {
+      "max_area_mm2": 518400.0,
+      "z_mm": -350.0,
+      "caution": "potential geometry only, not terrain contact"
+    }
+  },
+  "illustrative_symmetric_only": [
+    {
+      "timber_density_kg_m3": 350,
+      "mass_kg": 887.6805,
+      "symmetric_reaction_kN_each": 4.3525859876625,
+      "average_kPa_if_full_contact_each": {
+        "post_foot": 48.36206652958333,
+        "foot_base": 20.569877068348298,
+        "base_nominal_plane": 8.39619210583044
+      }
+    },
+    {
+      "timber_density_kg_m3": 500,
+      "mass_kg": 1268.115,
+      "symmetric_reaction_kN_each": 6.217979982375,
+      "average_kPa_if_full_contact_each": {
+        "post_foot": 69.08866647083335,
+        "foot_base": 29.385538669068996,
+        "base_nominal_plane": 11.994560151186342
+      }
+    },
+    {
+      "timber_density_kg_m3": 650,
+      "mass_kg": 1648.5495,
+      "symmetric_reaction_kN_each": 8.0833739770875,
+      "average_kPa_if_full_contact_each": {
+        "post_foot": 89.81526641208333,
+        "foot_base": 38.201200269789695,
+        "base_nominal_plane": 15.592928196542246
+      }
+    }
+  ],
+  "leaf": [
+    {
+      "side": "L",
+      "pivot_xy_mm": [
+        -1800,
+        200
+      ],
+      "center_from_axis_mm": [
+        948.9288172254448,
+        -114.31619309802379,
+        1431.2107953986824
+      ],
+      "horizontal_offset_mm": 955.7897740430718,
+      "illustrative_gravity_bending_kNm_at_350_500_650": [
+        2.002008902373434,
+        2.860012717676335,
+        3.7180165329792354
+      ],
+      "ideal_1700_mm_bearing_pair_kN_at_350_500_650": [
+        1.177652295513785,
+        1.68236042216255,
+        2.187068548811315
+      ]
+    },
+    {
+      "side": "R",
+      "pivot_xy_mm": [
+        1800,
+        200
+      ],
+      "center_from_axis_mm": [
+        -948.9288172254448,
+        -114.31619309802379,
+        1431.2107953986824
+      ],
+      "horizontal_offset_mm": 955.7897740430718,
+      "illustrative_gravity_bending_kNm_at_350_500_650": [
+        2.002008902373434,
+        2.860012717676335,
+        3.7180165329792354
+      ],
+      "ideal_1700_mm_bearing_pair_kN_at_350_500_650": [
+        1.177652295513785,
+        1.68236042216255,
+        2.187068548811315
+      ]
+    }
+  ],
+  "hardware_at_7850_kg_m3": 33.18177418630173
+}

@@ -1,0 +1,15 @@
+{
+  "work": "Work Cloud",
+  "version": "4.3.2",
+  "fixed_gate_meshes": 31,
+  "gate_pose": "D4200 both from pinned stage4a catalog (no continuous movement checked)",
+  "fixed_fence_meshes": 14,
+  "blend_meshes_on_readback": 113,
+  "glb_meshes_on_readback": 113,
+  "images": [
+    "01-West-quarter-oblique.jpg",
+    "02-West-tower-frame.jpg",
+    "03-West-gate-to-tower-eye.jpg",
+    "04-West-tower-foundation.jpg"
+  ]
+}

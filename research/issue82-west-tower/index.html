@@ -1,0 +1,9 @@
+<!doctype html><html lang=ja><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>山中城｜西櫓と西の丸の参考景観</title><link rel=stylesheet href="./tower.css"><script type="importmap">{"imports":{"three":"../three/build/three.module.js","three/addons/":"../three/examples/jsm/"}}</script><script type=module src="./tower.mjs"></script>
+<main><header><div class=kicker>山中城 / 西の丸・隔離試作</div><h1>西櫓と段差のある地盤</h1><p>発掘で知られる西櫓の掘立柱建物と、現在の地形から組んだ参考景観を区別して観察します。元西櫓の礎石建物ではありません。</p><a href="../index.html">固定した西木戸口の比較展示へ</a></header>
+<nav aria-label="観察地点"><button data-camera=overview>西の丸俯瞰</button><button data-camera=tower>西櫓の外観</button><button data-camera=base>基礎・床下</button><button data-camera=walk>西木戸口側</button><button data-camera=entry>入口候補</button></nav>
+<section class=layout><div class=visual><div id=canvas aria-label="西櫓3D比較"></div><p id=status role=status>資産照合中</p></div><aside>
+<label>基礎比較<select id=foundation></select></label><label>地表の基準<select id=ground><option value=C>推定C（配置検討）</option><option value=A>現況DEM（別レイヤー）</option></select></label>
+<label><input type=checkbox id=timber checked>木架構・小屋組</label><label><input type=checkbox id=roof checked>屋根・壁の外形参考</label><label><input type=checkbox id=route checked>参考連絡線（通行未確認）</label><label><input type=checkbox id=range checked>文献記載の外接範囲・位置の参考</label>
+<dl id=stats></dl><p class=warning>第12・13便の固定試作は未正式供給です。地盤・実物強度・現地配置・史実は確定していません。</p></aside></section>
+<section class=compare><h2>造成断面と比較</h2><div id=profile></div><table aria-label="基礎比較"><thead><tr><th>方式</th><th>切土 m³</th><th>盛土 m³</th><th>改変 m²</th></tr></thead><tbody id=table></tbody></table></section>
+<footer>暫定完成した西木戸口の正本は無変更。新配置・新通路は正式限定受入HOLD。</footer></main>

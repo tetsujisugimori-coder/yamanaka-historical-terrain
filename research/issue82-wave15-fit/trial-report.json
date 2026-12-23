@@ -1,0 +1,83 @@
+{
+  "base": {
+    "head": "4d0aedaa66f4052ee6a1598e28a1e34d83689fa3",
+    "tree": "144ec25dd21add6252e047af880859a34b4ae6bf",
+    "placement_sha256": "46b98a918916bce1ce14aa3aa8c21e5860bfc6279fd70db406a57140d53f2861",
+    "old_CAD_sha256": "077c67e4ee6439886247fbd7d94acd2ed590f66f21c396d665eddd56e1f6fc15"
+  },
+  "supply": {
+    "head": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+    "tree": "1083fca313c022a44be1774faff0ae3fd6754a31",
+    "ticket": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/72#issuecomment-7438785238",
+    "assembly": "TIMBER-COVER-BAY-D",
+    "source_hashes": {
+      "cad": {
+        "path": "cover-one.FCStd",
+        "sha256": "4809d64adb7a1fe2d4162a896d675ee7a60cb3575645e795a529b1988e17e2e0"
+      },
+      "step": {
+        "path": "cover-one.step",
+        "sha256": "bac7488d12d99dedde33401d5959acd83a3c2cb8b716eb6a8f5d11f8619b1c22"
+      },
+      "blender": {
+        "path": "cover-one.blend",
+        "sha256": "fc55275f19db1a86dfa7d8f7bfbf6cd507c8b6de67bf3a00344e69bfd0dc6cca"
+      },
+      "glb": {
+        "path": "cover-one.glb",
+        "sha256": "49e333a4fec00d8f7e21549049d9cd39e44da69577a6d1684dc4dd16d65c4c8f"
+      }
+    }
+  },
+  "retained_actual": 39,
+  "added_formal_supply": 23,
+  "reused_provisional": 25,
+  "removed_from_new_scene": "old visual roof shell (old package is not modified)",
+  "solids": 87,
+  "all_pairs": 3741,
+  "candidate_pairs": 281,
+  "unintended_positive_intersections": [],
+  "zero_gap_support_members_mm": {
+    "Post_SW": 0.0,
+    "Post_SE": 1.4551915228366852e-11,
+    "Post_NW": 0.0,
+    "Post_NE": 1.4551915228366852e-11,
+    "Pier_W": 0.0,
+    "Pier_E": 1.4551915228366852e-11
+  },
+  "last_tread_to_deck_gap_mm": 4.548382912635129e-11,
+  "site": "P0",
+  "scheme": "F4 on inferred C",
+  "model_east_north_m": [
+    -131.0,
+    7.0
+  ],
+  "rotation_deg": 0,
+  "model_column_span_m": 2.1,
+  "base_height_m": 553.1284008789063,
+  "floor_height_m": 556.4284008789062,
+  "new_ridge_height_m": 559.9364008789063,
+  "overhang_X_mm": [
+    -1590,
+    1590
+  ],
+  "terrain_changed_m3": 0.0,
+  "foundation_provisional": true,
+  "approach_reused": {
+    "length_m": 76.87755519474577,
+    "max_upslope_pct": 18.4814453125,
+    "risers": 19,
+    "riser_m": 0.18066364489103356,
+    "tread_m": 0.32368421052631574
+  },
+  "runtime": {
+    "work": "Work Cloud",
+    "FreeCAD": [
+      "1",
+      "0",
+      "0"
+    ],
+    "OCCT": "7.8.1"
+  },
+  "diagnostic_limits": "Model CAD intersections and seating only. Roof material, local supports and 19 unconnected conceptual treads do not verify structure, fall safety, drainage or a historic entrance. Walls etc not formally supplied. Base terrain is not a measured historic surface."
+}
