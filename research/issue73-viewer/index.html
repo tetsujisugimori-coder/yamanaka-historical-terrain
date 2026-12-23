@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>山中城｜西木戸口 すり合わせ工房</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+<script type="module" src="./viewer.mjs"></script>
+</head>
+<body>
+<main>
+<header><div class="stamp">山中城 / ISSUE #73 / OFFLINE</div><h1>西木戸口 すり合わせ工房</h1><p>門の形と地表の高さを、同じ視点で比べます。</p></header>
+<div class="scope">比較模型のみ　｜　史実・実物強度・連続運動・現地配置は確定していません。</div>
+<section aria-label="比較操作" class="controls">
+<label>模型<select id="model"><option value="C">既存推定C · 4,200 mm</option><option value="D2">D2 · 4,600 mm</option><option selected value="D4200">第7便 D4200 · 4,200 mm</option><option value="fence">第4便 · 木柵と簡易木戸</option><option value="lock">第5便 · 木戸固定機構</option><option value="bay">第6便 · 柱・梁・床の一間架構</option></select></label>
+<label>地形<select id="terrain"><option value="C">推定C地形</option><option value="A">現況A・表示用5 mメッシュ</option><option value="none">地形なし</option></select></label>
+<label>門扉 / 固定機構<select id="pose"></select></label>
+<label>視点<select id="view"><option value="front">正面・西から</option><option value="eye">人間目線・西から</option><option value="side">側面・北から</option><option value="top">俯瞰</option><option value="detail">接地拡大</option></select></label>
+<label>部材<select id="part"><option value="all">組立全体</option></select></label>
+<label class="check"><input id="marks" type="checkbox" checked>接続点・地表下部材</label>
+<label>柵の試し置き（D4200のみ）<select id="fences"><option value="none">なし</option><option value="abutment">柱との水平隙間 50 mm</option><option value="separated">柱との水平隙間 300 mm</option></select></label>
+</section>
+<div id="status" role="status">固定資産を照合しています…</div>
+<div class="visual">
+<div id="viewport" aria-label="選択模型の3D表示"></div>
+<aside><h2 id="title">比較資料</h2><p id="summary"></p><dl id="metrics"></dl><p class="legend"><span>◉</span> 黄：同じ座標に揃う接続点<br><span>●</span> 赤い点：地表より下にある部材下面の標本（検出点のみ）</p><p>ドラッグで回転、ホイールで拡大。別の模型に切り替えても視点選択は共通です。</p></aside>
+</div>
+<footer><p>EPSG:6676 · m · 東/上/南 · 鉛直誇張なし。推定Cの門は固定姿勢。第4〜6便は独立した参考組立であり、西木戸口に接続していません。</p><p id="fixed"></p></footer>
+</main>
+</body>
+</html>

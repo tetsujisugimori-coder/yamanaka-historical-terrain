@@ -1,0 +1,2351 @@
+{
+  "west_gate_motion_bounds": {
+    "D4200": {
+      "box": [
+        -0.3755589383886728,
+        -2.5655588763998423,
+        1.798353091664578,
+        2.5655588763998423
+      ],
+      "sampling_angle_deg": 1.0,
+      "lipschitz_pad_m": 0.015558924083557985
+    },
+    "D2": {
+      "box": [
+        -0.3773017970590736,
+        -2.7673017827539588,
+        1.999821881095077,
+        2.7673017827539588
+      ],
+      "sampling_angle_deg": 1.0,
+      "lipschitz_pad_m": 0.017301782753958665
+    }
+  },
+  "route_deck_and_nominal_buffer_m": 0.75,
+  "exact_ground": "D3 PL triangles clipped per rectangular part or conservative horizontal envelope",
+  "faults": [
+    "1m upward displacement rejected as floating",
+    "centerline position rejected by overlap"
+  ],
+  "results": {
+    "C1": {
+      "0": [
+        {
+          "member": "C1_North_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.042284,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C1_North_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.455154,
+            -0.440569
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.175,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.359441,
+            "D2": 1.157698
+          }
+        },
+        {
+          "member": "C1_North_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.469534,
+            -0.457238
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.375,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.559441,
+            "D2": 2.357698
+          }
+        },
+        {
+          "member": "C1_North_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.483955,
+            -0.47165
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.575,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.759441,
+            "D2": 3.557698
+          }
+        },
+        {
+          "member": "C1_North_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.498343,
+            -0.486047
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.775,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.959441,
+            "D2": 4.757698
+          }
+        },
+        {
+          "member": "C1_North_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.18606,
+            0.686333
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C1_North_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            0.919393,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C1_South_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.315957,
+            -0.303662
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.775,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.959441,
+            "D2": 4.757698
+          }
+        },
+        {
+          "member": "C1_South_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.330354,
+            -0.318049
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.575,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.759441,
+            "D2": 3.557698
+          }
+        },
+        {
+          "member": "C1_South_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.344729,
+            -0.332434
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.375,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.559441,
+            "D2": 2.357698
+          }
+        },
+        {
+          "member": "C1_South_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.358249,
+            -0.34685
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.175,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.359441,
+            "D2": 1.157698
+          }
+        },
+        {
+          "member": "C1_South_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.038444,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C1_South_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.326154,
+            0.686333
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C1_South_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.059487,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        }
+      ]
+    },
+    "C2": {
+      "0": [
+        {
+          "member": "C2_North_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.042284,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C2_North_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.455154,
+            -0.440569
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.175,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.359441,
+            "D2": 1.157698
+          }
+        },
+        {
+          "member": "C2_North_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.469534,
+            -0.457238
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.375,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.559441,
+            "D2": 2.357698
+          }
+        },
+        {
+          "member": "C2_North_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.483955,
+            -0.47165
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.575,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.759441,
+            "D2": 3.557698
+          }
+        },
+        {
+          "member": "C2_North_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.498343,
+            -0.486047
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.775,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.959441,
+            "D2": 4.757698
+          }
+        },
+        {
+          "member": "C2_North_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.18606,
+            0.686333
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C2_North_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            0.919393,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C2_South_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.315957,
+            -0.303662
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.775,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.959441,
+            "D2": 4.757698
+          }
+        },
+        {
+          "member": "C2_South_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.330354,
+            -0.318049
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.575,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.759441,
+            "D2": 3.557698
+          }
+        },
+        {
+          "member": "C2_South_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.344729,
+            -0.332434
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.375,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.559441,
+            "D2": 2.357698
+          }
+        },
+        {
+          "member": "C2_South_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.358249,
+            -0.34685
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.175,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.359441,
+            "D2": 1.157698
+          }
+        },
+        {
+          "member": "C2_South_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.038444,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C2_South_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.326154,
+            0.686333
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C2_South_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.059487,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.975,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.159441,
+            "D2": 0.0
+          }
+        },
+        {
+          "member": "C2_Extra_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.07762,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.259061,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 5.855504,
+            "D2": 5.733693
+          }
+        },
+        {
+          "member": "C2_Extra_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.306454,
+            -0.294159
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.431848,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.956638,
+            "D2": 4.812563
+          }
+        },
+        {
+          "member": "C2_Extra_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.390463,
+            -0.378167
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.375,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.210654,
+            "D2": 4.04058
+          }
+        },
+        {
+          "member": "C2_Extra_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.474464,
+            -0.462159
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.375,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.710923,
+            "D2": 3.517358
+          }
+        },
+        {
+          "member": "C2_Extra_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.558473,
+            -0.546168
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.375,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.559441,
+            "D2": 3.357698
+          }
+        },
+        {
+          "member": "C2_Extra_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.134664,
+            0.687161
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.290824,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.709441,
+            "D2": 3.507698
+          }
+        },
+        {
+          "member": "C2_Extra_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            0.867997,
+            1.420494
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.290824,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.709441,
+            "D2": 3.507698
+          }
+        }
+      ]
+    },
+    "C3": {
+      "0": [
+        {
+          "member": "C3_North_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.01733,
+            -0.005002
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.199577,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.384018,
+            "D2": 1.182276
+          }
+        },
+        {
+          "member": "C3_North_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.016898,
+            -0.006204
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.381347,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.565788,
+            "D2": 2.364045
+          }
+        },
+        {
+          "member": "C3_North_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.01652,
+            -0.005818
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.563116,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.747557,
+            "D2": 3.545814
+          }
+        },
+        {
+          "member": "C3_North_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.01611,
+            -0.0054
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.744885,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.931419,
+            "D2": 4.729713
+          }
+        },
+        {
+          "member": "C3_North_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.015702,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 7.926654,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 6.121227,
+            "D2": 5.919726
+          }
+        },
+        {
+          "member": "C3_North_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.666966,
+            0.675679
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.225625,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.410066,
+            "D2": 1.208323
+          }
+        },
+        {
+          "member": "C3_North_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.400299,
+            1.409012
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.225625,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.410066,
+            "D2": 1.208323
+          }
+        },
+        {
+          "member": "C3_South_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.03063,
+            -0.019132
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 7.459616,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 5.644057,
+            "D2": 5.442314
+          }
+        },
+        {
+          "member": "C3_South_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.037623,
+            -0.026133
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.264182,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.448623,
+            "D2": 4.246881
+          }
+        },
+        {
+          "member": "C3_South_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.044663,
+            -0.033173
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.068749,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.25319,
+            "D2": 3.051447
+          }
+        },
+        {
+          "member": "C3_South_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.051683,
+            -0.040191
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.873315,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.057756,
+            "D2": 1.856013
+          }
+        },
+        {
+          "member": "C3_South_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.026592,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.677882,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.862461,
+            "D2": 0.660722
+          }
+        },
+        {
+          "member": "C3_South_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.629034,
+            0.679466
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.669253,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.853694,
+            "D2": 0.651951
+          }
+        },
+        {
+          "member": "C3_South_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.362367,
+            1.412799
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.669253,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.853694,
+            "D2": 0.651951
+          }
+        }
+      ]
+    },
+    "D1": {
+      "0": [
+        {
+          "member": "D1_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.019014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.045205,
+            "D2": 31.856481
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.153055,
+            -0.130487
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.78985,
+            "D2": 30.602284
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.046945,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.78985,
+            "D2": 30.602284
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            -0.032532,
+            0.078747
+          ],
+          "corridor_overlap_m2": 0.0504,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.962595,
+            "D2": 30.775056
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.077549,
+            0.07981
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.000873,
+            "D2": 31.81234
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.403196,
+            1.436707
+          ],
+          "corridor_overlap_m2": 0.04454999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.009644,
+            "D2": 31.820715
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.233908,
+            1.28876
+          ],
+          "corridor_overlap_m2": 0.04454999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.47463,
+            "D2": 30.287116
+          }
+        }
+      ],
+      "45": [
+        {
+          "member": "D1_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.019014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.045205,
+            "D2": 31.856481
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.153055,
+            -0.130487
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.78985,
+            "D2": 30.602284
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.046945,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.78985,
+            "D2": 30.602284
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.003525,
+            0.098616
+          ],
+          "corridor_overlap_m2": 0.65197136,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 31.274353,
+            "D2": 31.086538
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.077549,
+            0.07981
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.000873,
+            "D2": 31.81234
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.403196,
+            1.436707
+          ],
+          "corridor_overlap_m2": 0.04454999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.009644,
+            "D2": 31.820715
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.233908,
+            1.28876
+          ],
+          "corridor_overlap_m2": 0.04454999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.47463,
+            "D2": 30.287116
+          }
+        }
+      ],
+      "90": [
+        {
+          "member": "D1_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.019014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.045205,
+            "D2": 31.856481
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.153055,
+            -0.130487
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.78985,
+            "D2": 30.602284
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.046945,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.78985,
+            "D2": 30.602284
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.079011,
+            0.139327
+          ],
+          "corridor_overlap_m2": 0.04278735,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.021499,
+            "D2": 31.833011
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.077549,
+            0.07981
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.000873,
+            "D2": 31.81234
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.403196,
+            1.436707
+          ],
+          "corridor_overlap_m2": 0.04454999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 32.009644,
+            "D2": 31.820715
+          }
+        },
+        {
+          "member": "D1_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.233908,
+            1.28876
+          ],
+          "corridor_overlap_m2": 0.04454999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 30.47463,
+            "D2": 30.287116
+          }
+        }
+      ]
+    },
+    "D2": {
+      "0": [
+        {
+          "member": "D2_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.005,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.005,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.195,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.095,
+            0.095
+          ],
+          "corridor_overlap_m2": 0.0504,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.744441,
+            "D2": 2.742698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.095,
+            0.095
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.732441,
+            "D2": 2.730698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.356804,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.570441,
+            "D2": 2.568698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.356492,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.570441,
+            "D2": 2.568698
+          }
+        }
+      ],
+      "45": [
+        {
+          "member": "D2_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.005,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.005,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.195,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.094832,
+            0.095
+          ],
+          "corridor_overlap_m2": 0.67861248,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.754341,
+            "D2": 2.752598
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.095,
+            0.095
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.732441,
+            "D2": 2.730698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.356804,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.570441,
+            "D2": 2.568698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.356492,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.570441,
+            "D2": 2.568698
+          }
+        }
+      ],
+      "90": [
+        {
+          "member": "D2_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.005,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.005,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.195,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.669441,
+            "D2": 2.667698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.094279,
+            0.133333
+          ],
+          "corridor_overlap_m2": 0.05039995,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.758441,
+            "D2": 2.756698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.095,
+            0.095
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.732441,
+            "D2": 2.730698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.356804,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.570441,
+            "D2": 2.568698
+          }
+        },
+        {
+          "member": "D2_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.356492,
+            1.419667
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.570441,
+            "D2": 2.568698
+          }
+        }
+      ]
+    },
+    "D3": {
+      "0": [
+        {
+          "member": "D3_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.177,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.080375,
+            0.09131
+          ],
+          "corridor_overlap_m2": 0.0504,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.506647,
+            "D2": 1.305178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.087755,
+            0.089195
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.539647,
+            "D2": 1.338178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.406212,
+            1.417417
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.626647,
+            "D2": 1.425178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.406212,
+            1.417417
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.626647,
+            "D2": 1.425178
+          }
+        }
+      ],
+      "45": [
+        {
+          "member": "D3_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.177,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.08082,
+            0.126319
+          ],
+          "corridor_overlap_m2": 0.67861248,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.717968,
+            "D2": 0.516499
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.087755,
+            0.089195
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.539647,
+            "D2": 1.338178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.406212,
+            1.417417
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.626647,
+            "D2": 1.425178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.406212,
+            1.417417
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.626647,
+            "D2": 1.425178
+          }
+        }
+      ],
+      "90": [
+        {
+          "member": "D3_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.014,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.177,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.22500001,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.476647,
+            "D2": 1.275178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.089105,
+            0.14018
+          ],
+          "corridor_overlap_m2": 0.05039995,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.417647,
+            "D2": 0.216178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.087755,
+            0.089195
+          ],
+          "corridor_overlap_m2": 0.000576,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.539647,
+            "D2": 1.338178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.406212,
+            1.417417
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.626647,
+            "D2": 1.425178
+          }
+        },
+        {
+          "member": "D3_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.406212,
+            1.417417
+          ],
+          "corridor_overlap_m2": 0.01485,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.626647,
+            "D2": 1.425178
+          }
+        }
+      ]
+    },
+    "D4": {
+      "0": [
+        {
+          "member": "D4_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.032107,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.021605,
+            "D2": 0.941159
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.134582,
+            -0.122277
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.043078,
+            "D2": 1.863214
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.065418,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.021605,
+            "D2": 0.941159
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            -0.027456,
+            0.065962
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.524,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.204751,
+            "D2": 1.096761
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.062705,
+            0.067242
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.498,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.179838,
+            "D2": 1.074249
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.38657,
+            1.445788
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.821416,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.279547,
+            1.291888
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.00147,
+            "D2": 1.817587
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_001",
+          "lowest_minus_ground_m": [
+            0.080765,
+            0.092397
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_002",
+          "lowest_minus_ground_m": [
+            0.068404,
+            0.077404
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 0.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_003",
+          "lowest_minus_ground_m": [
+            0.058654,
+            0.067654
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_004",
+          "lowest_minus_ground_m": [
+            0.076654,
+            0.085654
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 0.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_005",
+          "lowest_minus_ground_m": [
+            0.021122,
+            0.045212
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.85,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.9001,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.707106,
+            0.776988
+          ],
+          "corridor_overlap_m2": 0.14849999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.800441,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.44044,
+            1.510321
+          ],
+          "corridor_overlap_m2": 0.14849999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.800441,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.139993,
+            -0.127688
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.455131,
+            "D2": 2.267927
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.154361,
+            -0.142056
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.598656,
+            "D2": 3.403229
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.168765,
+            -0.156469
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.5,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.770009,
+            "D2": 4.5717
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.183174,
+            -0.170878
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 7.7,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 5.952784,
+            "D2": 5.753166
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.197586,
+            -0.185281
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 8.9,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 7.141309,
+            "D2": 6.940994
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.486817,
+            0.553144
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.420615,
+            "D2": 2.230594
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.22015,
+            1.286477
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.420615,
+            "D2": 2.230594
+          }
+        }
+      ],
+      "45": [
+        {
+          "member": "D4_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.032107,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.021605,
+            "D2": 0.941159
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.134582,
+            -0.122277
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.043078,
+            "D2": 1.863214
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.065418,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.021605,
+            "D2": 0.941159
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            -0.022769,
+            0.118406
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.48808,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.192145,
+            "D2": 1.089555
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.062705,
+            0.067242
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.498,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.179838,
+            "D2": 1.074249
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.38657,
+            1.445788
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.821416,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.279547,
+            1.291888
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.00147,
+            "D2": 1.817587
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_001",
+          "lowest_minus_ground_m": [
+            0.080765,
+            0.092397
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_002",
+          "lowest_minus_ground_m": [
+            0.068404,
+            0.077404
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 0.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_003",
+          "lowest_minus_ground_m": [
+            0.058654,
+            0.067654
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_004",
+          "lowest_minus_ground_m": [
+            0.076654,
+            0.085654
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 0.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_005",
+          "lowest_minus_ground_m": [
+            0.021122,
+            0.045212
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.85,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.9001,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.707106,
+            0.776988
+          ],
+          "corridor_overlap_m2": 0.14849999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.800441,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.44044,
+            1.510321
+          ],
+          "corridor_overlap_m2": 0.14849999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.800441,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.139993,
+            -0.127688
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.455131,
+            "D2": 2.267927
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.154361,
+            -0.142056
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.598656,
+            "D2": 3.403229
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.168765,
+            -0.156469
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.5,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.770009,
+            "D2": 4.5717
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.183174,
+            -0.170878
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 7.7,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 5.952784,
+            "D2": 5.753166
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.197586,
+            -0.185281
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 8.9,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 7.141309,
+            "D2": 6.940994
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.486817,
+            0.553144
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.420615,
+            "D2": 2.230594
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.22015,
+            1.286477
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.420615,
+            "D2": 2.230594
+          }
+        }
+      ],
+      "90": [
+        {
+          "member": "D4_SimpleGate_GATE_Post_Left",
+          "lowest_minus_ground_m": [
+            -0.032107,
+            -0.005
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.021605,
+            "D2": 0.941159
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Post_Right",
+          "lowest_minus_ground_m": [
+            -0.134582,
+            -0.122277
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.043078,
+            "D2": 1.863214
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Beam",
+          "lowest_minus_ground_m": [
+            2.065418,
+            2.195
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.021605,
+            "D2": 0.941159
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Door",
+          "lowest_minus_ground_m": [
+            0.065832,
+            0.139158
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.465,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.182704,
+            "D2": 1.083516
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Axis",
+          "lowest_minus_ground_m": [
+            0.062705,
+            0.067242
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.498,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 1.179838,
+            "D2": 1.074249
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Connector_Left",
+          "lowest_minus_ground_m": [
+            1.38657,
+            1.445788
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 2.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.821416,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_SimpleGate_GATE_Connector_Right",
+          "lowest_minus_ground_m": [
+            1.279547,
+            1.291888
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 3.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.00147,
+            "D2": 1.817587
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_001",
+          "lowest_minus_ground_m": [
+            0.080765,
+            0.092397
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_002",
+          "lowest_minus_ground_m": [
+            0.068404,
+            0.077404
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 0.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_003",
+          "lowest_minus_ground_m": [
+            0.058654,
+            0.067654
+          ],
+          "corridor_overlap_m2": 0.0225,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_004",
+          "lowest_minus_ground_m": [
+            0.076654,
+            0.085654
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 0.65,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.899441,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Post_005",
+          "lowest_minus_ground_m": [
+            0.021122,
+            0.045212
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 1.85,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.9001,
+            "D2": 0.897698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.707106,
+            0.776988
+          ],
+          "corridor_overlap_m2": 0.14849999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.800441,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_Fence_1_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.44044,
+            1.510321
+          ],
+          "corridor_overlap_m2": 0.14849999,
+          "corridor_plan_separation_m": 0.0,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 0.800441,
+            "D2": 0.798698
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_001",
+          "lowest_minus_ground_m": [
+            -0.139993,
+            -0.127688
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.455131,
+            "D2": 2.267927
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_002",
+          "lowest_minus_ground_m": [
+            -0.154361,
+            -0.142056
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 5.3,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 3.598656,
+            "D2": 3.403229
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_003",
+          "lowest_minus_ground_m": [
+            -0.168765,
+            -0.156469
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 6.5,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 4.770009,
+            "D2": 4.5717
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_004",
+          "lowest_minus_ground_m": [
+            -0.183174,
+            -0.170878
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 7.7,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 5.952784,
+            "D2": 5.753166
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Post_005",
+          "lowest_minus_ground_m": [
+            -0.197586,
+            -0.185281
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 8.9,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 7.141309,
+            "D2": 6.940994
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Rail_001",
+          "lowest_minus_ground_m": [
+            0.486817,
+            0.553144
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.420615,
+            "D2": 2.230594
+          }
+        },
+        {
+          "member": "D4_Fence_2_U01_Rail_002",
+          "lowest_minus_ground_m": [
+            1.22015,
+            1.286477
+          ],
+          "corridor_overlap_m2": 0.0,
+          "corridor_plan_separation_m": 4.1,
+          "main_gate_conservative_plan_separation_m": {
+            "D4200": 2.420615,
+            "D2": 2.230594
+          }
+        }
+      ]
+    }
+  }
+}
