@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {castle,castleTree} from './geometry.mjs';
+const c=resolve(process.env.D2_CASTLE_REPO??'c');
+const git=r=>execFileSync('git',['-C',c,'rev-parse',r],{encoding:'utf8'}).trim();
+if(git('HEAD')!==castle||git('HEAD^{tree}')!==castleTree)throw Error('Unexpected Castle checkout');
+const module=await import(pathToFileURL(resolve(c,'assembly/stage4b-wave3/poses.mjs')));
+const read=p=>JSON.parse(readFileSync(resolve(c,'assembly',p+'.json')));
+const input=[read('stage4b-wave3/catalog'),read('stage4b-wave3/design'),{d1:read('stage4b-wave2/design'),left:read('stage4b/example')}];
+console.log(JSON.stringify(Object.fromEntries(['closed','left','right','both'].map(p=>[p,module.modelPose(...input,p)]))));
