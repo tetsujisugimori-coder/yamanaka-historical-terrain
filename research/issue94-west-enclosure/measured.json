@@ -1,0 +1,116 @@
+{
+  "model": "Issue94 / research-only",
+  "ground_change": {
+    "cut_m3": 0,
+    "fill_m3": 0,
+    "graded_area_m2": 0,
+    "scope": "No earthworks in this candidate; not a statement of historical volumes."
+  },
+  "C_access_mode": "observation-stations-only",
+  "not_historic_route": true,
+  "station_E_N_A_C": {
+    "west_gate_candidate": [
+      -191,
+      -35,
+      545.1840087890625,
+      548.6599731445312
+    ],
+    "tower_lower_threshold_candidate": [
+      -131,
+      5.86,
+      552.2934475097657,
+      553.0703381347656
+    ],
+    "earth_bridge_west": [
+      -91,
+      -29,
+      565.8319824218751,
+      559.7243041992188
+    ],
+    "earth_bridge_east": [
+      -81,
+      -29,
+      571.2540161132813,
+      564.6774291992188
+    ],
+    "lookout_entry_interior": [
+      -73,
+      -27,
+      571.7100219726562,
+      568.446044921875
+    ],
+    "nishinomaru_bailey": [
+      -20,
+      5,
+      575.2999877929688,
+      575.1900024414062
+    ]
+  },
+  "routes": {
+    "west_gate_to_tower_comparison": {
+      "distance_m": 72.592,
+      "sample_count": 292,
+      "support": "PASS",
+      "max_abs_grade_pct": 203.635,
+      "multilevel_review": "REQUIRED",
+      "safe_walk": "NOT_TESTED"
+    },
+    "tower_to_bridge_comparison": {
+      "distance_m": 53.059,
+      "sample_count": 214,
+      "support": "PASS",
+      "max_abs_grade_pct": 83.79,
+      "multilevel_review": "REQUIRED",
+      "safe_walk": "NOT_TESTED"
+    },
+    "bridge_local_comparison": {
+      "distance_m": 18.246,
+      "sample_count": 74,
+      "support": "PASS",
+      "max_abs_grade_pct": 54.217,
+      "multilevel_review": "REQUIRED",
+      "safe_walk": "NOT_TESTED"
+    },
+    "inner_to_bailey_comparison": {
+      "distance_m": 61.911,
+      "sample_count": 249,
+      "support": "PASS",
+      "max_abs_grade_pct": 171.22,
+      "multilevel_review": "REQUIRED",
+      "safe_walk": "NOT_TESTED"
+    }
+  },
+  "seams": {
+    "phase3b -> phase3i-inner": {
+      "shared_sample_count": 293,
+      "tested": 293,
+      "maximum_height_divergence_m": 3.1e-05
+    },
+    "phase3i-inner -> phase3i": {
+      "shared_sample_count": 293,
+      "tested": 293,
+      "maximum_height_divergence_m": 0.0
+    }
+  },
+  "source_sha256": {
+    "castle": "85ecb2cc61e1279dc11bcb5a1fdedeec3fc22c406cbdc163500ed8378949171d",
+    "phase3b": "894f76faa3b601bbfb65ec1f153de972f62c3b502135ac9e46e51bdaa4c42a4c",
+    "phase3i": "67efa0217e1e3e41b15ec5aba2508d65e4f73bacff165da9bca67d0dd18b8830",
+    "phase3i-inner": "a02c5a909314af12e094ea65dc30df96887c5b215d3eedf9f0db4b803fdbe83a"
+  },
+  "crs": "EPSG:6676",
+  "origin_EN": [
+    44862.121277226666,
+    -93478.07235405142
+  ],
+  "units": "m",
+  "triangles": {
+    "A__current": 1453,
+    "C__inferred": 240308
+  },
+  "history": {
+    "B": "No new evidenced geometry",
+    "C": "Phase 3i and Phase 3B reference terrain",
+    "D": "display station markers; no inferred water flow shown"
+  }
+}
