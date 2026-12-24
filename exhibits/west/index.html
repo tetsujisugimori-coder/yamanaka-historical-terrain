@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>西木戸口と西櫓｜山中城の参考模型</title>
+<style>
+:root{color-scheme:light;--ink:#26332a;--green:#244a3b;--paper:#f6f2e6}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif;margin:0}
+main,header{max-width:68rem;margin:auto;padding:1rem clamp(.8rem,3vw,2.8rem)}h1{line-height:1.3;margin:.35em 0}h2{margin:.55em 0}
+a{color:#174a3a}small,.minor{color:#4a554c}.label{letter-spacing:.16em;color:#78562a;font-weight:650}
+.controls{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}button{padding:.55rem .8rem;border:1px solid #4e6e50;border-radius:.3rem;background:#fffdf6;color:var(--ink);font:inherit;cursor:pointer}
+button[aria-pressed=true]{color:white;background:var(--green)}button:focus-visible,a:focus-visible{outline:3px solid #a1531a;outline-offset:2px}
+#viewport{position:relative;width:100%;height:clamp(18rem,55vh,35rem);background:#b0c2b1;border-radius:.4rem;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none}.fallback{display:block;width:100%;height:100%;object-fit:contain}.fallback[hidden]{display:none}
+#version{overflow-wrap:anywhere}footer{border-top:1px solid #a8b3a5;margin-top:1.5rem;padding-top:.8rem}[hidden]{display:none!important}
+</style></head><body><header><a href="../../index.html">← 山中城の地形図録へ</a></header>
+<main>
+<p class="label">YAMANAKA / 西ノ丸周辺 / 参考展示</p>
+<h1>西木戸口と西櫓</h1>
+<p>地形に納まる門道と、西櫓へ続く道を、採用した参考模型から見る。配置や当時の姿を確定する展示ではありません。</p>
+<nav class="controls" aria-label="模型"><button data-scene="gate" aria-pressed="true">西木戸口・石張り排水</button><button data-scene="tower" aria-pressed="false">西櫓・下階への進入路</button></nav>
+<h2 id="name">西木戸口</h2><p id="note"></p>
+<div class="controls" aria-label="観察地点"><button data-view="entry" aria-pressed="true">進入路</button><button data-view="detail" aria-pressed="false">要所を拡大</button><button data-view="overview" aria-pressed="false">俯瞰</button></div>
+<div id="viewport" aria-label="3D参考模型"><img id="fallback" class="fallback" alt="同じ参考模型の固定視点画像" hidden></div>
+<p id="status" role="status">固定模型を読み込んでいます…</p>
+<p class="minor">ドラッグで回転、ホイールまたはピンチで拡大。開閉・通行の安全や構造性能を示すものではありません。</p>
+<footer><p>地形：<a href="https://maps.gsi.go.jp/development/ichiran.html#dem">国土地理院・地理院タイル（加工）</a>。旧比較案は研究記録に保存し、この展示には混在させていません。</p><p id="version"></p><p><a id="source">元の審査記録</a></p></footer>
+</main><script type="module" src="./viewer.js"></script></body></html>
