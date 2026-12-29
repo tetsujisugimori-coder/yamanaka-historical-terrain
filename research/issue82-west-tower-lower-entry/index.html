@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山中城・西櫓 下階入口比較</title>
+<style>body{font-family:system-ui,sans-serif;margin:0 auto;padding:1rem;max-width:1100px;background:#f5f2e9;color:#20190f}h1{font-size:clamp(1.4rem,4vw,2.4rem);margin:0}#viewport{position:relative;height:clamp(320px,60vh,660px);background:#c1ccd1;border-radius:8px;overflow:hidden}canvas{display:block;width:100%;height:100%}button{padding:.56rem;margin:.2rem;font-size:1rem}label{display:inline-block;padding:.3rem}p{line-height:1.5}.images{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1rem}img{width:100%}figure{margin:0}.section{margin-top:1rem;max-width:760px}small{display:block;margin:.3rem 0;font-weight:bold}</style>
+<h1>西櫓：外階段と下階入口を比べる</h1><small>山中城・推定地表C／試験配置（史実・現地安全は未確認）</small>
+<div><button data-mode="A">A 外階段（比較）</button><button data-mode="B">B 下階入口（暫定）</button><button data-view="entry">同一視点</button><button data-view="close">入口近接</button><button data-view="above">俯瞰</button><button data-view="seam">通路を見る</button><label><input id="internal" type="checkbox">内部動線の予約（図示）</label></div>
+<p id="status">読み込み中…</p><div id="viewport"></div>
+<details id="fallback" open hidden><summary>固定画像</summary><div class="images"><figure><img src="IMG_A" alt="A案の同じ視点からのレンダー"><figcaption>A 外階段による上階への進入（旧案を保持）</figcaption></figure><figure><img src="IMG_B" alt="B案の同じ視点からのレンダー"><figcaption>B 下階の入口手前（内部の階段・梯子は未供給）</figcaption></figure></div></details>
+<p>入口手前は固定地表を変更せず土道を延ばし、敷居候補まで低い石の取り合いを試作。青点線は階段の形状ではありません。床の開口は未施工・未検証です。</p><div class="section"><img src="IMG_SECTION" alt="入口下部縦断、標高と地表差"></div>
+<script type="module" src="./viewer.mjs"></script></html>

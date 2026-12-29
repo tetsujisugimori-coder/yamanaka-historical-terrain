@@ -1,0 +1,375 @@
+{
+  "selection": "D3",
+  "source": {
+    "id": "T1（南西の現代道路・地図写真読取り）",
+    "point_EN_m": [
+      -36.84173818201816,
+      -49.51147684874013
+    ],
+    "lon_lat_approx": [
+      138.98991465568542,
+      35.15564833704315
+    ],
+    "map_url": "https://cyberjapandata.gsi.go.jp/xyz/std/18/232281/103696.png",
+    "map_scale": "地理院標準地図 Z18。画像読取りの概略点。測量標定、道路縁・境界、通行権、現地安全性はいずれも未確認。",
+    "basis": "地理院の標準地図と空中写真に見える南西の小規模道路（地表の道、高速車道は対象外）への参考接続。撮影時期・道幅・路外境界・利用可否は未確定。位置は図読取り概略。",
+    "photo_url": "https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/18/232281/103696.jpg",
+    "pixel": [
+      94,
+      45
+    ],
+    "comparison_ties": [
+      {
+        "tie": "T1 earlier upstream lip / sensitivity only",
+        "tile": [
+          18,
+          232281,
+          103696
+        ],
+        "pixel": [
+          72,
+          45
+        ],
+        "LonLat": [
+          138.98979663848877,
+          35.15564833704315
+        ],
+        "local_E_N_m": [
+          -47.5939296185461,
+          -49.564409606333356
+        ],
+        "DEM_A1_bilinear_m": 544.6976318359375,
+        "plan_distance_to_P3_m": 58.035460909175235
+      },
+      {
+        "tie": "T1 near bend approximate center",
+        "tile": [
+          18,
+          232281,
+          103696
+        ],
+        "pixel": [
+          79,
+          45
+        ],
+        "LonLat": [
+          138.98983418941498,
+          35.15564833704315
+        ],
+        "local_E_N_m": [
+          -44.17277780629229,
+          -49.54756874855957
+        ],
+        "DEM_A1_bilinear_m": 545.9717407226562,
+        "plan_distance_to_P3_m": 55.82106370912492
+      },
+      {
+        "tie": "T2 south bend track approximate center",
+        "tile": [
+          18,
+          232281,
+          103696
+        ],
+        "pixel": [
+          60,
+          78
+        ],
+        "LonLat": [
+          138.9897322654724,
+          35.155503602242504
+        ],
+        "local_E_N_m": [
+          -53.37973822597269,
+          -65.6492449305515
+        ],
+        "DEM_A1_bilinear_m": 545.7865600585938,
+        "plan_distance_to_P3_m": 74.19882894411339
+      },
+      {
+        "tie": "T3 upper endpoint mapped under canopy / weaker",
+        "tile": [
+          18,
+          232281,
+          103696
+        ],
+        "pixel": [
+          118,
+          29
+        ],
+        "LonLat": [
+          138.99004340171814,
+          35.155718511399265
+        ],
+        "local_E_N_m": [
+          -25.150413325791305,
+          -41.66901560169936
+        ],
+        "DEM_A1_bilinear_m": 544.3419799804688,
+        "plan_distance_to_P3_m": 39.05255200272159
+      },
+      {
+        "tie": "west loop roadway / weak photo concordance",
+        "tile": [
+          18,
+          232280,
+          103695
+        ],
+        "pixel": [
+          137,
+          178
+        ],
+        "LonLat": [
+          138.98877203464508,
+          35.156187800849835
+        ],
+        "local_E_N_m": [
+          -141.2364622577079,
+          9.821295337635092
+        ],
+        "DEM_A1_bilinear_m": 491.6182861328125,
+        "plan_distance_to_P3_m": 132.931334174701
+      },
+      {
+        "tie": "north dashed path / not vehicle roadway",
+        "tile": [
+          18,
+          232281,
+          103694
+        ],
+        "pixel": [
+          70,
+          135
+        ],
+        "LonLat": [
+          138.9897859096527,
+          35.15749916543016
+        ],
+        "local_E_N_m": [
+          -49.58206234234967,
+          155.75007122520765
+        ],
+        "DEM_A1_bilinear_m": 500.0438537597656,
+        "plan_distance_to_P3_m": 166.70261183960775
+      }
+    ],
+    "local_road_side_protection": {
+      "normal_EN": [
+        0.48,
+        -0.877
+      ],
+      "radius_m": 6.0,
+      "limits": "参考半平面のみ。実際の道の用地幅や境界ではない。"
+    },
+    "sampled_1m_DEM_approx_m": 545.386042277814,
+    "verified_road_surface": false
+  },
+  "fixed_R5_HEAD": "efe236279044cca14be31116301c1746377a600e",
+  "fixed_R5_tree": "7a88a9b6a6ef4aaa5240f16f32f5357a55a82d07",
+  "fixed_R5_GLB": {
+    "sha256": "fe04d0ba3c2518457863caea7f55538cec7f0631a5e4b9177f83c2ab3eb2b7ee",
+    "sizeBytes": 2653572
+  },
+  "fixed_R5_surface": {
+    "sha256": "1326490dba871ce036073d42bcb2109b6665184266cf41b38140b9e1cf6672ab",
+    "sizeBytes": 1171296
+  },
+  "models": {
+    "D1": {
+      "start": "T1（南西の現代道路・地図写真読取り）",
+      "title": "直線寄り・階段を許容",
+      "status": "PARTIAL",
+      "length_m": 77.961649556826,
+      "extension_length_m": 59.87243136555774,
+      "total_rise_m": 3.241457723378006,
+      "width_m": 1.5,
+      "outer_treads": 109,
+      "extension_treads": 95,
+      "extension_tread_range_mm": [
+        275.23914868042414,
+        498.3164639699828
+      ],
+      "extension_max_riser_mm": 180.00000000001836,
+      "extension_unintended_vertical_gap_mm": 0.0,
+      "extension_max_ramp_pct": 12.895818277423658,
+      "extension_height_change_m": -0.9374845385562471,
+      "new_work_max_east_m_including_triangle": -7.25,
+      "continuous_new_deck_to_gate_east_west_separation_m": {
+        "D4200": -0.43242828070141903,
+        "D2": -0.6321451729049012
+      },
+      "support_gap_mm_positive_sample": 0.0,
+      "protrusion_mm_positive_sample": 0.0,
+      "model": {
+        "sha256": "271f7c879198a111693449b5a553aa29ed0769a2ee906e85b50ca4814d864a28",
+        "sizeBytes": 12166340
+      },
+      "road_reference_protected_vertices": 3616,
+      "seam_station_m": 59.87243136555774,
+      "soil": {
+        "cut_m3": 26.222182695529252,
+        "fill_m3": 33.17029708030625,
+        "area_m2": 247.109375,
+        "max_cut_m": 1.0235669128363163,
+        "max_fill_m": 1.5415990432383824
+      },
+      "r5_soil_separate": {
+        "cut_m3": 5.213961138544692,
+        "fill_m3": 12.700242447795118,
+        "area_m2": 42.765625,
+        "max_cut_m": 1.0239351019739251,
+        "max_fill_m": 2.016220431327788
+      },
+      "outlet": {
+        "ENH_m": [
+          -11.822787768032157,
+          -5.745895983593035,
+          541.0903272915239
+        ],
+        "invert_gradient_pct": 120.54639018056439,
+        "recipient": "model only"
+      },
+      "upper_landing_m": [
+        0.75,
+        1.5
+      ]
+    },
+    "D2": {
+      "start": "T1（南西の現代道路・地図写真読取り）",
+      "title": "斜面横断・小折れ（階段可）",
+      "status": "PARTIAL",
+      "length_m": 81.5565971742815,
+      "extension_length_m": 63.46737898301324,
+      "total_rise_m": 3.241457723378006,
+      "width_m": 1.5,
+      "outer_treads": 93,
+      "extension_treads": 79,
+      "extension_tread_range_mm": [
+        275.23914868042414,
+        497.25501606766795
+      ],
+      "extension_max_riser_mm": 179.99999796819122,
+      "extension_unintended_vertical_gap_mm": 0.0,
+      "extension_max_ramp_pct": 12.780903384510173,
+      "extension_height_change_m": -0.9374845385562471,
+      "new_work_max_east_m_including_triangle": -7.25,
+      "continuous_new_deck_to_gate_east_west_separation_m": {
+        "D4200": -0.4507285917257404,
+        "D2": -0.6504454839292226
+      },
+      "support_gap_mm_positive_sample": 0.0,
+      "protrusion_mm_positive_sample": 0.0,
+      "model": {
+        "sha256": "e6013a6bf6d1c4de578706af9de5ec6e3cf180a9b46be755e24c0d312f814a00",
+        "sizeBytes": 12169984
+      },
+      "road_reference_protected_vertices": 3616,
+      "seam_station_m": 63.46737898301324,
+      "soil": {
+        "cut_m3": 44.93739269367423,
+        "fill_m3": 23.830568340878802,
+        "area_m2": 262.03125,
+        "max_cut_m": 1.1185028852329735,
+        "max_fill_m": 1.136122618419849
+      },
+      "r5_soil_separate": {
+        "cut_m3": 5.213961138544692,
+        "fill_m3": 12.700242447795118,
+        "area_m2": 42.765625,
+        "max_cut_m": 1.0239351019739251,
+        "max_fill_m": 2.016220431327788
+      },
+      "outlet": {
+        "ENH_m": [
+          -11.822787768032157,
+          -5.745895983593035,
+          541.0903272915239
+        ],
+        "invert_gradient_pct": 120.54639018056439,
+        "recipient": "model only"
+      },
+      "upper_landing_m": [
+        0.75,
+        1.5
+      ]
+    },
+    "D3": {
+      "start": "T1（南西の現代道路・地図写真読取り）",
+      "title": "斜面横断・坂路主体",
+      "status": "PARTIAL",
+      "length_m": 81.5565971742815,
+      "extension_length_m": 63.46737898301324,
+      "total_rise_m": 3.241457723378006,
+      "width_m": 1.5,
+      "outer_treads": 14,
+      "extension_treads": 0,
+      "extension_tread_range_mm": [],
+      "extension_max_riser_mm": 0.0,
+      "extension_unintended_vertical_gap_mm": 0.0,
+      "extension_max_ramp_pct": 15.000000000014186,
+      "extension_height_change_m": -0.9374845385562471,
+      "new_work_max_east_m_including_triangle": -7.25,
+      "continuous_new_deck_to_gate_east_west_separation_m": {
+        "D4200": 0.49476074947773907,
+        "D2": 0.29504385727425686
+      },
+      "support_gap_mm_positive_sample": 0.0,
+      "protrusion_mm_positive_sample": 0.0,
+      "model": {
+        "sha256": "891c238cce865b25c3ed08452099c57d3ec1fbf12b813a185f73c74222200634",
+        "sizeBytes": 12166192
+      },
+      "road_reference_protected_vertices": 3616,
+      "seam_station_m": 63.46737898301324,
+      "soil": {
+        "cut_m3": 51.516923897978906,
+        "fill_m3": 27.51774079520072,
+        "area_m2": 262.03125,
+        "max_cut_m": 2.1239672825322438,
+        "max_fill_m": 1.0909565170092144
+      },
+      "r5_soil_separate": {
+        "cut_m3": 5.213961138544692,
+        "fill_m3": 12.700242447795118,
+        "area_m2": 42.765625,
+        "max_cut_m": 1.0239351019739251,
+        "max_fill_m": 2.016220431327788
+      },
+      "outlet": {
+        "ENH_m": [
+          -11.822787768032157,
+          -5.745895983593035,
+          541.0903272915239
+        ],
+        "invert_gradient_pct": 120.54639018056439,
+        "recipient": "model only"
+      },
+      "upper_landing_m": [
+        0.75,
+        1.5
+      ]
+    }
+  },
+  "geometric_checks": {
+    "mesh_clipped_sections": 154,
+    "intersection_polygons": 17766,
+    "minimum_footprint_coverage": 0.9999999999999957,
+    "max_terrain_over_deck_mm": -11.959188908079899,
+    "max_support_gap_mm": -203.4246575342573,
+    "negatives": [
+      "route_plan_gap",
+      "route_step_25cm",
+      "width_loss",
+      "plan_distance_incorrect",
+      "terrain_center_spike"
+    ],
+    "all_reference_segments": 234,
+    "P3_endpoint_Z_gap_mm": 0.0,
+    "T1_reference_point_Z_difference_mm": -5.595524044110789e-11,
+    "fixed_originals_unchanged": true,
+    "gate_new_work_separation_m": {
+      "D4200": 0.49476074947773907,
+      "D2": 0.29504385727425686
+    },
+    "limits": "One digitized modern road tie point and reference surface only; gate open human AABB prior PR78, no new field clearance/slope safety claim."
+  }
+}

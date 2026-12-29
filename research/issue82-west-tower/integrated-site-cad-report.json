@@ -1,0 +1,57 @@
+{
+  "work": "Work Cloud",
+  "freecad": [
+    "1",
+    "0",
+    "0"
+  ],
+  "datum_absolute_height_m": 548.66,
+  "fcstd_solids": 66,
+  "step_solids": 66,
+  "terrain_grid_triangles": 61600,
+  "terrain_mesh_included_in_step": false,
+  "all_pairs": 2145,
+  "candidate_pairs": 107,
+  "volumetric_overlaps": [],
+  "touch_pairs": 91,
+  "supports": [
+    {
+      "member": "Post_SW",
+      "gap_mm": 0.0,
+      "face_overlap_mm2": 90000.0,
+      "occt_common_area_mm2": 0.0
+    },
+    {
+      "member": "Post_SE",
+      "gap_mm": 1.4551915228366852e-11,
+      "face_overlap_mm2": 90000.0,
+      "occt_common_area_mm2": 0.0
+    },
+    {
+      "member": "Post_NW",
+      "gap_mm": 0.0,
+      "face_overlap_mm2": 89999.99999999972,
+      "occt_common_area_mm2": 0.0
+    },
+    {
+      "member": "Post_NE",
+      "gap_mm": 1.4551915228366852e-11,
+      "face_overlap_mm2": 89999.99999999972,
+      "occt_common_area_mm2": 0.0
+    },
+    {
+      "member": "Pier_W",
+      "gap_mm": 0.0,
+      "face_overlap_mm2": 48400.0,
+      "occt_common_area_mm2": 0.0
+    },
+    {
+      "member": "Pier_E",
+      "gap_mm": 1.4551915228366852e-11,
+      "face_overlap_mm2": 48400.0,
+      "occt_common_area_mm2": 0.0
+    }
+  ],
+  "access_last_tread_floor_contact": true,
+  "access_design_unknowns": "19 geometric treads only; no load path verified, no severe terrain modification measured. Actual entrance, use and safety unverified."
+}

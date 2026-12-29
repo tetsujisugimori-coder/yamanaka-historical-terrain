@@ -1,0 +1,320 @@
+{
+  "basis_head": "e41e1effb08c9db3e3d918a3dec601a4bd69ef01",
+  "basis_tree": "abe11a1be632bf59fc6e760fbeae1661e6314f8f",
+  "basis_terrain": {
+    "sha256": "c172eebe9548f48526271d4db3471c3d90ffa5157617f89c88a40faba8c9a483",
+    "sizeBytes": 12166012
+  },
+  "crs": "EPSG:6676",
+  "origin_ENH": [
+    44671.121277226666,
+    -93513.07235405142,
+    548.66
+  ],
+  "units": "m ENZ internally; FreeCAD modeled local, mm; GLB m, Y-up",
+  "B": {
+    "stone_count": 10,
+    "lining_total_horizontal_m": 1.6980000000000002,
+    "widths_m": [
+      0.135,
+      0.14700000000000002,
+      0.156,
+      0.159,
+      0.17
+    ],
+    "runs": [
+      [
+        "ditch",
+        0.105,
+        0.276
+      ],
+      [
+        "ditch",
+        0.281,
+        0.45200000000000007
+      ],
+      [
+        "ditch",
+        0.457,
+        0.628
+      ],
+      [
+        "ditch",
+        0.633,
+        0.804
+      ],
+      [
+        "outlet",
+        0.065,
+        0.234
+      ],
+      [
+        "outlet",
+        0.239,
+        0.40800000000000003
+      ],
+      [
+        "outlet",
+        0.413,
+        0.582
+      ],
+      [
+        "outlet",
+        0.587,
+        0.756
+      ],
+      [
+        "outlet",
+        0.761,
+        0.93
+      ],
+      [
+        "outlet",
+        0.935,
+        1.104
+      ]
+    ],
+    "support_checks": [
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          32.332093520648364,
+          39.20400278225955
+        ],
+        "top_above_terrain_mm": [
+          -0.6732690527995189,
+          11.9715159503464
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 54,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 1.150529124305769
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          22.346977916553712,
+          50.404084906905844
+        ],
+        "top_above_terrain_mm": [
+          -7.879723680613182,
+          23.181714777481766
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 42,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 1.1809564513986008
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          16.678553526282336,
+          38.41821985285243
+        ],
+        "top_above_terrain_mm": [
+          1.5784616638576665,
+          36.32144647371671
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 55,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 1.2250663024518123
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          7.046001350525799,
+          54.085132436003214
+        ],
+        "top_above_terrain_mm": [
+          -12.471257433980476,
+          35.27322934754107
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 39,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 1.2554936295446457
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          36.999999999999034,
+          37.00000000000081
+        ],
+        "top_above_terrain_mm": [
+          1.9899538482981427,
+          12.9999999999999
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 55,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 2.9762319254607936
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          36.999999999999034,
+          37.00000000000081
+        ],
+        "top_above_terrain_mm": [
+          2.4491739671361756,
+          16.000000000000014
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 55,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 3.1490377054653544
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          36.264124798297104,
+          37.000000000002586
+        ],
+        "top_above_terrain_mm": [
+          1.5307337294592216,
+          9.999999999999787
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 55,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 3.321843485469919
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          36.99999999999726,
+          37.000000000002586
+        ],
+        "top_above_terrain_mm": [
+          1.9899538482963663,
+          12.9999999999999
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 55,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 3.495958257373649
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          36.999999999999034,
+          37.1324026336346
+        ],
+        "top_above_terrain_mm": [
+          2.427784805288269,
+          16.00000000000179
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 55,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 3.6687640373782138
+      },
+      {
+        "samples": 55,
+        "terrain_above_underside_mm": [
+          36.999999999999034,
+          37.000000000002586
+        ],
+        "top_above_terrain_mm": [
+          1.5307337294601098,
+          10.000000000001563
+        ],
+        "positive_embedding_count": 55,
+        "exposed_top_count": 55,
+        "lift_75mm_fault_embedding_count": 0,
+        "min_plan_clearance_to_route_axis_m": 3.8415698173827724
+      }
+    ],
+    "asset": {
+      "sha256": "220a76ba24b3d6a11964ec41f7533b5b217c7aa2358115962846e5d0535cdbee",
+      "sizeBytes": 25272
+    },
+    "distinct_stone_same_run_min_gap_mm": 4.999999999999977,
+    "interpretation": "Reference only; fixed terrain overlaps intended buried portion. No retention on steep slope, hydraulic design or installation claimed."
+  },
+  "C": {
+    "asset": {
+      "sha256": "a251c55ad50711d5202911fdc14d1b2e0672ec99c33e79a985636046721037d5",
+      "sizeBytes": 2732
+    },
+    "design": "Raised sill for comparison only; stalls nominal invert"
+  },
+  "terrain_bytes_changed": 0,
+  "native_terrain_cut_fill_m3": [
+    0,
+    0
+  ],
+  "reentry": "Centerline and route plan separation only. Overflow, cross-flow, real recipient, erosion and actual retention UNKNOWN.",
+  "profile": [
+    {
+      "section": "north_ditch",
+      "length_m": 3.939076430684185,
+      "native": {
+        "max_step_rise_mm": 0.9051055908200212,
+        "positive_step_count_over_0p2mm": 3,
+        "descending_grade_pct": [
+          -45.255279541001016,
+          195.83015441901867
+        ],
+        "samples": 1971
+      },
+      "B": {
+        "max_step_rise_mm": 0.9051055908200212,
+        "positive_step_count_over_0p2mm": 3,
+        "descending_grade_pct": [
+          -45.255279541001016,
+          195.83015441901867
+        ],
+        "samples": 1971
+      },
+      "C": {
+        "max_step_rise_mm": 0.9051055908200212,
+        "positive_step_count_over_0p2mm": 3,
+        "descending_grade_pct": [
+          -45.255279541001016,
+          195.83015441901867
+        ],
+        "samples": 1971
+      },
+      "B_lift_max_mm": 15.971510468308914,
+      "C_lift_max_mm": 0.0,
+      "raw": {}
+    },
+    {
+      "section": "outfall_capped_center_probe",
+      "length_m": 5.600000000000004,
+      "native": {
+        "max_step_rise_mm": 0.0,
+        "positive_step_count_over_0p2mm": 0,
+        "descending_grade_pct": [
+          50.0,
+          127.43852574970116
+        ],
+        "samples": 2802
+      },
+      "B": {
+        "max_step_rise_mm": 0.0,
+        "positive_step_count_over_0p2mm": 0,
+        "descending_grade_pct": [
+          50.0,
+          156.42283305301584
+        ],
+        "samples": 2802
+      },
+      "C": {
+        "max_step_rise_mm": 3.6931743862407274,
+        "positive_step_count_over_0p2mm": 12,
+        "descending_grade_pct": [
+          -184.6587193120362,
+          4104.23016957688
+        ],
+        "samples": 2802
+      },
+      "B_lift_max_mm": 15.971173314088816,
+      "C_lift_max_mm": 80.00000000000185,
+      "raw": {}
+    }
+  ],
+  "full_samples_note": "原計測は私的保全の生成時原票 lining-results.json。GitHubは短い要約のみ。"
+}
