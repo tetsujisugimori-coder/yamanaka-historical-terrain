@@ -1,0 +1,582 @@
+{
+  "schema": "BW-1",
+  "base": {
+    "head": "0f521739fb55ba296b0235914c888af8df6cb314",
+    "tree": "05bb021e8e7dbffc20ad2194eb71fb8bc6e219f1"
+  },
+  "castle_cad_sha256": "3e61a32343b38489131d6f271cfc3d8fea144479ac76cde793c7033e92c7cc79",
+  "source_sha256": {
+    "viewer/west-comparison.json": "15618d5b284a48d5524be8b854b47fa8104dbdc692c9dd036794d39c97985843",
+    "viewer/bridge-r6.json": "c8d1e746498a6b9c78561860f1d2eb4b571111ce404f67b6281a0902bc644dfb",
+    "notes/bd-corridor-screen.json": "8ad128b180fe9af366a9eece0764cb3047277cc828139b80f7c21ac3fc091514"
+  },
+  "facilities": {
+    "y7-westgate": "西木戸口",
+    "y7-tower": "西櫓",
+    "y7-bridge": "本丸西堀架橋",
+    "y7-b1": "B1階段",
+    "y7-drain": "排水経路"
+  },
+  "rows": [
+    {
+      "facility_id": "y7-westgate",
+      "metric": "cut_cut_m3",
+      "label": "切土：切土量",
+      "value": 0.1234558716416359,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "cut_fill_m3",
+      "label": "切土：盛土量",
+      "value": 0.0,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "cut_affected_m2",
+      "label": "切土：影響面積",
+      "value": 2.498046875,
+      "unit": "m²",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "cut_seam",
+      "label": "接合最大段差：切土",
+      "value": 0.13818359375,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "西側D3比較。支持・排水は別判定。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "fill_cut_m3",
+      "label": "盛土：切土量",
+      "value": 0.0,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "fill_fill_m3",
+      "label": "盛土：盛土量",
+      "value": 0.1234558716416359,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "fill_affected_m2",
+      "label": "盛土：影響面積",
+      "value": 2.498046875,
+      "unit": "m²",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "fill_seam",
+      "label": "接合最大段差：盛土",
+      "value": 0.13818359375,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "西側D3比較。支持・排水は別判定。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "combined_cut_m3",
+      "label": "切盛併用：切土量",
+      "value": 0.06172793582081795,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "combined_fill_m3",
+      "label": "切盛併用：盛土量",
+      "value": 0.06172793582081795,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "combined_affected_m2",
+      "label": "切盛併用：影響面積",
+      "value": 4.99609375,
+      "unit": "m²",
+      "status": "参考・未採用",
+      "basis": "西側D3接合研究窓の値。門・櫓敷地全体の工事数量ではない。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "combined_seam",
+      "label": "接合最大段差：切盛併用",
+      "value": 0.13818359375,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "西側D3比較。支持・排水は別判定。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-westgate",
+      "metric": "baseline_seam",
+      "label": "接合最大段差：基準",
+      "value": 0.1929931640625,
+      "unit": "m",
+      "status": "測定基準",
+      "basis": "R6比較内の旧地形接合。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-tower",
+      "metric": "bay",
+      "label": "柱芯間隔",
+      "value": 2100,
+      "unit": "mm",
+      "status": "参考・未採用",
+      "basis": "構造形状の参考寸法。山中城の史料値・据付寸法ではない。",
+      "source": "castle-W23"
+    },
+    {
+      "facility_id": "y7-tower",
+      "metric": "cad_parts",
+      "label": "模型部材数",
+      "value": 172,
+      "unit": "点",
+      "status": "参考・未採用",
+      "basis": "別プロジェクトのW23実CAD。山中城へ未導入・未供給。",
+      "source": "castle-W23"
+    },
+    {
+      "facility_id": "y7-tower",
+      "metric": "site_volume",
+      "label": "現地造成量",
+      "value": null,
+      "unit": "m³",
+      "status": "未確認",
+      "basis": "W23据付・地形未整合。0ではない。",
+      "source": "castle-W23"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "A_modelWoodRunM",
+      "label": "A案：木部延長",
+      "value": 7.6,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "A_assumedWidthM",
+      "label": "A案：仮定幅",
+      "value": 1.2,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "A_footingSeatingEstimateCutM3",
+      "label": "A案：小台座切土試算",
+      "value": null,
+      "unit": "m³",
+      "status": "未確認",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "A_footingSeatingEstimateFillM3",
+      "label": "A案：小台座盛土試算",
+      "value": null,
+      "unit": "m³",
+      "status": "未確認",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "A_step0",
+      "label": "A案：取付部1の高低差",
+      "value": 1.11468,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "既存比較線との差。歴史的支持点・現地通行性は未確定。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "A_step1",
+      "label": "A案：取付部2の高低差",
+      "value": 0.69978,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "既存比較線との差。歴史的支持点・現地通行性は未確定。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "B_modelWoodRunM",
+      "label": "B案：木部延長",
+      "value": 19.63012,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "B_assumedWidthM",
+      "label": "B案：仮定幅",
+      "value": 1.45,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "B_footingSeatingEstimateCutM3",
+      "label": "B案：小台座切土試算",
+      "value": null,
+      "unit": "m³",
+      "status": "未確認",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "B_footingSeatingEstimateFillM3",
+      "label": "B案：小台座盛土試算",
+      "value": null,
+      "unit": "m³",
+      "status": "未確認",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "B_step0",
+      "label": "B案：取付部1の高低差",
+      "value": 1.86429,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "既存比較線との差。歴史的支持点・現地通行性は未確定。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "B_step1",
+      "label": "B案：取付部2の高低差",
+      "value": 1.88354,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "既存比較線との差。歴史的支持点・現地通行性は未確定。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "C_modelWoodRunM",
+      "label": "C案：木部延長",
+      "value": 18.13012,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "C_assumedWidthM",
+      "label": "C案：仮定幅",
+      "value": 1.55,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "C_footingSeatingEstimateCutM3",
+      "label": "C案：小台座切土試算",
+      "value": 0.00861,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "C_footingSeatingEstimateFillM3",
+      "label": "C案：小台座盛土試算",
+      "value": 0.00571,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "仮比較のみ。小台座試算に取付道・橋台造成を含めない。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "C_step0",
+      "label": "C案：取付部1の高低差",
+      "value": 2.10475,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "既存比較線との差。歴史的支持点・現地通行性は未確定。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-bridge",
+      "metric": "C_step1",
+      "label": "C案：取付部2の高低差",
+      "value": 1.888,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "既存比較線との差。歴史的支持点・現地通行性は未確定。",
+      "source": "viewer/bridge-r6.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "as_R5_void_gt10mm_m2",
+      "label": "基準：10 mm超の空隙面積",
+      "value": 2.05810546875,
+      "unit": "m²",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "as_R5_cut_m3",
+      "label": "基準：切土量",
+      "value": 0.0,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "as_R5_fill_m3",
+      "label": "基準：盛土量",
+      "value": 0.0,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "contact_bed_void_gt10mm_m2",
+      "label": "全面支持の参考案：10 mm超の空隙面積",
+      "value": 0.0,
+      "unit": "m²",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "contact_bed_cut_m3",
+      "label": "全面支持の参考案：切土量",
+      "value": 0.876110797846195,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "contact_bed_fill_m3",
+      "label": "全面支持の参考案：盛土量",
+      "value": 0.4354498687716841,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "cut_plus_end_support_void_gt10mm_m2",
+      "label": "切土＋端部支持：10 mm超の空隙面積",
+      "value": 1.525390625,
+      "unit": "m²",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "cut_plus_end_support_cut_m3",
+      "label": "切土＋端部支持：切土量",
+      "value": 0.876110797846195,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-b1",
+      "metric": "cut_plus_end_support_fill_m3",
+      "label": "切土＋端部支持：盛土量",
+      "value": 0.09287846561710467,
+      "unit": "m³",
+      "status": "参考・未採用",
+      "basis": "細密サンプル近似。地盤支持力・荷重未検証。",
+      "source": "viewer/west-comparison.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_1_length",
+      "label": "迂回探索案1の水平延長",
+      "value": 6.875054793242161,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。未採用。現地排水能力・放流先未確認。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_1_maxgrade",
+      "label": "迂回探索案1の最大絶対勾配",
+      "value": 53.678119266387846,
+      "unit": "%",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。水理・浸食検証なし。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_2_length",
+      "label": "迂回探索案2の水平延長",
+      "value": 7.590963000186045,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。未採用。現地排水能力・放流先未確認。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_2_maxgrade",
+      "label": "迂回探索案2の最大絶対勾配",
+      "value": 54.235994284907065,
+      "unit": "%",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。水理・浸食検証なし。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_3_length",
+      "label": "迂回探索案3の水平延長",
+      "value": 8.6038685695549,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。未採用。現地排水能力・放流先未確認。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_3_maxgrade",
+      "label": "迂回探索案3の最大絶対勾配",
+      "value": 54.06743386488512,
+      "unit": "%",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。水理・浸食検証なし。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_4_length",
+      "label": "迂回探索案4の水平延長",
+      "value": 9.893765999278495,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。未採用。現地排水能力・放流先未確認。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_4_maxgrade",
+      "label": "迂回探索案4の最大絶対勾配",
+      "value": 54.93368148800073,
+      "unit": "%",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。水理・浸食検証なし。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_5_length",
+      "label": "迂回探索案5の水平延長",
+      "value": 10.851518926458844,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。未採用。現地排水能力・放流先未確認。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_5_maxgrade",
+      "label": "迂回探索案5の最大絶対勾配",
+      "value": 54.99111316151745,
+      "unit": "%",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。水理・浸食検証なし。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_6_length",
+      "label": "迂回探索案6の水平延長",
+      "value": 11.563851759580773,
+      "unit": "m",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。未採用。現地排水能力・放流先未確認。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "detour_6_maxgrade",
+      "label": "迂回探索案6の最大絶対勾配",
+      "value": 54.93368148800073,
+      "unit": "%",
+      "status": "参考・未採用",
+      "basis": "DEM探索ノード折線。水理・浸食検証なし。",
+      "source": "notes/bd-corridor-screen.json"
+    },
+    {
+      "facility_id": "y7-drain",
+      "metric": "capacity",
+      "label": "通水能力",
+      "value": null,
+      "unit": "m³/s",
+      "status": "未確認",
+      "basis": "降雨・断面・放流条件が未確定。",
+      "source": "notes/bd-corridor-screen.json"
+    }
+  ]
+}
