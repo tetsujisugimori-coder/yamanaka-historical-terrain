@@ -1,0 +1,19 @@
+{
+  "crs":"EPSG:6676",
+  "origin_EN":[44862.121277226666,-93478.07235405142],
+  "station_contract":"C comparison viewport markers, no walking approval",
+  "stations_EN":{
+    "west_gate_candidate":[-191,-35],
+    "tower_lower_threshold_candidate":[-131,5.86],
+    "earth_bridge_west":[-91,-29],
+    "earth_bridge_east":[-81,-29],
+    "lookout_entry_interior":[-73,-27],
+    "nishinomaru_bailey":[-20,5]
+  },
+  "routes":{
+    "west_gate_to_tower_comparison":["west_gate_candidate","tower_lower_threshold_candidate"],
+    "tower_to_bridge_comparison":["tower_lower_threshold_candidate","earth_bridge_west"],
+    "bridge_local_comparison":["earth_bridge_west","earth_bridge_east","lookout_entry_interior"],
+    "inner_to_bailey_comparison":["lookout_entry_interior","nishinomaru_bailey"]
+  }
+}

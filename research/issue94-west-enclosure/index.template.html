@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none';">
+<title>山中城｜西ノ丸の一体比較</title>
+<style>
+:root{color-scheme:light; font-family:system-ui,sans-serif;background:#f1f0e7;color:#202b24;}
+body{margin:0 auto;padding:clamp(11px,3vw,32px);max-width:1200px}h1{margin:.2em 0;font-size:clamp(1.55rem,4vw,2.6rem)}p{max-width:86ch;line-height:1.6;margin:.5em 0}fieldset{display:flex;flex-wrap:wrap;gap:.55em 1.2em;margin:.9em 0;padding:.7em;border:1px solid #75887b;border-radius:10px}select{max-width:100%;font-size:16px;padding:.35em;border:1px solid #65786c;border-radius:5px;background:#fff;color:inherit}#view{width:100%;height:clamp(330px,60vh,650px);background:#c1d3e2;border-radius:14px;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none}[hidden]{display:none!important}img{max-width:100%;height:auto}.tag{background:#374e40;color:#fff;border-radius:12px;display:inline-block;padding:.15em .65em}.note{background:#fff8df;border-left:4px solid #887136;padding:.55em .8em}details{margin-top:1em}svg{background:#fff;width:100%;height:auto}footer{font-size:.9em;margin-top:1em}
+</style>
+<header><span class="tag">Issue #94 · 研究用</span><h1>西ノ丸と西側の地形</h1>
+<p>既存の土橋・堀・土塁と西櫓・西木戸口を一つの縮尺で比較します。西側の建築は #92 の比較参照で、採用・公開・構造審査の結果を示すものではありません。</p></header>
+<main><fieldset><legend>表示と観察</legend>
+<label>地形 <select id="terrain"><option value="C">C 推定地形</option><option value="A">A 現況地形</option></select></label>
+<label>観察位置 <select id="stations"><option value="overview">全体を見る</option></select></label>
+<span id="status" aria-live="polite">準備中</span></fieldset>
+<div id="view" aria-label="回転操作できる3D模型"></div>
+<img id="fallback" alt="3D模型の同視点レンダー" hidden>
+<p class="note"><b>観察点は切り替え表示です。</b> 断面の比較線は通路ではありません。歴史的な架橋・経路、現地歩行安全、地下水の流路と水位は未確認です。B（根拠復元）の新規形状はなし。D（演出）の水面は載せていません。</p>
+<details><summary>比較断面（横：比較線距離 m、縦：標高 m。水位ではありません）</summary>@@SECTIONS@@</details>
+</main><footer>単一HTML、外部通信なし。Windowsでは展開またはサーバーなしでHTMLをEdge/Chromeへ開く形式です。実機確認状況は付属の保全票を参照。</footer>
+<script type="application/json" id="metrics">@@METRIC@@</script>
+<script type="application/octet-stream" id="assetA">@@ASSETA@@</script>
+<script type="application/octet-stream" id="assetC">@@ASSETC@@</script>
+<script type="application/octet-stream" id="imgA">@@IMGA@@</script>
+<script type="application/octet-stream" id="imgC">@@IMGC@@</script>
+<script>@@JS@@</script>
+</html>
