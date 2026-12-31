@@ -1,0 +1,515 @@
+{
+  "schema": 1,
+  "phase": "R8-study-1",
+  "date": "2026-12-10",
+  "asset": "../viewer/architecture.mjs",
+  "sha256": "7bce4c42061789926b2c36f6eedab6626b900d1c202d9b236006f76706aa5dd4",
+  "unit": "m",
+  "registry": [
+    {
+      "id": "r8-hall",
+      "parent": "y7-honmaru",
+      "label": "詰所・居住施設",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "coordinateConvention": "x east, y up, z south; relative to model base",
+      "model": {
+        "id": "r8-hall",
+        "parent": "y7-honmaru",
+        "type": "hall",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "width": 11,
+        "depth": 8,
+        "baseHeight": 0.28,
+        "floorTop": 0.59,
+        "eaves": 3.24,
+        "ridge": 4.42,
+        "bbox": {
+          "min": [
+            -6.22,
+            0,
+            -4.77
+          ],
+          "max": [
+            6.22,
+            4.42,
+            4.77
+          ],
+          "width": 12.44,
+          "height": 4.42,
+          "depth": 9.54
+        }
+      },
+      "sheets": [
+        {
+          "id": "R8-HALL-01",
+          "name": "平面図",
+          "file": "r8-hall-plan.svg",
+          "mode": "plan",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-HALL-02",
+          "name": "北立面図（北から南を見る）",
+          "file": "r8-hall-north.svg",
+          "mode": "north",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-HALL-03",
+          "name": "南立面図（南から北を見る）",
+          "file": "r8-hall-south.svg",
+          "mode": "south",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-HALL-04",
+          "name": "東西断面図（Z=0）",
+          "file": "r8-hall-ew.svg",
+          "mode": "ew",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-HALL-05",
+          "name": "南北断面図（X=0）",
+          "file": "r8-hall-ns.svg",
+          "mode": "ns",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-HALL-06",
+          "name": "床伏図（模型の床板）",
+          "file": "r8-hall-floor.svg",
+          "mode": "floor",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-HALL-07",
+          "name": "屋根伏図（模型の投影）",
+          "file": "r8-hall-roof.svg",
+          "mode": "roof",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-HALL-08",
+          "name": "軸組投影図（部材正投影）",
+          "file": "r8-hall-frame.svg",
+          "mode": "frame",
+          "scale": "1:100 (297 mm × 210 mm)"
+        }
+      ],
+      "materialEvidence": "展示仮説、史料確定・施工用ではない"
+    },
+    {
+      "id": "r8-cook",
+      "parent": "y7-honmaru",
+      "label": "開放型の炊事・作業小屋",
+      "offset": [
+        0,
+        -0.03,
+        11.4
+      ],
+      "coordinateConvention": "x east, y up, z south; relative to model base",
+      "model": {
+        "id": "r8-cook",
+        "parent": "y7-honmaru",
+        "type": "cook",
+        "offset": [
+          0,
+          -0.03,
+          11.4
+        ],
+        "width": 5.4,
+        "depth": 4.3,
+        "baseHeight": 0.16,
+        "floorTop": 0.28,
+        "eaves": 2.57,
+        "ridge": 3.26,
+        "bbox": {
+          "min": [
+            -3.42,
+            0,
+            -2.92
+          ],
+          "max": [
+            3.42,
+            3.26,
+            2.92
+          ],
+          "width": 6.84,
+          "height": 3.26,
+          "depth": 5.84
+        }
+      },
+      "sheets": [
+        {
+          "id": "R8-COOK-01",
+          "name": "平面図",
+          "file": "r8-cook-plan.svg",
+          "mode": "plan",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-COOK-02",
+          "name": "北立面図（北から南を見る）",
+          "file": "r8-cook-north.svg",
+          "mode": "north",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-COOK-03",
+          "name": "南立面図（南から北を見る）",
+          "file": "r8-cook-south.svg",
+          "mode": "south",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-COOK-04",
+          "name": "東西断面図（Z=0）",
+          "file": "r8-cook-ew.svg",
+          "mode": "ew",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-COOK-05",
+          "name": "南北断面図（X=0）",
+          "file": "r8-cook-ns.svg",
+          "mode": "ns",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-COOK-06",
+          "name": "床伏図（模型の床板）",
+          "file": "r8-cook-floor.svg",
+          "mode": "floor",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-COOK-07",
+          "name": "屋根伏図（模型の投影）",
+          "file": "r8-cook-roof.svg",
+          "mode": "roof",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-COOK-08",
+          "name": "軸組投影図（部材正投影）",
+          "file": "r8-cook-frame.svg",
+          "mode": "frame",
+          "scale": "1:100 (297 mm × 210 mm)"
+        }
+      ],
+      "materialEvidence": "展示仮説、史料確定・施工用ではない"
+    },
+    {
+      "id": "r8-store",
+      "parent": "y7-ninomaru",
+      "label": "高床の物資保管施設",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "coordinateConvention": "x east, y up, z south; relative to model base",
+      "model": {
+        "id": "r8-store",
+        "parent": "y7-ninomaru",
+        "type": "store",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "width": 7.5,
+        "depth": 4.7,
+        "baseHeight": 0.28,
+        "floorTop": 0.59,
+        "eaves": 2.88,
+        "ridge": 3.85,
+        "bbox": {
+          "min": [
+            -4.47,
+            0,
+            -3.12
+          ],
+          "max": [
+            4.47,
+            3.85,
+            3.12
+          ],
+          "width": 8.94,
+          "height": 3.85,
+          "depth": 6.24
+        }
+      },
+      "sheets": [
+        {
+          "id": "R8-STORE-01",
+          "name": "平面図",
+          "file": "r8-store-plan.svg",
+          "mode": "plan",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-STORE-02",
+          "name": "北立面図（北から南を見る）",
+          "file": "r8-store-north.svg",
+          "mode": "north",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-STORE-03",
+          "name": "南立面図（南から北を見る）",
+          "file": "r8-store-south.svg",
+          "mode": "south",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-STORE-04",
+          "name": "東西断面図（Z=0）",
+          "file": "r8-store-ew.svg",
+          "mode": "ew",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-STORE-05",
+          "name": "南北断面図（X=0）",
+          "file": "r8-store-ns.svg",
+          "mode": "ns",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-STORE-06",
+          "name": "床伏図（模型の床板）",
+          "file": "r8-store-floor.svg",
+          "mode": "floor",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-STORE-07",
+          "name": "屋根伏図（模型の投影）",
+          "file": "r8-store-roof.svg",
+          "mode": "roof",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-STORE-08",
+          "name": "軸組投影図（部材正投影）",
+          "file": "r8-store-frame.svg",
+          "mode": "frame",
+          "scale": "1:100 (297 mm × 210 mm)"
+        }
+      ],
+      "materialEvidence": "展示仮説、史料確定・施工用ではない"
+    },
+    {
+      "id": "r8-work",
+      "parent": "y7-ninomaru",
+      "label": "作業・仕分け小屋",
+      "offset": [
+        -10,
+        0,
+        0.4
+      ],
+      "coordinateConvention": "x east, y up, z south; relative to model base",
+      "model": {
+        "id": "r8-work",
+        "parent": "y7-ninomaru",
+        "type": "work",
+        "offset": [
+          -10,
+          0,
+          0.4
+        ],
+        "width": 4.9,
+        "depth": 4.1,
+        "baseHeight": 0.15,
+        "floorTop": 0.3,
+        "eaves": 2.57,
+        "ridge": 3.17,
+        "bbox": {
+          "min": [
+            -3.17,
+            0,
+            -2.82
+          ],
+          "max": [
+            3.17,
+            3.17,
+            2.82
+          ],
+          "width": 6.34,
+          "height": 3.17,
+          "depth": 5.64
+        }
+      },
+      "sheets": [
+        {
+          "id": "R8-WORK-01",
+          "name": "平面図",
+          "file": "r8-work-plan.svg",
+          "mode": "plan",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-WORK-02",
+          "name": "北立面図（北から南を見る）",
+          "file": "r8-work-north.svg",
+          "mode": "north",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-WORK-03",
+          "name": "南立面図（南から北を見る）",
+          "file": "r8-work-south.svg",
+          "mode": "south",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-WORK-04",
+          "name": "東西断面図（Z=0）",
+          "file": "r8-work-ew.svg",
+          "mode": "ew",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-WORK-05",
+          "name": "南北断面図（X=0）",
+          "file": "r8-work-ns.svg",
+          "mode": "ns",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-WORK-06",
+          "name": "床伏図（模型の床板）",
+          "file": "r8-work-floor.svg",
+          "mode": "floor",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-WORK-07",
+          "name": "屋根伏図（模型の投影）",
+          "file": "r8-work-roof.svg",
+          "mode": "roof",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-WORK-08",
+          "name": "軸組投影図（部材正投影）",
+          "file": "r8-work-frame.svg",
+          "mode": "frame",
+          "scale": "1:100 (297 mm × 210 mm)"
+        }
+      ],
+      "materialEvidence": "展示仮説、史料確定・施工用ではない"
+    },
+    {
+      "id": "r8-lookout",
+      "parent": "y7-motonishi-yagura",
+      "label": "見張り小屋",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "coordinateConvention": "x east, y up, z south; relative to model base",
+      "model": {
+        "id": "r8-lookout",
+        "parent": "y7-motonishi-yagura",
+        "type": "lookout",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "width": 5,
+        "depth": 4.5,
+        "baseHeight": 0.28,
+        "floorTop": 0.55,
+        "eaves": 2.73,
+        "ridge": 4.03,
+        "bbox": {
+          "min": [
+            -3.2199999999999998,
+            0,
+            -3.02
+          ],
+          "max": [
+            3.2199999999999998,
+            4.03,
+            3.02
+          ],
+          "width": 6.4399999999999995,
+          "height": 4.03,
+          "depth": 6.04
+        }
+      },
+      "sheets": [
+        {
+          "id": "R8-LOOKOUT-01",
+          "name": "平面図",
+          "file": "r8-lookout-plan.svg",
+          "mode": "plan",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-LOOKOUT-02",
+          "name": "北立面図（北から南を見る）",
+          "file": "r8-lookout-north.svg",
+          "mode": "north",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-LOOKOUT-03",
+          "name": "南立面図（南から北を見る）",
+          "file": "r8-lookout-south.svg",
+          "mode": "south",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-LOOKOUT-04",
+          "name": "東西断面図（Z=0）",
+          "file": "r8-lookout-ew.svg",
+          "mode": "ew",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-LOOKOUT-05",
+          "name": "南北断面図（X=0）",
+          "file": "r8-lookout-ns.svg",
+          "mode": "ns",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-LOOKOUT-06",
+          "name": "床伏図（模型の床板）",
+          "file": "r8-lookout-floor.svg",
+          "mode": "floor",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-LOOKOUT-07",
+          "name": "屋根伏図（模型の投影）",
+          "file": "r8-lookout-roof.svg",
+          "mode": "roof",
+          "scale": "1:100 (297 mm × 210 mm)"
+        },
+        {
+          "id": "R8-LOOKOUT-08",
+          "name": "軸組投影図（部材正投影）",
+          "file": "r8-lookout-frame.svg",
+          "mode": "frame",
+          "scale": "1:100 (297 mm × 210 mm)"
+        }
+      ],
+      "materialEvidence": "展示仮説、史料確定・施工用ではない"
+    }
+  ]
+}
