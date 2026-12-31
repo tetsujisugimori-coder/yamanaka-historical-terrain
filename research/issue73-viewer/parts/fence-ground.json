@@ -1,0 +1,1340 @@
+{
+  "scope": "mesh triangle/weight footprint extrema, fixed gate support height, no cut/fill, no physics",
+  "source": {
+    "phase3b": {
+      "sha256": "894f76faa3b601bbfb65ec1f153de972f62c3b502135ac9e46e51bdaa4c42a4c"
+    },
+    "phase3i": {
+      "sha256": "67efa0217e1e3e41b15ec5aba2508d65e4f73bacff165da9bca67d0dd18b8830"
+    },
+    "phase3i-inner": {
+      "sha256": "a02c5a909314af12e094ea65dc30df96887c5b215d3eedf9f0db4b803fdbe83a"
+    },
+    "castle": {
+      "sha256": "85ecb2cc61e1279dc11bcb5a1fdedeec3fc22c406cbdc163500ed8378949171d"
+    }
+  },
+  "offset_mm": 50,
+  "results": [
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_001",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.02249997943500314,
+      "triangle_intersection_area_sum": 0.02249997943500314,
+      "terrain_min_max": [
+        544.2080978514496,
+        544.3119003243647
+      ],
+      "underside_min_max_above_terrain": [
+        4.3480728201665215,
+        4.4518752930816845
+      ],
+      "top_min_max_above_terrain": [
+        6.548072867850237,
+        6.6518753407654
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -27.699999952316283,
+        548.6599731445312,
+        -190.92499999701977,
+        -27.55000009536743,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_001",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.02249997943500314,
+      "triangle_intersection_area_sum": 0.02249997943500314,
+      "terrain_min_max": [
+        548.7423568729192,
+        548.7546524038539
+      ],
+      "underside_min_max_above_terrain": [
+        -0.09467925932267462,
+        -0.08238372838798114
+      ],
+      "top_min_max_above_terrain": [
+        2.105320788361041,
+        2.1176163192957347
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -27.699999952316283,
+        548.6599731445312,
+        -190.92499999701977,
+        -27.55000009536743,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_002",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        544.3809054583262,
+        544.4847079484214
+      ],
+      "underside_min_max_above_terrain": [
+        4.175265196109876,
+        4.279067686205053
+      ],
+      "top_min_max_above_terrain": [
+        6.375265243793592,
+        6.479067733888769
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -28.9,
+        548.6599731445312,
+        -190.92499999701977,
+        -28.750000023841856,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_002",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        548.7279464719579,
+        548.7402511595918
+      ],
+      "underside_min_max_above_terrain": [
+        -0.0802780150605713,
+        -0.06797332742667095
+      ],
+      "top_min_max_above_terrain": [
+        2.1197220326231445,
+        2.132026720257045
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -28.9,
+        548.6599731445312,
+        -190.92499999701977,
+        -28.750000023841856,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_003",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022500001800004554,
+      "triangle_intersection_area_sum": 0.022500001800004554,
+      "terrain_min_max": [
+        544.5537130716543,
+        544.6573153707224
+      ],
+      "underside_min_max_above_terrain": [
+        4.002657773808892,
+        4.106260072876921
+      ],
+      "top_min_max_above_terrain": [
+        6.202657821492608,
+        6.306260120560637
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -30.10000000298023,
+        548.6599731445312,
+        -190.92499999701977,
+        -29.949999997019766,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_003",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 6,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022500001800004554,
+      "triangle_intersection_area_sum": 0.022500001800004554,
+      "terrain_min_max": [
+        548.7135238645002,
+        548.7258224489765
+      ],
+      "underside_min_max_above_terrain": [
+        -0.06584930444523707,
+        -0.05355071996893912
+      ],
+      "top_min_max_above_terrain": [
+        2.1341507432384788,
+        2.1464493277147767
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -30.10000000298023,
+        548.6599731445312,
+        -190.92499999701977,
+        -29.949999997019766,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_004",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        544.721817930581,
+        544.8157180775434
+      ],
+      "underside_min_max_above_terrain": [
+        3.8442550669878983,
+        3.9381552139502674
+      ],
+      "top_min_max_above_terrain": [
+        6.044255114671614,
+        6.138155261633983
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -31.29999997615814,
+        548.6599731445312,
+        -190.92499999701977,
+        -31.15,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_004",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        548.6991500855254,
+        548.7114547731592
+      ],
+      "underside_min_max_above_terrain": [
+        -0.0514816286279256,
+        -0.03917694099413893
+      ],
+      "top_min_max_above_terrain": [
+        2.14851841905579,
+        2.160823106689577
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -31.29999997615814,
+        548.6599731445312,
+        -190.92499999701977,
+        -31.15,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_005",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499979435003675,
+      "triangle_intersection_area_sum": 0.022499979435003675,
+      "terrain_min_max": [
+        544.8538150061403,
+        544.94771513998
+      ],
+      "underside_min_max_above_terrain": [
+        3.712258004551245,
+        3.8061581383909697
+      ],
+      "top_min_max_above_terrain": [
+        5.912258052234961,
+        6.0061581860746855
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -32.49999990463257,
+        548.6599731445312,
+        -190.92499999701977,
+        -32.350000047683714,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "L",
+      "post": "U01_Post_005",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499979435003675,
+      "triangle_intersection_area_sum": 0.022499979435003675,
+      "terrain_min_max": [
+        548.6847518930211,
+        548.6970474239558
+      ],
+      "underside_min_max_above_terrain": [
+        -0.037074279424587075,
+        -0.024778748489893587
+      ],
+      "top_min_max_above_terrain": [
+        2.1629257682591287,
+        2.1752212991938222
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -32.49999990463257,
+        548.6599731445312,
+        -190.92499999701977,
+        -32.350000047683714,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_001",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499979435003675,
+      "triangle_intersection_area_sum": 0.022499979435003675,
+      "terrain_min_max": [
+        545.2759109492949,
+        545.3320108029669
+      ],
+      "underside_min_max_above_terrain": [
+        3.32796234156433,
+        3.384062195236311
+      ],
+      "top_min_max_above_terrain": [
+        5.527962389248046,
+        5.584062242920027
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -37.649999952316286,
+        548.6599731445312,
+        -190.92499999701977,
+        -37.50000009536743,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_001",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499979435003675,
+      "triangle_intersection_area_sum": 0.022499979435003675,
+      "terrain_min_max": [
+        548.622959900263,
+        548.6352554311977
+      ],
+      "underside_min_max_above_terrain": [
+        0.0247177133335299,
+        0.03701324426822339
+      ],
+      "top_min_max_above_terrain": [
+        2.2247177610172457,
+        2.237013291951939
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -37.649999952316286,
+        548.6599731445312,
+        -190.92499999701977,
+        -37.50000009536743,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_002",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        545.2591091908146,
+        545.315209046157
+      ],
+      "underside_min_max_above_terrain": [
+        3.3447640983742986,
+        3.40086395371668
+      ],
+      "top_min_max_above_terrain": [
+        5.544764146058014,
+        5.600864001400396
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -38.85,
+        548.6599731445312,
+        -190.92499999701977,
+        -38.70000002384186,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_002",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        548.6085525510596,
+        548.6208526610565
+      ],
+      "underside_min_max_above_terrain": [
+        0.03912048347478958,
+        0.0514205934716756
+      ],
+      "top_min_max_above_terrain": [
+        2.2391205311585054,
+        2.2514206411553914
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -38.85,
+        548.6599731445312,
+        -190.92499999701977,
+        -38.70000002384186,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_003",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022500001800004023,
+      "triangle_intersection_area_sum": 0.02250000180000402,
+      "terrain_min_max": [
+        545.2430075062442,
+        545.3029068007504
+      ],
+      "underside_min_max_above_terrain": [
+        3.3570663437808435,
+        3.4169656382870244
+      ],
+      "top_min_max_above_terrain": [
+        5.557066391464559,
+        5.61696568597074
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -40.050000002980234,
+        548.6599731445312,
+        -190.92499999701977,
+        -39.89999999701977,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_003",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 6,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022500001800004023,
+      "triangle_intersection_area_sum": 0.022500001800004023,
+      "terrain_min_max": [
+        548.5941284177228,
+        548.6064285280781
+      ],
+      "underside_min_max_above_terrain": [
+        0.053544616453109484,
+        0.0658447268084501
+      ],
+      "top_min_max_above_terrain": [
+        2.2535446641368253,
+        2.265844774492166
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -40.050000002980234,
+        548.6599731445312,
+        -190.92499999701977,
+        -39.89999999701977,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_004",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        545.3590002450762,
+        545.3953009038603
+      ],
+      "underside_min_max_above_terrain": [
+        3.2646722406709614,
+        3.3009728994550187
+      ],
+      "top_min_max_above_terrain": [
+        5.464672288354677,
+        5.5009729471387345
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -41.24999997615814,
+        548.6599731445312,
+        -190.92499999701977,
+        -41.1,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_004",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        548.5797561646269,
+        548.5920608522608
+      ],
+      "underside_min_max_above_terrain": [
+        0.06791229227042095,
+        0.0802169799043213
+      ],
+      "top_min_max_above_terrain": [
+        2.2679123399541368,
+        2.280217027588037
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -41.24999997615814,
+        548.6599731445312,
+        -190.92499999701977,
+        -41.1,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_005",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.02249997943500261,
+      "triangle_intersection_area_sum": 0.02249997943500261,
+      "terrain_min_max": [
+        545.2846008354528,
+        545.3209014868404
+      ],
+      "underside_min_max_above_terrain": [
+        3.3390716576908517,
+        3.3753723090784433
+      ],
+      "top_min_max_above_terrain": [
+        5.5390717053745675,
+        5.575372356762159
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -42.44999990463257,
+        548.6599731445312,
+        -190.92499999701977,
+        -42.30000004768372,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D2",
+      "side": "R",
+      "post": "U01_Post_005",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.02249997943500261,
+      "triangle_intersection_area_sum": 0.02249997943500261,
+      "terrain_min_max": [
+        548.5653549203648,
+        548.5776504512995
+      ],
+      "underside_min_max_above_terrain": [
+        0.08232269323173114,
+        0.09461822416642462
+      ],
+      "top_min_max_above_terrain": [
+        2.282322740915447,
+        2.2946182718501404
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -42.44999990463257,
+        548.6599731445312,
+        -190.92499999701977,
+        -42.30000004768372,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_001",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.02249997943500314,
+      "triangle_intersection_area_sum": 0.02249997943500314,
+      "terrain_min_max": [
+        544.2368991209809,
+        544.340701593896
+      ],
+      "underside_min_max_above_terrain": [
+        4.3192715506352215,
+        4.4230740235503845
+      ],
+      "top_min_max_above_terrain": [
+        6.519271598318937,
+        6.6230740712341
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -27.899999952316286,
+        548.6599731445312,
+        -190.92499999701977,
+        -27.750000095367433,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_001",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.02249997943500314,
+      "triangle_intersection_area_sum": 0.02249997943500314,
+      "terrain_min_max": [
+        548.7399642947943,
+        548.752259825729
+      ],
+      "underside_min_max_above_terrain": [
+        -0.0922866811977201,
+        -0.07999115026302661
+      ],
+      "top_min_max_above_terrain": [
+        2.1077133664859957,
+        2.120008897420689
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -27.899999952316286,
+        548.6599731445312,
+        -190.92499999701977,
+        -27.750000095367433,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_002",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        544.4097067278574,
+        544.5135092179526
+      ],
+      "underside_min_max_above_terrain": [
+        4.14646392657869,
+        4.250266416673867
+      ],
+      "top_min_max_above_terrain": [
+        6.346463974262406,
+        6.450266464357583
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -29.1,
+        548.6599731445312,
+        -190.92499999701977,
+        -28.95000002384186,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_002",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 6,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        548.7255462644385,
+        548.7378463744355
+      ],
+      "underside_min_max_above_terrain": [
+        -0.07787322990429857,
+        -0.06557311990729886
+      ],
+      "top_min_max_above_terrain": [
+        2.1221268177794173,
+        2.134426927776417
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -29.1,
+        548.6599731445312,
+        -190.92499999701977,
+        -28.95000002384186,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_003",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022500001800004554,
+      "triangle_intersection_area_sum": 0.022500001800004554,
+      "terrain_min_max": [
+        544.5822140482229,
+        544.6857162496286
+      ],
+      "underside_min_max_above_terrain": [
+        3.9742568949026236,
+        4.077759096308341
+      ],
+      "top_min_max_above_terrain": [
+        6.174256942586339,
+        6.277759143992057
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -30.300000002980234,
+        548.6599731445312,
+        -190.92499999701977,
+        -30.14999999701977,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_003",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022500001800004554,
+      "triangle_intersection_area_sum": 0.022500001800004554,
+      "terrain_min_max": [
+        548.7111312863752,
+        548.7234268190936
+      ],
+      "underside_min_max_above_terrain": [
+        -0.06345367456231088,
+        -0.051158141843984595
+      ],
+      "top_min_max_above_terrain": [
+        2.136546373121405,
+        2.1488419058397312
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -30.300000002980234,
+        548.6599731445312,
+        -190.92499999701977,
+        -30.14999999701977,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_004",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        544.7438174422997,
+        544.8377175892621
+      ],
+      "underside_min_max_above_terrain": [
+        3.82225555526918,
+        3.916155702231549
+      ],
+      "top_min_max_above_terrain": [
+        6.022255602952896,
+        6.116155749915265
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -31.499999976158144,
+        548.6599731445312,
+        -190.92499999701977,
+        -31.35,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_004",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        548.6967453003691,
+        548.7090499880029
+      ],
+      "underside_min_max_above_terrain": [
+        -0.049076843471652865,
+        -0.036772155837866194
+      ],
+      "top_min_max_above_terrain": [
+        2.150923204212063,
+        2.1632278918458496
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -31.499999976158144,
+        548.6599731445312,
+        -190.92499999701977,
+        -31.35,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_005",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.02249997943500261,
+      "triangle_intersection_area_sum": 0.02249997943500261,
+      "terrain_min_max": [
+        544.875814517859,
+        544.9697146516987
+      ],
+      "underside_min_max_above_terrain": [
+        3.690258492832527,
+        3.7841586266722516
+      ],
+      "top_min_max_above_terrain": [
+        5.890258540516243,
+        5.984158674355967
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -32.69999990463257,
+        548.6599731445312,
+        -190.92499999701977,
+        -32.55000004768372,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "L",
+      "post": "U01_Post_005",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.02249997943500261,
+      "triangle_intersection_area_sum": 0.02249997943500261,
+      "terrain_min_max": [
+        548.6823593148961,
+        548.6946548458308
+      ],
+      "underside_min_max_above_terrain": [
+        -0.03468170129951886,
+        -0.022386170364825375
+      ],
+      "top_min_max_above_terrain": [
+        2.165318346384197,
+        2.1776138773188904
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -32.69999990463257,
+        548.6599731445312,
+        -190.92499999701977,
+        -32.55000004768372,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_001",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.02249997943500261,
+      "triangle_intersection_area_sum": 0.02249997943500261,
+      "terrain_min_max": [
+        545.2787112422636,
+        545.3348110959356
+      ],
+      "underside_min_max_above_terrain": [
+        3.3251620485956437,
+        3.3812619022676245
+      ],
+      "top_min_max_above_terrain": [
+        5.5251620962793595,
+        5.58126194995134
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -37.44999995231628,
+        548.6599731445312,
+        -190.92499999701977,
+        -37.30000009536743,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_001",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.02249997943500261,
+      "triangle_intersection_area_sum": 0.02249997943500261,
+      "terrain_min_max": [
+        548.625352478388,
+        548.6376480093227
+      ],
+      "underside_min_max_above_terrain": [
+        0.022325135208575375,
+        0.03462066614326886
+      ],
+      "top_min_max_above_terrain": [
+        2.222325182892291,
+        2.2346207138269847
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -37.44999995231628,
+        548.6599731445312,
+        -190.92499999701977,
+        -37.30000009536743,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_002",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        545.2619094837833,
+        545.3180093391256
+      ],
+      "underside_min_max_above_terrain": [
+        3.341963805405612,
+        3.3980636607479937
+      ],
+      "top_min_max_above_terrain": [
+        5.541963853089328,
+        5.5980637084317095
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -38.65,
+        548.6599731445312,
+        -190.92499999701977,
+        -38.50000002384186,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_002",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        548.6109573362157,
+        548.6232574462127
+      ],
+      "underside_min_max_above_terrain": [
+        0.03671569831851684,
+        0.04901580831551655
+      ],
+      "top_min_max_above_terrain": [
+        2.2367157460022327,
+        2.2490158559992324
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -38.65,
+        548.6599731445312,
+        -190.92499999701977,
+        -38.50000002384186,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_003",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022500001800004023,
+      "triangle_intersection_area_sum": 0.022500001800004023,
+      "terrain_min_max": [
+        545.2451077259287,
+        545.3012075816883
+      ],
+      "underside_min_max_above_terrain": [
+        3.3587655628429047,
+        3.414865418602517
+      ],
+      "top_min_max_above_terrain": [
+        5.5587656105266205,
+        5.614865466286233
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -39.85000000298023,
+        548.6599731445312,
+        -190.92499999701977,
+        -39.699999997019766,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_003",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022500001800004023,
+      "triangle_intersection_area_sum": 0.022500001800004023,
+      "terrain_min_max": [
+        548.5965332028791,
+        548.6088333132344
+      ],
+      "underside_min_max_above_terrain": [
+        0.051139831296836746,
+        0.06343994165217737
+      ],
+      "top_min_max_above_terrain": [
+        2.2511398789805526,
+        2.263439989335893
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -39.85000000298023,
+        548.6599731445312,
+        -190.92499999701977,
+        -39.699999997019766,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_004",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330007557,
+      "terrain_min_max": [
+        545.3492013539005,
+        545.4061508185971
+      ],
+      "underside_min_max_above_terrain": [
+        3.253822325934152,
+        3.3107717906307244
+      ],
+      "top_min_max_above_terrain": [
+        5.453822373617868,
+        5.51077183831444
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -41.04999997615814,
+        548.6599731445312,
+        -190.92499999701977,
+        -40.9,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_004",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 6,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499997330004008,
+      "triangle_intersection_area_sum": 0.022499997330004008,
+      "terrain_min_max": [
+        548.5821609497832,
+        548.5944595339014
+      ],
+      "underside_min_max_above_terrain": [
+        0.06551361062986416,
+        0.07781219474804857
+      ],
+      "top_min_max_above_terrain": [
+        2.26551365831358,
+        2.2778122424317644
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -41.04999997615814,
+        548.6599731445312,
+        -190.92499999701977,
+        -40.9,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_005",
+      "ground": "A",
+      "status": "MEASURED",
+      "triangle_count": 1,
+      "terrain_meshes": [
+        "castle:A_castle_current"
+      ],
+      "footprint_area": 0.022499979435003675,
+      "triangle_intersection_area_sum": 0.022499979435003675,
+      "terrain_min_max": [
+        545.2970007377966,
+        545.3333013891842
+      ],
+      "underside_min_max_above_terrain": [
+        3.3266717553470926,
+        3.3629724067346842
+      ],
+      "top_min_max_above_terrain": [
+        5.526671803030808,
+        5.5629724544184
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -42.24999990463257,
+        548.6599731445312,
+        -190.92499999701977,
+        -42.100000047683714,
+        550.859973192215
+      ]
+    },
+    {
+      "gate": "D4200",
+      "side": "R",
+      "post": "U01_Post_005",
+      "ground": "C",
+      "status": "MEASURED",
+      "triangle_count": 2,
+      "terrain_meshes": [
+        "phase3b:wb-gate.surface.path"
+      ],
+      "footprint_area": 0.022499979435003675,
+      "triangle_intersection_area_sum": 0.022499979435003675,
+      "terrain_min_max": [
+        548.5677474984899,
+        548.5800430294246
+      ],
+      "underside_min_max_above_terrain": [
+        0.07993011510666292,
+        0.09222564604135641
+      ],
+      "top_min_max_above_terrain": [
+        2.2799301627903787,
+        2.2922256937250722
+      ],
+      "bounds_e_n_h": [
+        -191.07500000298023,
+        -42.24999990463257,
+        548.6599731445312,
+        -190.92499999701977,
+        -42.100000047683714,
+        550.859973192215
+      ]
+    }
+  ]
+}

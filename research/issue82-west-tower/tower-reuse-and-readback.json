@@ -1,0 +1,594 @@
+{
+  "environment": {
+    "FreeCAD": [
+      "1",
+      "0",
+      "0"
+    ],
+    "kind": "Work Cloud"
+  },
+  "source": {
+    "fixed_castle_head": "d1b4bd3187bbf219a02a44c1c88ae484a6b3d157",
+    "fixed_castle_tree": "74400274257338fa9168883794de064c0fb4aad7",
+    "references_pr": [
+      84,
+      86
+    ],
+    "isolation": true
+  },
+  "assembly": {
+    "unchanged_fixed_bundle": 39,
+    "equivalent_wave11_supplied_shape_placements": 18,
+    "reused_percent": 46.15384615384615,
+    "draft_placements": 21,
+    "members": [
+      {
+        "node": "Post_SW",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          -1.2,
+          0.0,
+          -0.9,
+          -0.9,
+          3.0
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Post_SE",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          0.9,
+          -1.2,
+          0.0,
+          1.2,
+          -0.9,
+          3.0
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Post_NW",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          0.9,
+          0.0,
+          -0.9,
+          1.2,
+          3.0
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Post_NE",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          0.9,
+          0.9,
+          0.0,
+          1.2,
+          1.2,
+          3.0
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Beam_S",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          -1.2,
+          3.0,
+          1.2,
+          -0.835,
+          3.24
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Beam_N",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          0.835,
+          3.0,
+          1.2,
+          1.2,
+          3.24
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Joist_W",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -0.97,
+          -0.9,
+          3.06,
+          -0.83,
+          0.9,
+          3.24
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Joist_C",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -0.07,
+          -0.9,
+          3.06,
+          0.07,
+          0.9,
+          3.24
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Joist_E",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          0.83,
+          -0.9,
+          3.06,
+          0.97,
+          0.9,
+          3.24
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Floor_01",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          -1.2,
+          3.24,
+          1.2,
+          -0.9,
+          3.3
+        ],
+        "lineage": "draft_wave12_opened_floor",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Floor_02",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          -0.9,
+          3.24,
+          1.2,
+          -0.6,
+          3.3
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Floor_03",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          -0.6,
+          3.24,
+          1.2,
+          -0.3,
+          3.3
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Floor_04",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          -0.3,
+          3.24,
+          1.2,
+          0.0,
+          3.3
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Floor_05",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          0.0,
+          3.24,
+          1.2,
+          0.3,
+          3.3
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Floor_06",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          0.3,
+          3.24,
+          1.2,
+          0.6,
+          3.3
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Floor_07",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          0.6,
+          3.24,
+          1.2,
+          0.9,
+          3.3
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Floor_08",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.2,
+          0.9,
+          3.24,
+          1.2,
+          1.2,
+          3.3
+        ],
+        "lineage": "draft_wave12_opened_floor",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Girder_C",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.05,
+          -0.11,
+          2.82,
+          1.05,
+          0.11,
+          3.12
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Pier_W",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -0.81,
+          -0.11,
+          0.0,
+          -0.59,
+          0.11,
+          2.82
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "Pier_E",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          0.59,
+          -0.11,
+          0.0,
+          0.81,
+          0.11,
+          2.82
+        ],
+        "lineage": "equal_to_supplied_wave11_geometry",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "UpperPost_SW",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.14,
+          -1.14,
+          3.24,
+          -0.96,
+          -0.96,
+          5.4
+        ],
+        "lineage": "draft_wave12_upper",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "UpperPost_SE",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          0.96,
+          -1.14,
+          3.24,
+          1.14,
+          -0.96,
+          5.4
+        ],
+        "lineage": "draft_wave12_upper",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "UpperPost_NW",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.14,
+          0.96,
+          3.24,
+          -0.96,
+          1.14,
+          5.4
+        ],
+        "lineage": "draft_wave12_upper",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "UpperPost_NE",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          0.96,
+          0.96,
+          3.24,
+          1.14,
+          1.14,
+          5.4
+        ],
+        "lineage": "draft_wave12_upper",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "UpperBeam_S",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.14,
+          -1.14,
+          5.4,
+          1.14,
+          -0.96,
+          5.6
+        ],
+        "lineage": "draft_wave12_upper",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "UpperBeam_N",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.14,
+          0.96,
+          5.4,
+          1.14,
+          1.14,
+          5.6
+        ],
+        "lineage": "draft_wave12_upper",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "UpperGirder_W",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          -1.14,
+          -1.14,
+          5.6,
+          -0.96,
+          1.14,
+          5.78
+        ],
+        "lineage": "draft_wave12_upper",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "UpperGirder_E",
+        "castle_r1_unit": "base",
+        "cad_bounds_m": [
+          0.96,
+          -1.14,
+          5.6,
+          1.14,
+          1.14,
+          5.78
+        ],
+        "lineage": "draft_wave12_upper",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofBeam_S",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          -1.14,
+          -1.14,
+          5.78,
+          1.14,
+          -0.96,
+          5.98
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofPost_W_S",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          -0.66,
+          -1.11,
+          5.98,
+          -0.54,
+          -0.99,
+          6.2
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofPost_E_S",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          0.54,
+          -1.11,
+          5.98,
+          0.66,
+          -0.99,
+          6.2
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RidgePost_S",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          -0.06,
+          -1.11,
+          5.98,
+          0.06,
+          -0.99,
+          6.5
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofBeam_N",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          -1.14,
+          0.96,
+          5.78,
+          1.14,
+          1.14,
+          5.98
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofPost_W_N",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          -0.66,
+          0.99,
+          5.98,
+          -0.54,
+          1.11,
+          6.2
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofPost_E_N",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          0.54,
+          0.99,
+          5.98,
+          0.66,
+          1.11,
+          6.2
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RidgePost_N",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          -0.06,
+          0.99,
+          5.98,
+          0.06,
+          1.11,
+          6.5
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofPurlin_W",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          -0.66,
+          -1.14,
+          6.2,
+          -0.54,
+          1.14,
+          6.35
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofPurlin_E",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          0.54,
+          -1.14,
+          6.2,
+          0.66,
+          1.14,
+          6.35
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      },
+      {
+        "node": "RoofRidge",
+        "castle_r1_unit": "roof",
+        "cad_bounds_m": [
+          -0.06,
+          -1.14,
+          6.5,
+          0.06,
+          1.14,
+          6.62
+        ],
+        "lineage": "draft_wave13_roof_and_duplicate_upper_beam",
+        "placement_status": "isolation_reference_only"
+      }
+    ],
+    "fcstd_solid_count": 39,
+    "step_solid_count": 39,
+    "glb_mesh_count": 39,
+    "all_pairs": 741,
+    "broad_phase_pairs": 82,
+    "solids_at_contact_distance": 78,
+    "positive_volume_pairs": [],
+    "bounds_cad_mm": [
+      -1200.0,
+      -1200.0,
+      0.0,
+      1200.0,
+      1200.0,
+      6620.0
+    ]
+  },
+  "hashes": {
+    "roof-one.FCStd": "077c67e4ee6439886247fbd7d94acd2ed590f66f21c396d665eddd56e1f6fc15",
+    "roof-one.step": "695c15bfcc5f87230d354bd9b0dc3f5df74a39fd232ee768cdd80a7b9d21e7c4",
+    "roof-one.blend": "ccee91deccb31b1f8bd780b2a3bc9f2f74cda74bc75fe99d8b436997ce14e3c2",
+    "roof-one.glb": "c5c6f5f0c17c634fe9b3ed6d7c73472da0de088f52d99a2e99856ea7b0497cc9"
+  }
+}

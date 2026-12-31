@@ -1,0 +1,346 @@
+{
+  "provenance": "post-reconnect rerun; not initial evidence bytes",
+  "fixed_head": "877675c8ea71a7bdfad5c5ab04971b083fa571a5",
+  "fixed_tree": "70870a8037c4ff726f33c9674cf6ab52a456288c",
+  "D3_sha256": "891c238cce865b25c3ed08452099c57d3ec1fbf12b813a185f73c74222200634",
+  "C3_sha256": "514e7b25d32b18211d72f5eb1736faf069fa0a9e9563ead1658571920a1c3cb0",
+  "interval_width_deg": 1.0,
+  "numerical_pad_m": 1e-06,
+  "gates": {
+    "D4200": {
+      "terrain": {
+        "board": {
+          "reserve_m": 0.11669599028017015,
+          "member": "L-B06",
+          "angle_deg": 78.5,
+          "highest_clipped_point_ENZ_m": [
+            1.6557659049,
+            1.2470304284,
+            -0.15669599028017014
+          ]
+        },
+        "rail": {
+          "reserve_m": 0.514000807578999,
+          "member": "R-R01",
+          "angle_deg": 68.5,
+          "highest_clipped_point_ENZ_m": [
+            1.7083523184,
+            -1.2251106508,
+            -0.1540008075789991
+          ]
+        },
+        "pin": {
+          "reserve_m": 0.7499999964237214,
+          "member": "L-pin-0",
+          "angle_deg": 0.5,
+          "highest_clipped_point_ENZ_m": [
+            0.0,
+            1.6688287131583013,
+            -0.4099999964237213
+          ]
+        }
+      },
+      "other": {
+        "城外取付け・外側階段": {
+          "reserve_m": 7.0446874515686355,
+          "member": "R-B01",
+          "angle_deg": 0.5
+        },
+        "B1・門前水平踊り場 / treads and nosings": {
+          "reserve_m": 3.309778022821091,
+          "member": "R-B03",
+          "angle_deg": 0.5
+        },
+        "B1・門前水平踊り場 / apron and transition": {
+          "reserve_m": 1.935389418952918,
+          "member": "R-B03",
+          "angle_deg": 0.5
+        },
+        "排水案・概念側溝": {
+          "reserve_m": 9.429555873553287,
+          "member": "R-B01",
+          "angle_deg": 0.5
+        },
+        "取付き通路・派生比較": {
+          "reserve_m": 9.594124584813972,
+          "member": "R-B01",
+          "angle_deg": 0.5
+        },
+        "側溝末端の参考線": {
+          "reserve_m": 13.140748940815472,
+          "member": "R-B01",
+          "angle_deg": 0.5
+        },
+        "C3_North_U01_Post_001": {
+          "reserve_m": 2.035156623015314,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Post_002": {
+          "reserve_m": 3.2176564274491306,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Post_003": {
+          "reserve_m": 4.407404591478283,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Post_004": {
+          "reserve_m": 5.601528165126769,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Post_005": {
+          "reserve_m": 6.7977217475352605,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Rail_001": {
+          "reserve_m": 2.0739372770405944,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Rail_002": {
+          "reserve_m": 2.121737623841026,
+          "member": "L-R02",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_001": {
+          "reserve_m": 6.295623269874883,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_002": {
+          "reserve_m": 5.102866710795701,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_003": {
+          "reserve_m": 3.914540273721394,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_004": {
+          "reserve_m": 2.7364214984363446,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_005": {
+          "reserve_m": 1.5913452455686519,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Rail_001": {
+          "reserve_m": 1.5058053715858506,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Rail_002": {
+          "reserve_m": 1.6507397966267825,
+          "member": "R-R02",
+          "angle_deg": 89.5
+        }
+      },
+      "glb_sources": {
+        "cad/stage4b/west-gate-left/west-gate-board-web.glb": "04adbd61be704eabd235d7e40d8e432d8a64175abc0dcdfc1bbad7daec86b26a",
+        "cad/stage4b/west-gate-wave7/west-gate-board-4200.glb": "9629eb11702dd9e08d9ff82911eec506c952c959360879fac314846e9d76d0df",
+        "cad/stage4b/west-gate-wave7/west-gate-rail-4200.glb": "69cf7ca3386ef4c9e9ecad8cd3438446c115cf5fdf95bc393b585475309a2f21",
+        "cad/stage4b/west-gate-wave2/west-gate-pivot.glb": "b2a7baa6fdfbdfdfc1b8f2d15417d29049d87295e96ce00443bd5096c9ce3fe6"
+      },
+      "moving_parts": [
+        "L-B01",
+        "L-B02",
+        "L-B03",
+        "L-B04",
+        "L-B05",
+        "L-B06",
+        "L-R01",
+        "L-R02",
+        "L-pin-0",
+        "L-pin-1",
+        "R-B01",
+        "R-B02",
+        "R-B03",
+        "R-B04",
+        "R-B05",
+        "R-B06",
+        "R-R01",
+        "R-R02",
+        "R-pin-0",
+        "R-pin-1"
+      ],
+      "seat_shift_m": -0.06,
+      "moving_part_angle_intervals": 1800,
+      "status": "PASS",
+      "fault_lift_500_mm_rejected": true
+    },
+    "D2": {
+      "terrain": {
+        "board": {
+          "reserve_m": 0.11016133225811157,
+          "member": "L-B06",
+          "angle_deg": 77.5,
+          "highest_clipped_point_ENZ_m": [
+            1.8431223617,
+            1.3734555152,
+            -0.15016133225811157
+          ]
+        },
+        "rail": {
+          "reserve_m": 0.5074229739107304,
+          "member": "L-R01",
+          "angle_deg": 68.5,
+          "highest_clipped_point_ENZ_m": [
+            1.8961787129,
+            1.3500675379999998,
+            -0.14742297391073045
+          ]
+        },
+        "pin": {
+          "reserve_m": 0.7499999964237214,
+          "member": "L-pin-0",
+          "angle_deg": 0.5,
+          "highest_clipped_point_ENZ_m": [
+            0.0,
+            1.8688287131583015,
+            -0.4099999964237213
+          ]
+        }
+      },
+      "other": {
+        "城外取付け・外側階段": {
+          "reserve_m": 7.0446874515686355,
+          "member": "R-B01",
+          "angle_deg": 0.5
+        },
+        "B1・門前水平踊り場 / treads and nosings": {
+          "reserve_m": 3.309813363228169,
+          "member": "R-B04",
+          "angle_deg": 0.5
+        },
+        "B1・門前水平踊り場 / apron and transition": {
+          "reserve_m": 1.9354246545961082,
+          "member": "R-B04",
+          "angle_deg": 0.5
+        },
+        "排水案・概念側溝": {
+          "reserve_m": 9.429555873553287,
+          "member": "R-B01",
+          "angle_deg": 0.5
+        },
+        "取付き通路・派生比較": {
+          "reserve_m": 9.507590571119346,
+          "member": "R-B01",
+          "angle_deg": 0.5
+        },
+        "側溝末端の参考線": {
+          "reserve_m": 13.080537076400477,
+          "member": "R-B01",
+          "angle_deg": 0.5
+        },
+        "C3_North_U01_Post_001": {
+          "reserve_m": 1.8334137641371813,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Post_002": {
+          "reserve_m": 3.0159233202349394,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Post_003": {
+          "reserve_m": 4.205965103297397,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Post_004": {
+          "reserve_m": 5.400415874611819,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Post_005": {
+          "reserve_m": 6.596881186595197,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Rail_001": {
+          "reserve_m": 1.8735660370173919,
+          "member": "L-R01",
+          "angle_deg": 89.5
+        },
+        "C3_North_U01_Rail_002": {
+          "reserve_m": 1.9263448316407588,
+          "member": "L-R02",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_001": {
+          "reserve_m": 6.093873833022802,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_002": {
+          "reserve_m": 4.9011886775574105,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_003": {
+          "reserve_m": 3.7132200540413325,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_004": {
+          "reserve_m": 2.536603250518772,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Post_005": {
+          "reserve_m": 1.400253164374006,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Rail_001": {
+          "reserve_m": 1.3042130182542897,
+          "member": "R-R01",
+          "angle_deg": 89.5
+        },
+        "C3_South_U01_Rail_002": {
+          "reserve_m": 1.4691710778716665,
+          "member": "R-R02",
+          "angle_deg": 89.5
+        }
+      },
+      "glb_sources": {
+        "cad/stage4b/west-gate-left/west-gate-board-web.glb": "04adbd61be704eabd235d7e40d8e432d8a64175abc0dcdfc1bbad7daec86b26a",
+        "cad/stage4b/west-gate-left/west-gate-rail-draft.glb": "8ebb5954e09e8a30957c785a6fc4a917eb7b0aea740a7ac8225ee679fc3e1777",
+        "cad/stage4b/west-gate-wave2/west-gate-pivot.glb": "b2a7baa6fdfbdfdfc1b8f2d15417d29049d87295e96ce00443bd5096c9ce3fe6"
+      },
+      "moving_parts": [
+        "L-B01",
+        "L-B02",
+        "L-B03",
+        "L-B04",
+        "L-B05",
+        "L-B06",
+        "L-R01",
+        "L-R02",
+        "L-pin-0",
+        "L-pin-1",
+        "R-B01",
+        "R-B02",
+        "R-B03",
+        "R-B04",
+        "R-B05",
+        "R-B06",
+        "R-R01",
+        "R-R02",
+        "R-pin-0",
+        "R-pin-1"
+      ],
+      "seat_shift_m": -0.06,
+      "moving_part_angle_intervals": 1800,
+      "status": "PASS",
+      "fault_lift_500_mm_rejected": true
+    }
+  }
+}

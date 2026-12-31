@@ -1,0 +1,44 @@
+{
+  "provenance": "post-reconnect independent rerun",
+  "status": "PASS",
+  "guard_EN_m": [
+    -4,
+    2.5,
+    -3.2,
+    3.2
+  ],
+  "old_sha256": "891c238cce865b25c3ed08452099c57d3ec1fbf12b813a185f73c74222200634",
+  "candidate_sha256": "c172eebe9548f48526271d4db3471c3d90ffa5157617f89c88a40faba8c9a483",
+  "identical_in_guard_terrain_triangles": 5408,
+  "changed_terrain_triangles": 298,
+  "changed_terrain_bounds_min": [
+    -11.5,
+    -6.125,
+    -7.488224029541016
+  ],
+  "changed_terrain_bounds_max": [
+    -10.0,
+    -2.0,
+    -4.358059406280518
+  ],
+  "changed_vertices": 105,
+  "cut_m3": 0.2556422874331472,
+  "fill_m3": 0.0,
+  "max_cut_m": 0.521763801574707,
+  "removed": [
+    "側溝末端の参考線",
+    "排水案・概念側溝"
+  ],
+  "overlays": [
+    {
+      "name": "drain-earth.glb",
+      "sha256": "147aacf485773f90228c30fc238c139ca9fcca58fb81112243cf4d701797cca6",
+      "east_max_m": -10.376788139343262
+    },
+    {
+      "name": "drain-stone.glb",
+      "sha256": "fcb7f76c47a0b879749742631976fe9ca0d5a6cb1892533569494f2a2e8460f0",
+      "east_max_m": -10.330787658691406
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+再生成（Work Cloud Debian 13）
+固定入力は山中城 Draft #79 c1714057… / f30f864… と、城郭3D部品 347137de… / 9f771117…。
+旧版編集原本ZIPの measure/, gis/, blender/ を作業フォルダ base/ に展開し、旧オフラインZIPは別フォルダへ展開する。
+本ZIPの model/source/ はアクセス制御した照合原物。GitHub公開ツリーに大容量原物は複製しない。改変せず、同様の構成を新規作業場所に作る。
+主要ソースは README.md、配置・検証は placements.json/geometry-results.json、測定上の非適用は results.md。
+作業ディレクトリを model/ とし、元の生成結果を置いたまま上書きしない：
+  OPENBLAS_NUM_THREADS=1 python place.py
+  /usr/bin/python3 geometry.py /別フォルダ/固定オフライン展開先
+  PYTHONPATH=/usr/lib/freecad/lib QT_QPA_PLATFORM=offscreen /usr/bin/python3 cadcheck.py
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 editable.py gis
+  blender -b -t 2 --python-exit-code 1 --python editable.py -- blender
+QGIS: model/gis/west-gate-fence.qgz。相対参照のままディレクトリごと移す。
+FreeCAD: model/cad/C3.FCStd（採用木柵）と C3.step。比較パーツ・角度はファイル名で区別。
+Blender: model/west-gate-fence.blend。比較オブジェクトは別コレクション。
+GLB: model/C1〜C3とD1〜D4は追加レイヤーのみ。元の地形・階段・門はオフラインZIPに含む。

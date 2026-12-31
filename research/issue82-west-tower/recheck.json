@@ -1,0 +1,26 @@
+{
+  "volume_cases": 18,
+  "review_scope": "fixed Work Cloud files from separate reviewer process; no template internal or field placement",
+  "terrain_source_sha_verified": 4,
+  "base_height_m": 553.1284008789063,
+  "dem_support_face_bounds_m": {
+    "inferredC": [
+      553.0696166992187,
+      553.0984008789062
+    ],
+    "currentA1": [
+      552.0632604980476,
+      552.6532897949214
+    ]
+  },
+  "fixed_native_step_solids": 66,
+  "integrated_glb_total_mesh_nodes": 113,
+  "stairs": 19,
+  "last_tread_to_floor_min_distance_mm": 4.548382912635129e-11,
+  "supports": 6,
+  "route_samples": 313,
+  "route_m": 76.87755519474575,
+  "route_grade_up_pct": 18.481444000008196,
+  "route_grade_down_pct": -0.3005060080555692,
+  "all_tower_originals_match": 5
+}
